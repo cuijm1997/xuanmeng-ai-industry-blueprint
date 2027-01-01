@@ -1,0 +1,2158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="炫萌AI智能体赋能母婴、快消、零售三大行业的业务流程蓝图；每个业务域可独立开启或关闭AI接入。">
+  <title>炫萌AI × 母婴 / 快消 / 零售 · 行业业务蓝图</title>
+  <style>:root {
+  --bg: #f5f7fa;
+  --surface: #fff;
+  --surface-soft: #f8fafc;
+  --ink: #111827;
+  --body: #374151;
+  --muted: #6b7280;
+  --faint: #9ca3af;
+  --line: #e5e7eb;
+  --line-strong: #d7deea;
+  --blue: #2563eb;
+  --blue-dark: #174ea6;
+  --blue-soft: #e8f0fe;
+  --blue-pale: #f1f6ff;
+  --red: #e5484d;
+  --red-dark: #b9383d;
+  --red-soft: #fff0f0;
+  --green: #16a34a;
+  --green-dark: #11773a;
+  --green-soft: #eaf8ef;
+  --amber: #d97706;
+  --amber-soft: #fff7e6;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --shadow: 0 14px 38px rgba(30, 64, 175, .085);
+  --shadow-light: 0 4px 16px rgba(15, 23, 42, .05);
+  --sans: "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  --top-h: 68px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--top-h) + 18px); }
+body { margin: 0; color: var(--body); background: var(--bg); font-family: var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+button { font: inherit; color: inherit; }
+a { color: inherit; text-decoration: none; }
+svg { display: block; }
+::selection { color: #fff; background: var(--blue); }
+:focus-visible { outline: 3px solid rgba(37, 99, 235, .35); outline-offset: 3px; }
+.skip-link { position: fixed; z-index: 500; top: 10px; left: 10px; padding: 10px 14px; border-radius: 8px; color: #fff; background: var(--blue); transform: translateY(-180%); }
+.skip-link:focus { transform: none; }
+.shell { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+
+/* 顶部 */
+.topbar { position: fixed; z-index: 120; inset: 0 0 auto; height: var(--top-h); display: flex; align-items: center; gap: 30px; padding: 0 max(24px, calc((100vw - 1180px) / 2)); border-bottom: 1px solid rgba(229, 231, 235, .9); background: rgba(255, 255, 255, .91); box-shadow: 0 2px 16px rgba(15, 23, 42, .035); backdrop-filter: blur(18px) saturate(1.2); }
+.brand { display: flex; align-items: center; gap: 11px; flex: none; }
+.brand-mark { display: grid; place-content: center; width: 40px; height: 40px; border-radius: 11px; color: #fff; background: linear-gradient(145deg, #3b82f6, #1d4ed8); box-shadow: 0 7px 16px rgba(37, 99, 235, .24); font: 700 17px/1 var(--sans); }
+.brand-mark small { margin-top: 2px; font: 600 7px/1 var(--mono); letter-spacing: .06em; }
+.brand-copy { display: grid; }
+.brand-copy b { color: var(--ink); font-size: 16px; line-height: 1.2; letter-spacing: .04em; }
+.brand-copy small { margin-top: 3px; color: var(--blue); font-size: 9px; letter-spacing: .16em; }
+.topnav { display: flex; align-items: center; gap: 5px; height: 100%; }
+.topnav a { padding: 9px 11px; border-radius: 8px; color: #4b5563; font-size: 13px; font-weight: 500; }
+.topnav a:hover { color: var(--blue); background: var(--blue-pale); }
+.topnav a.active { color: var(--blue); background: var(--blue-soft); }
+.top-actions { margin-left: auto; }
+.top-start { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 14px; border: 1px solid #bfdbfe; border-radius: 99px; color: var(--blue-dark); background: var(--blue-soft); cursor: pointer; font-size: 12px; font-weight: 600; }
+.top-start:hover { border-color: var(--blue); background: #dbeafe; }
+.top-start span { font-size: 9px; }
+.reading-progress { position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: linear-gradient(90deg, #60a5fa, var(--blue)); transform: scaleX(0); transform-origin: 0 50%; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; padding-top: calc(var(--top-h) + 54px); padding-bottom: 82px; background: radial-gradient(circle at 82% 11%, rgba(37, 99, 235, .12), transparent 25rem), radial-gradient(circle at 1% 40%, rgba(96, 165, 250, .1), transparent 22rem), linear-gradient(180deg, #f8fbff, var(--bg) 82%); }
+.hero-grid { position: absolute; inset: 0 0 auto; height: 360px; opacity: .6; background-image: linear-gradient(rgba(37, 99, 235, .05) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, .05) 1px, transparent 1px); background-size: 38px 38px; mask-image: linear-gradient(to bottom, #000, transparent); }
+.hero-watermark { position: absolute; top: 48px; left: -60px; color: rgba(37, 99, 235, .032); font-size: 280px; font-weight: 800; line-height: 1; letter-spacing: -.1em; user-select: none; }
+.hero-head { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 62px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 21px; color: var(--blue); font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+.eyebrow span:first-child { padding: 6px 10px; border-radius: 99px; color: var(--blue-dark); background: var(--blue-soft); }
+.eyebrow i { width: 27px; height: 1px; background: #93c5fd; }
+.hero h1 { margin: 0; color: var(--ink); font-size: clamp(42px, 5.2vw, 67px); line-height: 1.13; letter-spacing: -.055em; }
+.hero h1 em { color: var(--blue); font-style: normal; }
+.hero h1 .title-product, .hero h1 .title-question { display: inline; white-space: nowrap; }
+.hero-lead { max-width: 620px; margin: 25px 0 0; font-size: 16px; line-height: 1.9; }
+.hero-actions { display: flex; gap: 10px; margin-top: 28px; }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 0 19px; border: 1px solid var(--line-strong); border-radius: 10px; background: #fff; cursor: pointer; font-size: 13px; font-weight: 600; transition: .2s ease; }
+.button:hover { transform: translateY(-2px); }
+.button.primary { color: #fff; border-color: var(--blue); background: var(--blue); box-shadow: 0 9px 22px rgba(37, 99, 235, .22); }
+.button.primary:hover { background: var(--blue-dark); }
+.button.ghost { color: var(--blue-dark); border-color: #bfdbfe; }
+.button.ghost:hover { background: var(--blue-pale); }
+.hero-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 540px; margin-top: 28px; }
+.hero-metrics div { padding: 13px 13px 12px; border: 1px solid var(--line); border-radius: 11px; background: rgba(255,255,255,.82); box-shadow: var(--shadow-light); }
+.hero-metrics b { display: block; color: var(--blue); font-size: 25px/1 var(--sans); font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+.hero-metrics span { display: block; margin-top: 4px; color: var(--muted); font-size: 10px; }
+
+/* 工单预览 */
+.order-preview { position: relative; padding: 26px 28px 24px; border: 1px solid #dbeafe; border-radius: 22px; background: linear-gradient(145deg, rgba(255,255,255,.97), rgba(239,246,255,.84)); box-shadow: 0 26px 64px rgba(37, 99, 235, .14), inset 0 1px 0 #fff; transform: rotate(1deg); }
+.order-preview::before { content: ""; position: absolute; top: -34px; right: -30px; width: 130px; height: 130px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, rgba(96,165,250,.38), rgba(37,99,235,.03) 68%, transparent 70%); }
+.ticket-top { position: relative; z-index: 1; display: flex; align-items: flex-start; justify-content: space-between; gap: 15px; }
+.ticket-top small { display: block; margin-bottom: 5px; color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+.ticket-top b { color: var(--ink); font-size: 18px; }
+.status-badge { flex: none; padding: 6px 10px; border-radius: 99px; color: var(--blue-dark); background: var(--blue-soft); font-size: 10px; font-weight: 700; }
+.ticket-number { margin-top: 17px; padding: 10px 12px; border-radius: 8px; color: var(--muted); background: #f3f6fa; font: 11px var(--mono); letter-spacing: .08em; }
+.ticket-progress { display: flex; align-items: center; margin-top: 22px; }
+.ticket-progress span { display: grid; place-items: center; width: 42px; height: 42px; border: 2px solid #dbeafe; border-radius: 13px; color: var(--muted); background: #fff; font-size: 10px; font-weight: 600; }
+.ticket-progress span.done { color: var(--green); border-color: #bbf7d0; background: var(--green-soft); }
+.ticket-progress span.current { color: #fff; border-color: var(--blue); background: var(--blue); box-shadow: 0 7px 15px rgba(37, 99, 235, .24); transform: scale(1.08); }
+.ticket-progress i { flex: 1; height: 2px; background: #dfe7f2; }
+.ticket-progress span.done + i { background: #86efac; }
+.ticket-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 20px; }
+.ticket-grid div { padding: 11px 12px; border: 1px solid #e5edf7; border-radius: 9px; background: rgba(255,255,255,.78); }
+.ticket-grid small { display: block; margin-bottom: 4px; color: var(--muted); font-size: 9px; }
+.ticket-grid b { color: var(--ink); font-size: 12px; }
+.ticket-flow { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 17px; }
+.ticket-flow span { padding: 5px 8px; border-radius: 6px; color: var(--blue-dark); background: var(--blue-soft); font-size: 9px; font-weight: 600; }
+
+/* 总流程 */
+.overview { position: relative; z-index: 1; margin-top: 62px; }
+.overview-head { display: grid; grid-template-columns: .82fr 1.18fr; align-items: end; gap: 54px; margin-bottom: 25px; }
+.section-kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; color: var(--blue); font-size: 10px; font-weight: 700; letter-spacing: .18em; }
+.section-kicker::before { content: ""; width: 18px; height: 2px; border-radius: 2px; background: var(--blue); }
+.overview-head h2, .section-head h2, .scope-card h2 { margin: 0; color: var(--ink); font-size: clamp(32px, 4vw, 44px); line-height: 1.18; letter-spacing: -.035em; }
+.overview-head > p { max-width: 600px; margin: 0 0 3px; font-size: 14px; line-height: 1.85; }
+.overview-board { padding: 24px 25px 23px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; box-shadow: var(--shadow); }
+.flow-lane-label, .support-label { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 17px; }
+.flow-lane-label span, .support-label span { padding: 5px 9px; border-radius: 999px; color: #fff; background: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .1em; }
+.flow-lane-label small, .support-label small { color: var(--muted); font-size: 10px; }
+.overview-flow { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+.overview-node { position: relative; min-height: 146px; padding: 15px 12px 13px; border: 1px solid #dbe5f2; border-radius: 12px; color: var(--body); background: #fff; cursor: pointer; text-align: left; box-shadow: 0 3px 9px rgba(15,23,42,.035); transition: .22s ease; }
+.overview-node:not(:last-child)::after { content: "→"; position: absolute; z-index: 2; top: 48%; right: -15px; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; color: var(--blue); background: #fff; font-size: 15px; }
+.overview-node:hover, .overview-node.active { color: var(--blue-dark); border-color: #60a5fa; background: var(--blue-pale); box-shadow: 0 9px 22px rgba(37, 99, 235, .12); transform: translateY(-3px); }
+.overview-node .node-no { display: flex; align-items: center; justify-content: space-between; color: var(--blue); font: 700 10px var(--mono); }
+.overview-node .node-no i { width: 8px; height: 8px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px var(--blue-soft); }
+.overview-node b { display: block; margin-top: 14px; color: var(--ink); font-size: 15px/1.35 var(--sans); }
+.overview-node small { display: block; margin-top: 8px; color: var(--muted); font-size: 10px; line-height: 1.65; }
+.overview-node em { display: inline-block; margin-top: 10px; color: var(--blue); font-size: 9px; font-style: normal; font-weight: 600; }
+.flow-support { display: grid; grid-template-columns: 120px 1fr; align-items: center; gap: 18px; margin-top: 21px; padding-top: 19px; border-top: 1px dashed #d6e1ef; }
+.flow-support .support-label { display: grid; gap: 5px; margin: 0; }
+.flow-support .support-label span { justify-self: start; color: var(--blue-dark); background: var(--blue-soft); }
+.support-chain { display: flex; align-items: center; gap: 8px; }
+.support-chain button { flex: 1; padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-soft); cursor: pointer; text-align: left; }
+.support-chain button:hover { border-color: #93c5fd; background: var(--blue-pale); }
+.support-chain b { display: block; color: var(--ink); font-size: 11px; }
+.support-chain span { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; }
+.support-chain i { color: var(--blue); font-style: normal; font-weight: 700; }
+.overview-note { display: flex; align-items: flex-start; gap: 12px; margin-top: 14px; padding: 13px 16px; border: 1px solid #dbeafe; border-radius: 11px; background: var(--blue-pale); }
+.overview-note span { flex: none; padding: 4px 7px; border-radius: 6px; color: #fff; background: var(--blue); font-size: 9px; font-weight: 700; }
+.overview-note p { margin: 1px 0 0; color: #4b5563; font-size: 12px; line-height: 1.75; }
+
+/* 业务域 */
+.domains-section { padding-top: 100px; padding-bottom: 105px; background: #fff; border-top: 1px solid var(--line); }
+.section-head { display: grid; grid-template-columns: .95fr 1.05fr; align-items: end; gap: 54px; margin-bottom: 38px; }
+.section-head-copy { max-width: 590px; margin: 0 0 2px; font-size: 14px; line-height: 1.9; }
+.domain-tabs { display: grid; grid-template-columns: repeat(7, 1fr); gap: 7px; margin-bottom: 14px; }
+.domain-scroll-hint { display: none; }
+.domain-tab { min-width: 0; padding: 14px 12px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface-soft); cursor: pointer; text-align: left; transition: .2s ease; }
+.domain-tab:hover { border-color: #93c5fd; background: var(--blue-pale); transform: translateY(-2px); }
+.domain-tab.active { color: #fff; border-color: var(--blue); background: var(--blue); box-shadow: 0 9px 20px rgba(37, 99, 235, .2); }
+.domain-tab .tab-no { display: block; font: 700 9px var(--mono); opacity: .65; }
+.domain-tab b { display: block; margin-top: 7px; color: var(--ink); font-size: 13px; white-space: nowrap; }
+.domain-tab span:last-child { display: block; margin-top: 5px; color: var(--muted); font-size: 9px; white-space: nowrap; }
+.domain-tab.active b, .domain-tab.active span:last-child { color: #fff; }
+
+.domain-reader { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; box-shadow: var(--shadow); }
+.domain-header { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 35px; padding: 25px 28px; border-bottom: 1px solid var(--line); }
+.domain-title-wrap { display: flex; align-items: center; gap: 16px; }
+.domain-glyph { display: grid; place-items: center; flex: none; width: 58px; height: 58px; border-radius: 16px; color: #fff; background: linear-gradient(145deg, #60a5fa, #2563eb); box-shadow: 0 8px 18px rgba(37,99,235,.2); font-size: 26px; font-weight: 700; }
+.domain-title-wrap small { color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.domain-title-wrap h3 { margin: 4px 0 0; color: var(--ink); font-size: 24px; }
+.domain-title-wrap p { max-width: 670px; margin: 7px 0 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
+.domain-roles { min-width: 235px; }
+.domain-roles > small { display: block; margin-bottom: 8px; color: var(--muted); font-size: 9px; }
+#domainRoles { display: flex; flex-wrap: wrap; gap: 5px; }
+#domainRoles span { padding: 5px 8px; border-radius: 6px; color: var(--blue-dark); background: var(--blue-soft); font-size: 9px; font-weight: 600; }
+.domain-stepbar-wrap { padding: 20px 28px 17px; border-bottom: 1px solid var(--line); background: #fbfcfe; }
+.domain-stepbar-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.domain-stepbar-head span { color: var(--muted); font-size: 10px; letter-spacing: .1em; }
+.domain-stepbar-head b { color: var(--blue); font: 700 12px var(--mono); }
+.domain-stepbar { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.domain-stepbar::before { content: ""; position: absolute; z-index: 0; top: 18px; right: 11%; left: 11%; height: 2px; background: #dde6f1; }
+.step-tab { position: relative; z-index: 1; display: grid; justify-items: center; gap: 8px; border: 0; background: transparent; cursor: pointer; text-align: center; }
+.step-tab .step-dot { display: grid; place-items: center; width: 38px; height: 38px; border: 3px solid #fff; border-radius: 12px; color: var(--blue); background: var(--blue-soft); box-shadow: 0 2px 7px rgba(30,64,175,.1); font: 700 10px var(--mono); transition: .22s ease; }
+.step-tab b { max-width: 140px; color: var(--muted); font-size: 11px; }
+.step-tab:hover .step-dot { border-color: #bfdbfe; transform: translateY(-2px); }
+.step-tab.active .step-dot { color: #fff; background: var(--blue); transform: scale(1.12); box-shadow: 0 7px 15px rgba(37,99,235,.25); }
+.step-tab.active b { color: var(--blue-dark); font-weight: 700; }
+.step-tab.read .step-dot { color: var(--green-dark); background: var(--green-soft); }
+.step-tab.active.read .step-dot { color: #fff; background: var(--blue); box-shadow: 0 0 0 3px var(--green-soft), 0 7px 15px rgba(37,99,235,.22); }
+
+.step-stage { min-height: 390px; }
+.step-card { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); animation: step-in .32s ease-out; }
+@keyframes step-in { from { opacity: .45; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+.step-action, .step-control { min-width: 0; padding: 31px 32px 34px; }
+.step-control { border-left: 1px solid var(--line); background: var(--surface-soft); }
+.step-eyebrow { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.step-eyebrow::before { content: ""; width: 9px; height: 9px; border-radius: 3px; background: var(--blue); box-shadow: 0 0 0 4px var(--blue-soft); }
+.step-action h4 { margin: 0; color: var(--ink); font-size: 27px; line-height: 1.25; letter-spacing: -.025em; }
+.step-action > p { margin: 14px 0 0; font-size: 14px; line-height: 1.9; }
+.chip-groups { display: grid; gap: 15px; margin-top: 23px; }
+.chip-group small, .control-list h5 { display: block; margin: 0 0 7px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip-list span { padding: 6px 9px; border: 1px solid #dce6f3; border-radius: 7px; color: #315a88; background: #fff; font-size: 10px; }
+.chip-list.data span { color: #1f6c4a; border-color: #cdebd9; background: #f3fbf6; }
+.control-list { display: grid; gap: 17px; }
+.control-row { display: grid; grid-template-columns: 34px 1fr; gap: 11px; }
+.control-icon { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; font-size: 11px; font-weight: 800; }
+.control-row.input .control-icon { color: var(--blue); background: var(--blue-soft); }
+.control-row.output .control-icon { color: var(--green); background: var(--green-soft); }
+.control-row.control .control-icon { color: #a16207; background: var(--amber-soft); }
+.control-row.exception .control-icon { color: var(--red); background: var(--red-soft); }
+.control-row h5 { margin: 1px 0 5px; color: var(--ink); font-size: 11px; letter-spacing: 0; }
+.control-row ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.control-row li { position: relative; padding-left: 11px; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.control-row li::before { content: ""; position: absolute; top: .72em; left: 0; width: 4px; height: 4px; border-radius: 50%; background: currentColor; opacity: .6; }
+.handoff-note { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 10px; padding: 14px 28px; border-top: 1px solid #dbeafe; background: var(--blue-pale); }
+.handoff-note span { flex: none; padding: 4px 7px; border-radius: 6px; color: #fff; background: var(--blue); font-size: 9px; font-weight: 700; }
+.handoff-note p { margin: 1px 0 0; color: #4b5563; font-size: 12px; line-height: 1.7; }
+.domain-pager { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 14px; padding: 13px 16px; border-top: 1px solid var(--line); }
+.domain-pager > button { display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 7px 11px; border: 0; border-radius: 9px; background: transparent; cursor: pointer; text-align: left; }
+.domain-pager > button:hover:not(:disabled) { background: var(--blue-pale); }
+.domain-pager > button.next { justify-self: end; justify-content: flex-end; text-align: right; }
+.domain-pager > button:disabled { opacity: .35; cursor: default; }
+.domain-pager > button:disabled > span { opacity: 0; }
+.domain-pager > button > span { color: var(--blue); font-size: 18px; }
+.domain-pager small { display: block; margin-bottom: 3px; color: var(--muted); font-size: 9px; }
+.domain-pager b { color: var(--ink); font-size: 12px; }
+.domain-pager-index { display: grid; justify-items: center; gap: 2px; padding: 0 17px; border-inline: 1px solid var(--line); }
+.domain-pager-index small { margin: 0; }
+.domain-pager-index b { color: var(--blue); font: 700 15px var(--mono); }
+
+/* 跨域协同 */
+.collab-section { padding: 96px 0 102px; background: var(--bg); }
+.collab-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.collab-card { padding: 25px 23px 23px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: var(--shadow-light); }
+.collab-card.blue { border-top: 3px solid var(--blue); }
+.collab-card.green { border-top: 3px solid var(--green); }
+.collab-card.red { border-top: 3px solid var(--red); }
+.collab-head { display: flex; align-items: center; gap: 12px; }
+.collab-head > span { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 11px; font: 700 10px var(--mono); }
+.collab-card.blue .collab-head > span { color: var(--blue); background: var(--blue-soft); }
+.collab-card.green .collab-head > span { color: var(--green); background: var(--green-soft); }
+.collab-card.red .collab-head > span { color: var(--red); background: var(--red-soft); }
+.collab-head small { display: block; color: var(--muted); font-size: 9px; letter-spacing: .12em; }
+.collab-head h3 { margin: 4px 0 0; color: var(--ink); font-size: 17px; }
+.mini-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 22px; padding: 12px; border-radius: 10px; background: var(--surface-soft); }
+.mini-flow b { padding: 5px 7px; border-radius: 6px; color: var(--ink); background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,.06); font-size: 10px; }
+.mini-flow i { color: var(--blue); font-style: normal; font-weight: 700; }
+.collab-card.green .mini-flow i { color: var(--green); }
+.collab-card.red .mini-flow i { color: var(--red); }
+.collab-card p { margin: 18px 0 0; font-size: 13px; line-height: 1.85; }
+
+/* 口径/页脚 */
+.scope-section { padding: 0 0 96px; background: var(--bg); }
+.scope-card { display: grid; grid-template-columns: .78fr 1.22fr; gap: 58px; padding: 45px 49px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #fff; box-shadow: var(--shadow-light); }
+.scope-copy p { margin: 0 0 14px; font-size: 13px; line-height: 1.9; }
+.scope-copy b { color: var(--ink); }
+.scope-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 21px !important; }
+.scope-links a { padding: 8px 11px; border-radius: 8px; color: var(--blue-dark); background: var(--blue-soft); font-size: 11px; font-weight: 600; }
+.scope-links a:hover { color: #fff; background: var(--blue); }
+.footer { padding: 32px 0; background: #fff; border-top: 1px solid var(--line); }
+.footer .shell { display: flex; align-items: center; gap: 14px; }
+.footer-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; color: var(--blue); background: var(--blue-soft); font: 700 10px var(--mono); }
+.footer p { margin: 0; color: var(--ink); font-size: 13px; font-weight: 600; }
+.footer small { margin-left: auto; color: var(--muted); font-size: 9px; letter-spacing: .12em; }
+.toast { position: fixed; z-index: 300; bottom: 25px; left: 50%; max-width: calc(100% - 30px); padding: 10px 16px; border-radius: 9px; color: #fff; background: #1f2937; box-shadow: 0 12px 30px rgba(0,0,0,.2); font-size: 12px; opacity: 0; pointer-events: none; transform: translate(-50%, 14px); transition: .25s; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* 真正的总体业务蓝图 */
+.blueprint-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 14px; }
+.blueprint-toolbar > p { margin: 0; color: var(--muted); font-size: 10px; }
+.blueprint-legend { display: flex; flex-wrap: wrap; gap: 7px 14px; color: var(--muted); font-size: 10px; }
+.blueprint-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.blueprint-legend i { width: 18px; height: 0; border-top: 2px solid var(--blue); }
+.blueprint-legend i.gray { border-top: 2px dashed #94a3b8; }
+.blueprint-legend i.red { border-top: 2px dashed var(--red); }
+.blueprint-scroll { overflow-x: auto; padding: 2px 2px 10px; scrollbar-width: thin; scrollbar-color: #bfd0e6 transparent; }
+.blueprint-canvas { position: relative; min-width: 1040px; aspect-ratio: 1160 / 500; overflow: hidden; border: 1px solid #dbe5f2; border-radius: 14px; background: linear-gradient(180deg, #fbfdff, #f7faff); }
+.blueprint-lanes { position: absolute; inset: 0; display: grid; grid-template-rows: 31% 35% 34%; pointer-events: none; }
+.blueprint-lanes div { position: relative; border-bottom: 1px dashed #dbe5f1; }
+.blueprint-lanes div:first-child { background: rgba(239, 246, 255, .62); }
+.blueprint-lanes div:nth-child(2) { background: rgba(248, 250, 252, .52); }
+.blueprint-lanes div:last-child { border-bottom: 0; background: rgba(240, 253, 244, .34); }
+.blueprint-lanes span { position: absolute; top: 10px; left: 12px; padding: 4px 7px; border-radius: 6px; color: #52657c; background: rgba(255,255,255,.86); box-shadow: 0 1px 4px rgba(15,23,42,.05); font-size: 9px; font-weight: 700; letter-spacing: .08em; }
+.blueprint-lines { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.blueprint-nodes { position: absolute; z-index: 2; inset: 0; }
+.bp-node { position: absolute; min-height: 62px; padding: 10px 11px 9px; border: 1px solid #d5e1ef; border-radius: 11px; color: var(--body); background: #fff; box-shadow: 0 5px 14px rgba(30,64,175,.075); cursor: pointer; text-align: left; transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease, background .18s ease; }
+.bp-node:hover { z-index: 3; border-color: #60a5fa; transform: translateY(-2px); box-shadow: 0 9px 20px rgba(37,99,235,.14); }
+.bp-node.selected { z-index: 4; color: var(--blue-dark); border-color: var(--blue); background: var(--blue-pale); box-shadow: 0 0 0 3px rgba(37,99,235,.11), 0 9px 20px rgba(37,99,235,.14); }
+.bp-node .bp-top { display: flex; align-items: center; gap: 6px; color: var(--blue); font-size: 8px; font-weight: 700; letter-spacing: .08em; }
+.bp-node .bp-top i { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; color: #fff; background: var(--blue); font-style: normal; font-size: 10px; }
+.bp-node b { display: block; margin-top: 6px; color: var(--ink); font-size: 12px; line-height: 1.3; }
+.bp-node small { display: block; margin-top: 3px; overflow: hidden; color: var(--muted); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.bp-node.entry .bp-top i { background: #64748b; }
+.bp-node.entry { border-color: #d9e1eb; background: #fff; }
+.bp-node.feedback .bp-top i { background: var(--red); }
+.bp-node.feedback .bp-top { color: var(--red-dark); }
+.blueprint-detail { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 13px; margin-top: 13px; padding: 14px 16px; border: 1px solid #dbeafe; border-radius: 12px; background: var(--blue-pale); }
+.bp-detail-icon { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 11px; color: #fff; background: var(--blue); font-size: 16px; font-weight: 700; }
+.blueprint-detail small { display: block; color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: .1em; }
+.blueprint-detail b { display: block; margin-top: 2px; color: var(--ink); font-size: 14px; }
+.blueprint-detail p { margin: 4px 0 0; color: var(--muted); font-size: 11px; line-height: 1.65; }
+.bp-enter { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 12px; border: 0; border-radius: 8px; color: #fff; background: var(--blue); cursor: pointer; font-size: 10px; font-weight: 700; white-space: nowrap; }
+.bp-enter:hover { background: var(--blue-dark); }
+.blueprint-support { display: flex; align-items: stretch; gap: 8px; margin-top: 13px; }
+.blueprint-support > span { display: grid; place-items: center; padding: 0 11px; border-radius: 9px; color: var(--blue-dark); background: var(--blue-soft); font-size: 9px; font-weight: 700; }
+.blueprint-support div { flex: 1; padding: 9px 11px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-soft); }
+.blueprint-support b { display: block; color: var(--ink); font-size: 10px; }
+.blueprint-support small { display: block; margin-top: 3px; color: var(--muted); font-size: 8px; }
+
+/* 每个业务域自己的真实流程图 */
+.domain-flow-wrap { padding: 18px 28px 17px; border-bottom: 1px solid var(--line); background: #fbfcfe; }
+.domain-flow-head { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 11px; }
+.domain-flow-head > div { display: flex; align-items: baseline; gap: 10px; }
+.domain-flow-head span { color: var(--ink); font-size: 12px; font-weight: 700; }
+.domain-flow-head small { color: var(--muted); font-size: 9px; }
+.domain-flow-head .mobile-flow-hint { display: none; color: var(--blue); font-weight: 600; }
+.domain-flow-head b { color: var(--green-dark); font: 700 11px var(--mono); }
+.domain-flowchart { overflow-x: auto; overflow-y: hidden; padding: 2px 2px 9px; scrollbar-width: thin; scrollbar-color: #bfd0e6 transparent; }
+.flow-canvas { position: relative; width: 100%; min-width: 0; height: 260px; border: 1px solid #dce6f2; border-radius: 13px; background: radial-gradient(circle at 50% 0, rgba(37,99,235,.055), transparent 45%), #fff; overflow: hidden; }
+.flow-lines { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.flow-step { position: absolute; z-index: 2; width: 15.52%; min-height: 36.9%; padding: 11px 10px 10px; border: 1px solid #d7e2ef; border-radius: 11px; color: var(--body); background: #fff; box-shadow: 0 5px 14px rgba(30,64,175,.07); cursor: pointer; text-align: left; transition: .2s ease; }
+.flow-step:hover { z-index: 4; border-color: #60a5fa; transform: translateY(-2px); box-shadow: 0 9px 20px rgba(37,99,235,.13); }
+.flow-step.active { z-index: 3; color: var(--blue-dark); border-color: var(--blue); background: var(--blue-pale); box-shadow: 0 0 0 3px rgba(37,99,235,.1), 0 9px 20px rgba(37,99,235,.14); }
+.flow-step.read:not(.active) { border-color: #86efac; background: #f5fcf7; }
+.flow-step .flow-step-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.flow-step .flow-step-no { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; color: var(--blue); background: var(--blue-soft); font: 700 9px var(--mono); }
+.flow-step.read .flow-step-no { color: var(--green-dark); background: var(--green-soft); }
+.flow-step.active .flow-step-no { color: #fff; background: var(--blue); }
+.flow-step .flow-state { display: flex; align-items: center; gap: 4px; color: var(--muted); font-size: 8px; }
+.flow-step .flow-state::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #cbd5e1; }
+.flow-step.read .flow-state::before { background: var(--green); }
+.flow-step.active .flow-state { color: var(--blue); }
+.flow-step.active .flow-state::before { background: var(--blue); }
+.flow-step b { display: block; margin-top: 8px; color: var(--ink); font-size: 13px; line-height: 1.3; }
+.flow-step small { display: block; margin-top: 5px; overflow: hidden; color: var(--muted); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.flow-pill { position: absolute; z-index: 2; display: grid; place-items: center; padding: 7px 9px; border-radius: 99px; text-align: center; font-size: 9px; font-weight: 700; }
+.flow-pill.start { color: #475569; border: 1px solid #cbd5e1; background: #f8fafc; }
+.flow-pill.output { color: #fff; border: 1px solid var(--green); background: var(--green); box-shadow: 0 6px 14px rgba(22,163,74,.18); }
+.flow-pill.exception { color: var(--red-dark); border: 1px dashed var(--red); background: var(--red-soft); cursor: pointer; }
+.flow-pill.exception:hover { background: #ffe2e2; }
+
+/* 步骤卡增加对象流、量化信息与更清晰的控制卡 */
+.step-card { background: linear-gradient(180deg, #fff 0%, #fff 76%, #fbfdff 100%); }
+.step-action { position: relative; overflow: hidden; background: radial-gradient(circle at 100% 0, rgba(37,99,235,.06), transparent 17rem); }
+.step-action::after { content: ""; position: absolute; right: -54px; bottom: -64px; width: 170px; height: 170px; border: 26px solid rgba(37,99,235,.035); border-radius: 50%; pointer-events: none; }
+.step-eyebrow { position: relative; z-index: 1; }
+.object-flow { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0,1fr) 18px minmax(0,.72fr) 18px minmax(0,1fr); align-items: center; gap: 5px; margin-top: 20px; }
+.object-box { min-width: 0; padding: 10px 11px; border: 1px solid #dce7f3; border-radius: 10px; background: #fff; box-shadow: 0 3px 9px rgba(15,23,42,.035); }
+.object-box small { display: block; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .08em; }
+.object-box b { display: block; margin-top: 4px; overflow: hidden; color: var(--ink); font-size: 10px; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap; }
+.object-box.action { border-color: #93c5fd; background: var(--blue-soft); text-align: center; }
+.object-box.action small { color: var(--blue); }
+.object-box.action b { color: var(--blue-dark); font-size: 11px; }
+.object-arrow { color: var(--blue); text-align: center; font-weight: 800; }
+.step-facts { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.step-facts span { padding: 5px 8px; border-radius: 999px; color: #52657c; background: #edf3fa; font-size: 9px; font-weight: 600; }
+.step-facts span b { color: var(--blue); font: 700 10px var(--mono); }
+.step-control { background: linear-gradient(145deg, #f8fafc, #f4f8fd); }
+.control-list { gap: 8px; }
+.control-row { padding: 10px 11px; border: 1px solid #e1e8f1; border-radius: 10px; background: rgba(255,255,255,.82); }
+.control-row h5 { margin-bottom: 4px; }
+
+@media (max-width: 1040px) {
+  .hero-head { gap: 36px; }
+  .hero h1 { font-size: clamp(40px, 5.4vw, 58px); }
+  .overview-node { padding-inline: 9px; }
+  .overview-node b { font-size: 14px; }
+  .domain-tabs { overflow-x: auto; grid-template-columns: repeat(7, 140px); padding-bottom: 7px; scrollbar-width: thin; }
+  .domain-scroll-hint { display: block; margin: 0 0 8px; color: var(--blue); font-size: 10px; font-weight: 600; text-align: center; }
+  .step-action, .step-control { padding-inline: 25px; }
+  .bp-node { padding-inline: 8px; }
+}
+
+@media (max-width: 860px) {
+  :root { --top-h: 62px; }
+  .topbar { gap: 16px; padding-inline: 18px; }
+  .topnav { display: none; }
+  .hero { padding-top: calc(var(--top-h) + 55px); }
+  .hero-head { grid-template-columns: 1fr; }
+  .order-preview { width: min(100%, 560px); transform: none; }
+  .overview { margin-top: 55px; }
+  .overview-head, .section-head, .scope-card { grid-template-columns: 1fr; align-items: start; gap: 20px; }
+  .overview-flow { grid-template-columns: repeat(4, 1fr); }
+  .overview-node:nth-child(4)::after { display: none; }
+  .overview-node:nth-child(n+5) { min-height: 130px; }
+  .flow-support { grid-template-columns: 1fr; }
+  .blueprint-toolbar { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .blueprint-detail { grid-template-columns: auto 1fr; }
+  .bp-enter { grid-column: 2; justify-self: start; }
+  .blueprint-support { flex-wrap: wrap; }
+  .blueprint-support > span { flex: 0 0 100%; min-height: 30px; }
+  .blueprint-support div { flex: 1 1 170px; }
+  .domain-header { grid-template-columns: 1fr; gap: 18px; }
+  .domain-roles { min-width: 0; }
+  .step-card { grid-template-columns: 1fr; }
+  .flow-canvas { min-width: var(--flow-min); }
+  .step-control { border-top: 1px solid var(--line); border-left: 0; }
+  .collab-grid { grid-template-columns: 1fr; }
+  .scope-card { padding: 36px 30px; }
+}
+
+@media (max-width: 620px) {
+  .shell { width: min(100% - 28px, 1180px); }
+  .brand-copy small { display: none; }
+  .top-start { padding-inline: 11px; font-size: 11px; }
+  .hero { padding-top: calc(var(--top-h) + 38px); padding-bottom: 60px; }
+  .eyebrow { font-size: 9px; gap: 7px; }
+  .hero h1 { font-size: clamp(38px, 11vw, 52px); }
+  .hero h1 .title-product, .hero h1 .title-question { display: block; }
+  .hero-lead { font-size: 14px; }
+  .hero-actions { gap: 8px; }
+  .hero-actions .button { flex: 1; padding-inline: 9px; font-size: 11px; }
+  .hero-metrics { grid-template-columns: repeat(2, 1fr); }
+  .order-preview { padding: 21px 18px; }
+  .ticket-progress span { width: 36px; height: 36px; font-size: 9px; }
+  .ticket-grid { grid-template-columns: 1fr; }
+  .overview { margin-top: 45px; }
+  .overview-board { padding: 17px 14px; }
+  .blueprint-scroll { margin-inline: -3px; }
+  .blueprint-canvas { min-width: 920px; }
+  .blueprint-support div { flex-basis: 135px; }
+  .overview-flow { grid-template-columns: repeat(2, 1fr); gap: 9px; }
+  .overview-node { min-height: 130px !important; }
+  .overview-node::after { display: none !important; }
+  .support-chain { flex-wrap: wrap; }
+  .support-chain button { flex: 1 1 140px; }
+  .support-chain i { display: none; }
+  .overview-note { flex-direction: column; gap: 7px; }
+  .domains-section, .collab-section { padding-top: 74px; padding-bottom: 78px; }
+  .domain-tabs { grid-template-columns: repeat(7, 132px); margin-inline: -14px; padding-inline: 14px; }
+  .domain-header { padding: 19px 17px; }
+  .domain-glyph { width: 49px; height: 49px; border-radius: 14px; font-size: 22px; }
+  .domain-title-wrap h3 { font-size: 21px; }
+  .domain-stepbar-wrap { padding: 16px 14px 13px; overflow: hidden; }
+  .domain-stepbar { grid-template-columns: repeat(4, 100px); overflow-x: auto; padding: 2px 4px 9px; scrollbar-width: thin; }
+  .domain-stepbar::before { left: 50px; right: auto; width: 300px; }
+  .domain-flow-wrap { padding: 15px 12px 12px; }
+  .domain-flow-head .desktop-flow-hint { display: none; }
+  .domain-flow-head .mobile-flow-hint { display: inline; }
+  .flow-canvas { min-width: var(--flow-min); }
+  .object-flow { grid-template-columns: 1fr; }
+  .object-arrow { transform: rotate(90deg); }
+  .object-box b { white-space: normal; }
+  .step-action, .step-control { padding: 24px 19px 27px; }
+  .step-action h4 { font-size: 23px; }
+  .handoff-note { padding: 13px 18px; }
+  .domain-pager { padding-inline: 8px; }
+  .domain-pager > button { padding-inline: 7px; gap: 6px; }
+  .domain-pager b { font-size: 11px; }
+  .domain-pager-index { padding-inline: 9px; }
+  .scope-card { padding: 29px 22px; }
+  .scope-section { padding-bottom: 72px; }
+  .footer .shell { flex-wrap: wrap; }
+  .footer small { width: 100%; margin: 4px 0 0 52px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+@media print {
+  .topbar, .hero, .overview, .domain-tabs, .domain-pager, .collab-section, .scope-section, .footer { display: none !important; }
+  body { color: #000; background: #fff; }
+  .domains-section { padding: 0; border: 0; }
+  .domain-reader { box-shadow: none; }
+  .step-stage { display: block; }
+}
+
+/* 三方案标签与多业务域适配 */
+.scenario-tabs {
+  position: sticky; z-index: 115; top: var(--top-h); height: 58px; margin-top: var(--top-h);
+  display: flex; align-items: center; justify-content: center; gap: 7px; padding: 7px 18px;
+  border-bottom: 1px solid rgba(229,231,235,.92); background: rgba(255,255,255,.94);
+  box-shadow: 0 4px 14px rgba(15,23,42,.035); backdrop-filter: blur(16px); overflow-x: auto;
+}
+.scenario-tab {
+  min-width: 170px; height: 44px; display: grid; align-content: center; gap: 1px; padding: 0 15px;
+  border: 1px solid transparent; border-radius: 10px; color: var(--body); background: transparent; cursor: pointer; text-align: left;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.scenario-tab b { color: var(--ink); font-size: 13px; }
+.scenario-tab small { color: var(--muted); font-size: 9px; }
+.scenario-tab:hover { border-color: #bfdbfe; background: var(--blue-pale); }
+.scenario-tab.active { color: #fff; border-color: var(--blue); background: var(--blue); box-shadow: 0 6px 15px rgba(37,99,235,.18); }
+.scenario-tab.active b, .scenario-tab.active small { color: #fff; }
+.hero { padding-top: 54px; }
+.domain-tabs { grid-template-columns: repeat(var(--domain-count, 7), minmax(0, 1fr)); }
+.blueprint-lanes div:nth-child(4) { background: rgba(245,243,255,.44); }
+.bp-node { min-height: 0; padding: 6px 8px 5px; overflow: hidden; }
+.bp-node .bp-top { gap: 4px; font-size: 7px; letter-spacing: .04em; }
+.bp-node .bp-top i { width: 16px; height: 16px; border-radius: 5px; font-size: 9px; }
+.bp-node b { margin-top: 3px; font-size: 11px; line-height: 1.25; }
+.bp-node small { margin-top: 1px; font-size: 7px; line-height: 1.3; }
+.object-box b { white-space: normal; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.flow-step { overflow: hidden; }
+.flow-step b { overflow-wrap: anywhere; }
+@media (max-width: 860px) {
+  .scenario-tabs { justify-content: flex-start; padding-inline: 10px; }
+  .scenario-tab { min-width: 0; flex: 1 0 116px; padding-inline: 10px; }
+  .bp-node { height: 62px !important; padding: 4px 7px 3px; }
+  .domain-tabs { grid-template-columns: repeat(var(--domain-count, 7), 140px) !important; }
+}
+@media (max-width: 620px) {
+  .scenario-tabs { height: 56px; gap: 5px; }
+  .scenario-tab { flex-basis: 112px; height: 42px; padding-inline: 9px; }
+  .scenario-tab b { font-size: 12px; }
+  .scenario-tab small { font-size: 8px; }
+  .hero { padding-top: 42px; }
+  .domain-tabs { grid-template-columns: repeat(var(--domain-count, 7), 132px) !important; }
+}
+
+/* 炫萌AI：业务域开关与节点级接入 */
+.domain-ai-control {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 14px 28px;
+  border-bottom: 1px solid var(--line); background: linear-gradient(90deg, #f8fbff, #faf8ff);
+}
+.domain-ai-control[hidden], .domain-ai-banner[hidden] { display: none; }
+.domain-ai-control > div { display: grid; gap: 2px; }
+.domain-ai-control > div small { color: var(--muted); font-size: 9px; }
+.domain-ai-control > div b { color: #4c1d95; font-size: 13px; }
+.xm-switch { display: inline-flex; align-items: center; gap: 9px; cursor: pointer; user-select: none; }
+.xm-switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.xm-switch-ui { position: relative; width: 44px; height: 24px; border-radius: 99px; background: #cbd5e1; box-shadow: inset 0 1px 3px rgba(15,23,42,.12); transition: .22s ease; }
+.xm-switch-ui::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff; box-shadow: 0 2px 5px rgba(15,23,42,.18); transition: transform .22s ease; }
+.xm-switch input:checked + .xm-switch-ui { background: linear-gradient(90deg, #2563eb, #7c3aed); }
+.xm-switch input:checked + .xm-switch-ui::after { transform: translateX(20px); }
+.xm-switch input:focus-visible + .xm-switch-ui { outline: 3px solid rgba(124,58,237,.28); outline-offset: 3px; }
+.xm-switch em { min-width: 42px; color: var(--muted); font-size: 10px; font-style: normal; font-weight: 700; }
+.xm-switch input:checked ~ em { color: #5b21b6; }
+.domain-ai-banner {
+  display: grid; grid-template-columns: auto 1fr; gap: 13px; margin: 16px 28px 0; padding: 15px 17px;
+  border: 1px solid #c4b5fd; border-radius: 12px; background: linear-gradient(135deg, #eff6ff, #f5f3ff);
+  box-shadow: 0 6px 18px rgba(109,40,217,.07); animation: step-in .28s ease-out;
+}
+.xm-banner-mark { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; color: #fff; background: linear-gradient(145deg, #2563eb, #7c3aed); box-shadow: 0 6px 14px rgba(91,33,182,.2); font-weight: 800; }
+.domain-ai-banner small { display: block; color: #6d28d9; font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.domain-ai-banner b { display: block; margin-top: 4px; color: #312e81; font-size: 12px; line-height: 1.65; }
+.domain-ai-banner p { display: flex; flex-wrap: wrap; gap: 6px; margin: 9px 0 0; }
+.domain-ai-banner p span { padding: 6px 9px; border-radius: 7px; color: #4c1d95; background: rgba(255,255,255,.82); font-size: 10px; line-height: 1.5; }
+.domain-tab.ai-on { position: relative; border-color: #a78bfa; background: #f5f3ff; }
+.domain-tab.ai-on::after { content: "AI"; position: absolute; top: 8px; right: 8px; padding: 2px 5px; border-radius: 5px; color: #fff; background: #7c3aed; font: 700 7px var(--mono); }
+.domain-tab.ai-on.active { background: linear-gradient(135deg, #2563eb, #6d28d9); }
+.bp-node.ai-active { z-index: 4; border-color: #8b5cf6; box-shadow: 0 0 0 3px rgba(124,58,237,.13), 0 8px 18px rgba(91,33,182,.12); }
+.bp-node.ai-active::after { content: "AI"; position: absolute; top: 6px; right: 6px; padding: 2px 5px; border-radius: 5px; color: #fff; background: #7c3aed; font: 700 7px var(--mono); }
+.flow-step.ai-step { border-color: #c4b5fd; background: linear-gradient(160deg, #fff, #faf7ff); }
+.flow-step.ai-step.active { border-color: #7c3aed; background: linear-gradient(150deg, #eff6ff, #f5f3ff); box-shadow: 0 0 0 3px rgba(124,58,237,.11), 0 9px 20px rgba(91,33,182,.13); }
+.ai-node-badge { position: absolute; right: 8px; bottom: 7px; padding: 2px 5px; border-radius: 5px; color: #fff; background: #7c3aed; font: 700 7px var(--mono); }
+.xm-ai-step { position: relative; z-index: 1; margin-top: 20px; padding: 15px 16px 16px; border: 1px solid #c4b5fd; border-radius: 12px; background: linear-gradient(135deg, #eff6ff, #f5f3ff); box-shadow: 0 7px 18px rgba(109,40,217,.07); animation: step-in .28s ease-out; }
+.xm-ai-step-head { display: flex; align-items: flex-start; gap: 10px; }
+.xm-ai-step-head > span { display: grid; place-items: center; flex: none; width: 32px; height: 32px; border-radius: 9px; color: #fff; background: linear-gradient(145deg, #2563eb, #7c3aed); font-weight: 800; }
+.xm-ai-step-head > div { flex: 1; }
+.xm-ai-step-head small { display: block; color: #6d28d9; font-size: 8px; font-weight: 700; letter-spacing: .1em; }
+.xm-ai-step-head b { display: block; margin-top: 4px; color: #312e81; font-size: 12px; line-height: 1.6; }
+.xm-ai-step-head em { flex: none; padding: 4px 7px; border-radius: 99px; color: #fff; background: #7c3aed; font-size: 8px; font-style: normal; font-weight: 700; }
+.xm-ai-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-top: 12px; }
+.xm-ai-grid > div { padding: 9px 10px; border-radius: 8px; background: rgba(255,255,255,.82); }
+.xm-ai-grid > div.human { background: #fff7ed; }
+.xm-ai-grid small { display: block; color: #6d28d9; font-size: 8px; font-weight: 700; }
+.xm-ai-grid .human small { color: #b45309; }
+.xm-ai-grid p { margin: 4px 0 0; color: #4b5563; font-size: 9px; line-height: 1.55; }
+@media (max-width: 860px) {
+  .domain-ai-control { padding: 12px 16px; }
+  .domain-ai-banner { margin: 12px 14px 0; }
+  .bp-node { height: 72px !important; padding: 4px 6px 3px; }
+}
+@media (max-width: 620px) {
+  .domain-ai-control { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .xm-ai-grid { grid-template-columns: 1fr; }
+  .domain-ai-banner { grid-template-columns: 1fr; }
+  .domain-tabs { grid-template-columns: repeat(var(--domain-count, 7), 150px) !important; }
+}
+
+/* 口径与使用边界：始终作为页面最后一块完整呈现 */
+.scope-boundaries { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 15px; }
+.scope-boundaries article { padding: 19px 18px; border: 1px solid var(--line); border-radius: 13px; background: #fff; box-shadow: var(--shadow-light); }
+.scope-boundaries span { color: var(--blue); font: 700 9px var(--mono); }
+.scope-boundaries h3 { margin: 9px 0 7px; color: var(--ink); font-size: 14px; }
+.scope-boundaries p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.75; }
+@media (max-width: 900px) {
+  .scope-boundaries { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .scope-boundaries { grid-template-columns: 1fr; }
+}
+
+.top-share, .top-download { height: 36px; padding: 0 12px; border-radius: 9px; cursor: pointer; font-size: 11px; font-weight: 700; white-space: nowrap; }
+.top-share { border: 1px solid #bfdbfe; color: var(--blue-dark); background: var(--blue-soft); }
+.top-download { border: 1px solid var(--blue); color: #fff; background: var(--blue); box-shadow: 0 6px 14px rgba(37,99,235,.18); }
+.top-share:hover { border-color: var(--blue); background: #dbeafe; }
+.top-download:hover { background: var(--blue-dark); }
+@media (max-width: 620px) {
+  .topbar { gap: 8px; padding-inline: 10px; }
+  .brand { gap: 7px; }
+  .brand-mark { width: 35px; height: 35px; }
+  .brand-copy b { font-size: 13px; }
+  .top-share, .top-download { height: 33px; padding-inline: 8px; font-size: 9px; }
+}
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#overview">跳到整体流程图</a>
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="回到页首">
+      <span class="brand-mark">炫<small>AI</small></span>
+      <span class="brand-copy"><b id="brandTitle">炫萌AI行业蓝图</b><small id="brandSubtitle">母婴 · 快消 · 零售</small></span>
+    </a>
+    <div class="top-actions">
+      <button type="button" class="top-share" id="copyShareLink">复制链接</button>
+      <button type="button" class="top-download" id="downloadLocal">下载到本地</button>
+    </div>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  </header>
+
+  <nav class="scenario-tabs" id="scenarioTabs" aria-label="方案标签">
+    <button type="button" class="scenario-tab active" data-scenario="maternal"><b>母婴行业</b><small>安全信任到复购</small></button>
+    <button type="button" class="scenario-tab" data-scenario="fmcg"><b>快消行业</b><small>洞察到终端动销</small></button>
+    <button type="button" class="scenario-tab" data-scenario="retail"><b>零售行业</b><small>商品到全渠道履约</small></button>
+  </nav>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-watermark" aria-hidden="true">营销</div>
+      <div class="shell hero-head">
+        <div class="hero-copy">
+          <p class="eyebrow"><span id="heroEyebrowA">能源互联网营销服务系统</span><i></i><span id="heroEyebrowB">交互式业务蓝图</span></p>
+          <h1><span id="heroLineOne">一张电费单背后，</span><br><em><span class="title-product" id="heroTitleProduct">电网营销 2.0</span> <span class="title-question" id="heroTitleQuestion">怎样运转？</span></em></h1>
+          <p class="hero-lead" id="heroLead">从客户的一次申请、市场的一条信号，到装表接电、电量采集、电费结算与服务闭环。先看端到端主流程，再进入七大业务域逐步拆解。</p>
+          <div class="hero-actions">
+            <a href="#overview" class="button primary">先看整体流程 <span>↓</span></a>
+            <button type="button" class="button ghost" id="enterDomains">进入业务域讲解</button>
+          </div>
+          <div class="hero-metrics" id="heroMetrics" aria-label="流程蓝图规模">
+            <div><b>7</b><span>业务域</span></div>
+            <div><b>35</b><span>关键步骤</span></div>
+            <div><b>1</b><span>订单主线</span></div>
+            <div><b>3</b><span>跨域闭环</span></div>
+          </div>
+        </div>
+
+        <div class="order-preview" id="orderPreview" aria-label="端到端业务对象全旅程示意">
+          <div class="ticket-top">
+            <div>
+              <small>统一业务工单</small>
+              <b>高压业扩报装 · 增容</b>
+            </div>
+            <span class="status-badge">办理中</span>
+          </div>
+          <div class="ticket-number">NO. YX2-2026-01018</div>
+          <div class="ticket-progress">
+            <span class="done">受理</span><i></i><span class="done">勘查</span><i></i><span class="current">方案</span><i></i><span>验收</span><i></i><span>接电</span>
+          </div>
+          <div class="ticket-grid">
+            <div><small>客户</small><b>某智能制造企业</b></div>
+            <div><small>申请容量</small><b>2,500 kW</b></div>
+            <div><small>当前责任人</small><b>客户经理 · 方案岗</b></div>
+            <div><small>下一交接</small><b>计量装表</b></div>
+          </div>
+          <div class="ticket-flow">
+            <span>客户档案</span><span>业扩订单</span><span>计量点</span><span>结算账户</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell overview" id="overview">
+        <div class="overview-head">
+          <div>
+            <p class="section-kicker">全局 · 先看整张图</p>
+            <h2 id="overviewTitle">端到端总流程</h2>
+          </div>
+          <p id="overviewLead">点击任一节点，先查看说明，再进入对应业务域。</p>
+        </div>
+        <div class="overview-board">
+          <div class="blueprint-toolbar">
+            <div class="blueprint-legend">
+              <span><i class="blue"></i>主业务链</span>
+              <span><i class="gray"></i>市场 / 渠道触发</span>
+              <span><i class="red"></i>风险回流</span>
+            </div>
+            <p>点击任意节点先查看说明，再决定是否进入业务域</p>
+          </div>
+          <div class="blueprint-scroll">
+            <div class="blueprint-canvas">
+              <div class="blueprint-lanes" id="blueprintLanes" aria-hidden="true">
+                <div><span>入口层</span></div>
+                <div><span>受理与订单层</span></div>
+                <div><span>交付与闭环层</span></div>
+              </div>
+              <svg class="blueprint-lines" viewBox="0 0 1160 500" preserveAspectRatio="none" aria-hidden="true"></svg>
+              <div class="blueprint-nodes" id="overviewFlow"></div>
+            </div>
+          </div>
+          <div class="blueprint-detail" id="blueprintDetail" aria-live="polite"></div>
+          <div class="blueprint-support" id="blueprintSupport">
+            <span>跨域支撑</span>
+            <div><b>营配调</b><small>方案 · 接电 · 计量 · 抢修</small></div>
+            <div><b>财务 / 交易</b><small>结算 · 对账 · 市场响应</small></div>
+            <div><b>数据 / 风控</b><small>采集 · 分析 · 预警 · 整改</small></div>
+          </div>
+        </div>
+        <div class="overview-note"><span>阅读方法</span><p id="overviewNote">主链回答“一件事怎样被办完”；业务域回答“每个环节谁来做、用什么数据、在哪里控制”；跨域协同回答“为什么它不能在各专业系统里各自为战”。</p></div>
+      </div>
+    </section>
+
+    <section class="domains-section" id="domains">
+      <div class="shell">
+        <header class="section-head">
+          <div>
+            <p class="section-kicker">业务域 · 逐步拆解</p>
+            <h2 id="domainsTitle">七个业务域，读懂一张网的营销协同</h2>
+          </div>
+          <p class="section-head-copy" id="domainsCopy">步骤数按业务复杂度拆解，从 4 步到 6 步不等。选中业务域后，用本域流程图或“上一步／下一步”阅读；蓝色是当前环节，绿色是已读完成，红色只表示异常、阻断或退回。</p>
+        </header>
+
+        <p class="domain-scroll-hint">← 左右滑动切换业务域 →</p>
+        <div class="domain-tabs" id="domainTabs" role="tablist" aria-label="营销2.0业务域"></div>
+
+        <article class="domain-reader" id="domainReader">
+          <header class="domain-header">
+            <div class="domain-title-wrap">
+              <span class="domain-glyph" id="domainGlyph">客</span>
+              <div><small id="domainIndex">业务域 01 / 07</small><h3 id="domainName">客户与渠道</h3><p id="domainSummary"></p></div>
+            </div>
+            <div class="domain-roles"><small>主要参与角色</small><div id="domainRoles"></div></div>
+          </header>
+          <div class="domain-ai-control" id="domainAiControl"></div>
+          <div class="domain-ai-banner" id="domainAiBanner" hidden></div>
+
+          <div class="domain-flow-wrap">
+            <div class="domain-flow-head">
+              <div><span>本域流程图</span><small class="desktop-flow-hint">点击节点切换下方步骤说明</small><small class="mobile-flow-hint">← 左右滑动查看完整流程图 →</small></div>
+              <b id="domainProgressText">0 / 4</b>
+            </div>
+            <div class="domain-flowchart" id="domainSteps" aria-label="业务域流程图"></div>
+          </div>
+
+          <div class="step-stage" id="stepStage" aria-live="polite"></div>
+
+          <footer class="domain-pager">
+            <button type="button" id="domainPrev"><span>←</span><div><small>上一交接</small><b></b></div></button>
+            <div class="domain-pager-index"><small>当前步骤</small><b id="domainStepNumber">01 / 04</b></div>
+            <button type="button" id="domainNext" class="next"><div><small>下一交接</small><b></b></div><span>→</span></button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="collab-section" id="collab">
+      <div class="shell">
+        <header class="section-head">
+          <div><p class="section-kicker">跨域 · 三条闭环</p><h2 id="collabTitle">流程不是串行审批，而是三股流同时运转</h2></div>
+          <p class="section-head-copy" id="collabCopy">营销2.0公开资料强调营配调、财务、交易及外部数据的贯通。把复杂流程看成订单流、数据流和风险流，比把它背成一串部门名称更有用。</p>
+        </header>
+        <div class="collab-grid" id="collabGrid">
+          <article class="collab-card blue">
+            <div class="collab-head"><span>01</span><div><small>订单流</small><h3>一件事从受理走到归档</h3></div></div>
+            <div class="mini-flow">
+              <b>客户需求</b><i>→</i><b>统一工单</b><i>→</i><b>业务办理</b><i>→</i><b>计量结算</b><i>→</i><b>服务归档</b>
+            </div>
+            <p>统一客户、地址、订单与工单标识，才能把跨渠道、跨班组、跨专业的办理过程串起来。</p>
+          </article>
+          <article class="collab-card green">
+            <div class="collab-head"><span>02</span><div><small>数据流</small><h3>现场动作变成可用数据</h3></div></div>
+            <div class="mini-flow">
+              <b>装表接电</b><i>→</i><b>物联采集</b><i>→</i><b>电量冻结</b><i>→</i><b>结算 / 分析</b>
+            </div>
+            <p>计量资产、客户关系、采集事件、电量与账单应可追溯。同一份现场状态既服务结算，也服务服务、市场和风险分析。</p>
+          </article>
+          <article class="collab-card red">
+            <div class="collab-head"><span>03</span><div><small>风险流</small><h3>异常被看见，也能回到规则</h3></div></div>
+            <div class="mini-flow">
+              <b>规则模型</b><i>→</i><b>监测预警</b><i>→</i><b>现场核查</b><i>→</i><b>整改复核</b><i>↺</i><b>优化规则</b>
+            </div>
+            <p>风险控制不是最后一道审批，而是嵌在档案、工单、计量、电费与收费中的控制点；核查结果还要反馈到规则与培训。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="scope-section" id="scope">
+      <div class="shell scope-card">
+        <div>
+          <p class="section-kicker">口径 · 使用边界</p>
+          <h2 id="scopeTitle">这是一张参考业务蓝图</h2>
+        </div>
+        <div class="scope-copy">
+          <p id="scopeP1">本页是依据母婴、快消和零售行业常见业务与岗位思路整理的炫萌AI参考规划，不代表官方产品说明。</p>
+          <p id="scopeP2"><b>页面用于行业方案讨论和智能体规划，不构成法规、医疗、食品安全或投资建议。</b>实际落地应由企业业务、法规、质量、财务、数据安全负责人确认。</p>
+        </div>
+      </div>
+      <div class="shell scope-boundaries">
+        <article><span>01</span><h3>内容性质边界</h3><p>页面是参考业务蓝图，不是企业正式制度、SOP 或 ERP/CRM 厂商实施清单。岗位、审批、时限和系统边界需按企业现状裁剪。</p></article>
+        <article><span>02</span><h3>行业适用边界</h3><p>母婴、快消和零售采用通用业务框架；婴幼儿配方、特殊食品、化妆品、广告、冷链、生鲜、消防等行业要求应以适用法规和企业制度为准。</p></article>
+        <article><span>03</span><h3>炫萌AI责任边界</h3><p>AI 输出仅为识别、预测、建议、草稿或任务，不替代法规责任人、质量放行、财务审批、医疗建议、食品安全、退款和召回决定。</p></article>
+        <article><span>04</span><h3>数据与落地边界</h3><p>页面未使用企业真实客户、员工、供应商或儿童个人信息；落地前需完成数据分类分级、授权、权限、日志审计、模型评测与人工兜底设计。</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell"><span class="footer-mark" id="footerMark">2.0</span><p id="footerText">从一张工单，看见整个营销服务系统。</p><small>流程图讲解 · 离线交互读本</small></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>(function () {
+  const ai = (action, read, output, human) => ({ action, read, output, human });
+  const st = (title, short, description, roles, systems, inputs, outputs, controls, exceptions, handoff, agent) => ({
+    title, short, description, roles, systems, inputs, outputs, controls, exceptions, handoff, ai: agent
+  });
+
+  function laneBlueprint(rows) {
+    const width = 1160, height = 620, margin = 42, gap = 18;
+    const nodes = [], paths = [];
+    rows.forEach((row, r) => {
+      const direction = r % 2 === 0 ? 1 : -1;
+      const n = row.length, w = (width - margin * 2 - gap * (n - 1)) / n, y = 43 + r * 150;
+      const xs = row.map((_, i) => margin + (direction === 1 ? i : n - 1 - i) * (w + gap));
+      row.forEach((item, i) => nodes.push({ ...item, kind: r === 0 ? "entry" : r === rows.length - 1 ? "delivery" : "core", x: xs[i], y, w, h: 64 }));
+      for (let i = 0; i < n - 1; i++) {
+        if (direction === 1) paths.push({ type: "solid", d: `M${xs[i] + w} ${y + 32} H${xs[i + 1]}` });
+        else paths.push({ type: "solid", d: `M${xs[i]} ${y + 32} H${xs[i + 1] + w}` });
+      }
+      if (r < rows.length - 1) {
+        const end = direction === 1 ? n - 1 : 0, curX = xs[end] + w / 2;
+        const nextDir = (r + 1) % 2 === 0 ? 1 : -1, next = rows[r + 1];
+        const nw = (width - margin * 2 - gap * (next.length - 1)) / next.length;
+        const nx = margin + (nextDir === 1 ? 0 : next.length - 1) * (nw + gap) + nw / 2;
+        const sign = nx >= curX ? 1 : -1;
+        paths.push({ type: "solid", d: `M${curX} ${y + 64} V${y + 96} Q${curX} ${y + 108} ${curX + sign * 12} ${y + 108} H${nx - sign * 12} Q${nx} ${y + 108} ${nx} ${y + 120} V${y + 193}` });
+      }
+    });
+    paths.push({ type: "return", d: `M42 ${43 + 3 * 150 + 32} H18 V75 H42` });
+    return { nodes, paths, width, height, lanes: ["市场与洞察层","商品与供应层","运营与履约层","服务与增长层"] };
+  }
+
+  const maternalDomains = [
+    { id:"rnd", glyph:"研", name:"商品研发与合规", short:"安全第一的新品", summary:"把母婴消费者洞察、配方与商品企划、原料合规、检测注册和新品上市连成可追溯的新品链。", ai:{summary:"炫萌AI作为研发合规助手，汇总法规、原料、检测和历史客诉，辅助生成配方与资料清单，不替代法规责任人和最终签批。",data:"法规标准、原料库、检测报告、历史客诉、竞品与消费者研究",output:"配方/卖点建议、风险清单、资料草稿、上市评审摘要",guardrail:"高风险原料、功效宣称、婴幼儿配方与注册资料必须由法规/研发人员复核。"}, steps:[
+      st("消费者洞察与新品机会","机会洞察","汇总妈妈人群、月龄阶段、使用场景、价格带、竞品差评和渠道趋势，形成新品机会与安全底线。",["品类企划","消费者研究"],["CRM / 电商评论","趋势研究"],["搜索、评论和复购数据","竞品、价格与渠道趋势"],["机会地图","目标人群与场景","新品立项建议"],["不做医疗化承诺","数据来源和样本说明"],["样本偏差扩大研究","高风险宣称剔除"],"给研发合规输入真实需求而不是拍脑袋。",ai("聚类评论与搜索词，识别月龄场景、痛点和高风险宣称，生成机会卡。","评论/搜索/销量/竞品","新品机会与卖点草案","企划人员确认人群和优先级。")),
+      st("配方、配方成本与商品企划","配方企划","结合婴童安全标准、原料功能、成本、供应稳定性和感官体验形成配方方向、包装规格和价格带。",["研发","商品企划","成本"],["PLM","配方成本"],["机会卡与安全要求","可用原料与成本目标"],["配方方向","商品规格和成本区间","项目立项"],["禁用/限用原料校验","成本与供应可行性"],["配方不成熟转预研","成本不达标重选原料"],"把消费者需求转成可研发、可采购、可合规的商品定义。",ai("检索相似配方和原料知识，给出3套配方/包装/成本情景并标注证据。","原料库/法规/成本/历史配方","配方与规格候选","研发和法规共同评审，AI不签署配方。")),
+      st("原料合规、检测与注册备案","合规注册","核对原料、标签、宣称、检测项目与注册备案路径，形成送检、补正和批准计划。",["法规","质量","注册专员"],["法规知识库","检测 LIMS"],["配方与标签文案","销售地区法规","原料证书"],["合规差距清单","送检计划","注册/备案资料"],["法规版本与地区匹配","标签功效词审核","样品与报告一致"],["法规不满足改配方/宣称","补正资料逾期升级"],"新品只有拿到可上市合规结论后才能进入量产。",ai("抽取法规条款并比对配方/标签，生成差距表、送检清单和资料草稿。","法规/原料证/标签/检测","合规差距与补正草稿","法规负责人逐条确认并承担申报责任。")),
+      st("小试、消费者验证与上市评审","上市评审","组织感官/稳定性小试、母婴真实场景测试、包装与宣称评审，确认配方、供应、成本和上市节点。",["研发","供应链","品牌 / 销售"],["PLM","试制 / 测评"],["小试结果与稳定性","妈妈用户测试","成本、产能和渠道计划"],["上市评审结论","最终 BOM / 标签版本","首批供应与渠道计划"],["安全、合规、质量一票否决","包装与渠道一致","首批数量和风险预案"],["小试失败回研发","首批供应不足调整上市节奏"],"研发合规成果转成可生产、可营销、可召回的商品版本。",ai("汇总小试、投诉预测和评审材料，自动生成风险清单与上市检查表。","小试/测评/成本/BOM","上市评审摘要和未决项","跨部门评审会对安全与上市作最终决定。"))
+    ]},
+    { id:"quality", glyph:"质", name:"供应质量与追溯", short:"批次到召回", summary:"从供应商准入、原料到货、批次生产、质检放行到效期/召回，保证母婴产品安全可追溯。", ai:{summary:"炫萌AI作为质量与追溯分析员，辅助供应商风险评分、检验异常识别、批记录核查和召回范围测算。",data:"供应商、原料批次、工单、IPQC/FQC、留样、投诉与效期",output:"风险评分、异常预警、批记录差异、召回模拟",guardrail:"检验判定、放行、召回和监管报告必须由质量负责人/授权人确认。"}, steps:[
+      st("供应商准入与原料风险评估","供应商准入","审核资质、工厂审核、原料安全、稳定性、产能和追溯能力，建立合格供应商与原料风险等级。",["采购","供应商质量","研发"],["SRM","供应商档案"],["资质、审核与样品报告","原料风险与业务量"],["合格供方与等级","原料风险清单","年度审核计划"],["证照有效与现场审核","关键原料双供","风险等级复核"],["审核不通过不采购","单一来源建立保供方案"],"供应商和原料风险在采购前被识别。",ai("汇总审核报告、证照和到货历史，生成风险评分与审核问题。","SRM/证照/审核/质量事件","供应商风险卡与整改建议","供应商质量负责人确认准入。")),
+      st("预测、生产计划与批生产","生产批记录","根据渠道预测、效期和产能安排批次，执行配方、称量、混合、灌装/包装和清场，保留完整电子批记录。",["计划","生产","质量"],["MES / ERP 生产","电子批记录"],["渠道预测与库存","生效配方和工艺","原料批次与产线计划"],["生产工单与批次","电子批记录","成品/半成品批号"],["称量双人复核","清场与防混批","关键参数受控"],["偏差暂停放行","原料批次异常隔离"],"批记录把配方变成可追溯实物批次。",ai("实时比对投料、参数和批记录，识别漏项/偏差并生成偏差草稿。","工单/称量/设备/批记录","实时偏差与批记录摘要","操作复核和质量放行不被AI替代。")),
+      st("来料、过程与成品检验","检验放行","按风险完成原料、包材、过程、成品和留样检验；不合格隔离并评审，合格后按批次放行。",["IQC/IPQC/FQC","质量"],["LIMS / QMS","ERP 质量"],["抽样与检验规范","设备、环境与批记录","留样和稳定性计划"],["检验报告","合格/不合格状态","放行与隔离库存"],["检验状态互锁","仪器效期与方法", "OOS/OOT 调查"],["不合格隔离评审","OOS 不得直接复检放行"],"检验状态决定物料和成品能否继续流动。",ai("识别趋势/OOT，关联原料、设备和班次，生成异常簇与调查建议。","检验/设备/环境/批记录","趋势预警和调查清单","质量人员按方法学完成OOS调查和判定。")),
+      st("批次谱系、效期与追溯召回","追溯召回","关联原料批次、包材、工单、工序、检验、分销和消费者，管理效期/先进先出，必要时模拟召回范围。",["质量","供应链","渠道","客服"],["追溯平台","WMS/CRM"],["批次谱系与库存","出库与分销去向","投诉与不良事件"],["追溯树","效期/库存预警","召回/冻结清单"],["先进先出与效期","正反向追溯完整性","召回审批和记录"],["谱系断点专项补齐","安全事件立即冻结上报"],"可在数分钟内回答“用了哪批原料、卖给了谁”。",ai("根据投诉/检验异常反查原料批次和去向，生成受影响库存与客户清单草案。","谱系/库存/订单/投诉","召回范围模拟与通知草稿","质量负责人决定冻结、召回和监管沟通。")),
+      st("质量事件、CAPA 与供应商改进","质量改进","对投诉、偏差、OOS、召回和供应异常进行分级调查，完成围堵、根因、纠正预防与有效性验证，并反馈研发、供应商和生产。",["质量","研发","供应商质量","生产"],["QMS CAPA","知识库","SRM"],["投诉、检验和批记录偏差","召回/供应商/现场证据","围堵与纠正措施"],["CAPA 报告","供应商/工艺/配方改进","质量知识更新"],["根因与措施对应","有效性和关闭门槛","跨部门责任与时限"],["措施无效重新打开","重大安全事件升级召回和监管"],"质量闭环让一次问题改变配方、供应商、工艺或培训，而不只是处理一个批次。",ai("聚合投诉/检验/偏差找重复模式与可能根因，生成 CAPA 草稿和验证计划。","投诉/检验/批记录/供应商","根因假设与 CAPA 草稿","质量负责人组织调查、批准措施并验证。"))
+    ]},
+    { id:"growth", glyph:"营", name:"渠道会员与内容", short:"种草到复购", summary:"把渠道准入、内容种草、会员私域、促销活动和复购召回连成合规增长的客户经营链。", ai:{summary:"炫萌AI作为母婴内容与会员运营助手，生成分月龄内容、活动与召回建议，并检查功效宣称与触达频次。",data:"会员、月龄、购买、内容互动、渠道、优惠和授权",output:"人群分层、内容/活动建议、触达时机、合规提示",guardrail:"医疗化/绝对化宣称、价格促销与高频触达需品牌、法务和运营确认。"}, steps:[
+      st("渠道准入与产品分销","渠道准入","按平台/门店资质、客群、价格秩序和服务能力选择渠道，配置授权商品、区域和首批铺货。",["渠道运营","法务 / 销售"],["渠道 CRM","价格秩序"],["渠道画像与资质","商品与区域授权"],["准入结论","授权商品/区域","首批铺货计划"],["渠道与授权一致","价格和窜货条款"],["资质不全不授权","价格冲突限制供货"],"选择适合品牌信任和母婴人群的渠道。",ai("分析渠道客群与历史表现，推荐适配商品/内容并标出价格与合规风险。","渠道/销售/价格/评价","渠道画像和铺货建议","渠道负责人确认授权和价格秩序。")),
+      st("种草内容与科学沟通","内容种草","围绕月龄、场景和真实问题生成内容选题、达人矩阵与素材，对外只做可证据支持的科学沟通。",["品牌","内容运营","法务"],["内容中台","素材 DAM"],["人群洞察与卖点证据","达人/渠道与法规词库"],["内容日历","素材和达人计划","投放与互动标签"],["功效词审核","素材版本与证据","未成年人/隐私保护"],["违规内容下架","低效内容停止投放"],"内容既要有吸引力，也不能越过母婴安全与宣称边界。",ai("按宝宝月龄和使用场景生成多版本脚本/标题，并标注需证据支持的卖点。","素材/评论/法规/人群","内容脚本与违规词预警","品牌与法务审稿后才能发布。")),
+      st("会员分层、私域服务与复购","会员经营","建立宝宝月龄、购买品类、渠道、互动和服务偏好标签，提供分阶段提醒、专属权益与召回，不制造焦虑。",["CRM 运营","客服","门店/私域"],["会员 CRM","企微/小程序"],["交易、月龄和互动","授权与触达偏好","权益与服务记录"],["分群与生命周期任务","个性化权益","复购/流失预警"],["敏感标签与授权","触达频次与退订","价格和权益一致"],["高投诉/退订立即降频","月龄标签错误纠正"],"让会员感到被理解，而不是被过度营销。",ai("根据月龄和购买周期预测补货/换阶窗口，生成个性化内容和服务待办。","会员/交易/互动/授权","分群、触达时机与文案草案","CRM运营确认频控、权益与授权。")),
+      st("促销活动、渠道费用与复盘","增长复盘","设计新客、组合装、会员日和渠道活动，控制折扣、库存、价格秩序和费用核销，复盘拉新/复购/毛利。",["品牌","电商","渠道","财务"],["活动平台","BI"],["人群与渠道目标","毛利、库存和预算","活动执行与费用凭证"],["活动方案与预算","核销/ROI","价格与渠道复盘"],["折扣审批与价保","费用凭证与预算","价格秩序监测"],["亏损/窜货活动停止","费用异常进入核销复核"],"增长活动必须同时看新客、复购、毛利和价格秩序。",ai("模拟折扣/组合对销量、毛利和库存的影响，识别异常费用与潜在窜货。","价格/库存/订单/费用","活动情景与 ROI 预警","品牌、渠道和财务确认方案与核销。"))
+    ]},
+    { id:"fulfilment", glyph:"履", name:"订单履约与会员服务", short:"订单到满意", summary:"全渠道订单、库存分配、效期批次、仓配、签收、退换和母婴咨询客诉，形成交付与反馈闭环。", ai:{summary:"炫萌AI作为履约与服务助手，辅助订单风险识别、智能分配、退换原因聚类和客服答复，不得绕过库存、效期和售后政策。",data:"渠道订单、库存批次、效期、仓配、签收、退换和会话",output:"履约风险、分配建议、客服草稿、原因聚类",guardrail:"价格、库存扣减、退款、召回和医疗建议需系统规则与人工确认。"}, steps:[
+      st("全渠道订单与支付校验","订单接入","聚合电商、门店、小程序和经销订单，校验商品、价格、地址、支付、发票和风险，生成统一订单。",["电商运营","客服","风控"],["OMS / 支付","CRM"],["渠道订单与支付回执","库存/价格/活动规则"],["统一订单","异常/风控标记","发票与通知任务"],["重复/异常订单拦截","价格、地址和支付校验"],["支付不明挂起","疑似欺诈人工复核"],"订单成为库存、仓配、结算和服务的统一对象。",ai("识别地址异常、疑似刷单、赠品/价格冲突，生成客服确认话术。","订单/支付/地址/历史","风险评分与确认草稿","风控或客服确认后释放或取消。")),
+      st("库存批次分配与效期管理","库存分配","按渠道规则、区域仓、批次效期、渠道库存和会员承诺分配库存，生成履约仓与配送方式。",["供应链","仓储","渠道"],["OMS/WMS","库存中心"],["订单、可用库存与效期","仓网、承诺时效和成本"],["库存预留","履约仓与批次建议","缺货/拆单结果"],["先进先出/效期阈值","渠道与库存所有权","超卖拦截"],["库存异常转仓","临期不可售批次隔离"],"分配同时平衡有货、效期安全和成本时效。",ai("预测订单履约风险，推荐仓/批次/拆单方案，识别临期与超卖风险。","库存/效期/仓网/订单","分配与拆单建议","供应链按规则确认，库存事务由系统执行。")),
+      st("拣货、包装、配送与签收","仓配签收","按批次/效期拣货复核、防震包装、交接承运，配送至客户/门店并记录签收、破损、拒收与冷链/温控异常。",["仓库","承运商","客服"],["WMS/TMS","签收平台"],["拣货任务与批次","包装规范与温控要求"],["出库/配送/签收记录","异常回单","售后触发"],["扫描复核与包装检查","签收凭证","温控/破损异常隔离"],["拒收/破损转退回","配送异常联系客户改约"],"交付结果和异常事实直接进入售后与结算。",ai("预测延误/破损风险，生成客户通知、承运商催办和异常处置建议。","TMS/温控/回单/天气","延误预警与通知草稿","客服/物流确认赔付、改约和通知。")),
+      st("退换货、客服咨询与质量反馈","服务闭环","受理退换、破损、使用咨询、过敏/质量投诉，判断政策与安全等级，联动退款、库存、质量调查和会员挽回。",["客服","售后仓库","质量","会员运营"],["客服工单","售后/WMS","QMS"],["订单/签收与客户描述","退换政策、证据和授权","历史购买/投诉"],["退换/退款工单","退回隔离与质量事件","客户答复与体验标签"],["身份/订单与政策校验","健康安全事件升级","退款与库存状态互锁"],["质量投诉立即升级","非质量原因进入会员挽回"],"售后不仅解决一单，还回流质量、内容和会员经营。",ai("自动归类退换原因，草拟合规答复并关联可能的批次/内容/物流问题。","会话/订单/批次/投诉","原因聚类、答复草稿与升级建议","涉及健康、质量和退款由授权人员确认。"))
+    ]},
+    {id:"finance",glyph:"财",name:"经营财务与风险闭环",short:"预算到利润与合规",summary:"把预算费用、收入成本、库存退货、数据合规和经营风险汇总到品牌/渠道/产品盈利与下一轮经营决策。",ai:{summary:"炫萌AI作为经营分析与风险预警助手，解释毛利/费用/库存/退货偏差并生成场景建议，不替代财务核算、审批、审计和合规责任。",data:"预算、收入、成本、费用、库存、退货、价格、合规事件与经营目标",output:"利润桥、风险预警、情景模拟、经营摘要与改进行动",guardrail:"会计确认、预算审批、税务、合同、广告合规和重大经营决策由授权责任人确认。"},steps:[
+      st("年度预算、渠道费用与滚动预测","预算预测","把销售目标、渠道费用、品牌投入、供应/质量成本和现金流转成年度/季度预算，按实际滚动修正。",["财务 BP","品牌","销售 / 渠道"],["预算 / FP&A","BI"],["销售与渠道计划","费用、成本、人员和现金目标"],["预算与责任中心","滚动预测","费用/现金缺口"],["预算口径和版本","费用授权与预算占用","现金流安全边界"],["预算不可行调整目标","重大偏差进入经营会"],"让增长投入、供应能力和现金目标在同一预算上平衡。",ai("汇总合同/活动预测，模拟费用和收入情景，识别预算缺口与超支风险。","预算/活动/订单/费用/现金","滚动预测与费用情景","财务和业务负责人确认预算与调整。")),
+      st("收入确认、渠道费用与应收","收入费用","依据订单签收/退货/折让确认收入，核对平台/经销/门店费用和应收回款，管理坏账与渠道信用。",["财务会计","应收","渠道 / 电商"],["ERP 财务","结算 / 开票"],["签收、退货、折让与发票","渠道费用与回款流水"],["收入与应收","渠道费用/信用","现金回款与逾期"],["收入与退货期间匹配","费用凭证/预算","信用额度与回款核销"],["回款差异挂账","坏账/渠道信用冻结"],"把渠道增长转成可确认、可回款的收入。",ai("匹配订单/签收/退货/回款，识别异常应收、费用与信用风险。","订单/签收/发票/回款/信用","应收风险和现金预测","财务确认账务、信用与催收。")),
+      st("商品成本、库存与退货质量成本","盈利成本","归集原料/生产/采购、仓储物流、平台费、退货报废和质量召回成本到产品/渠道/订单，核算毛利。",["成本会计","供应链","质量"],["成本核算","库存/退货/质量"],["BOM/采购/生产成本","库存、退货、报废和召回"],["商品/渠道成本","库存跌价与退货成本","产品盈利"],["成本口径和分摊","库存/退货状态","重大报废和召回审批"],["成本异常调查","退货原因影响定价/供应"],"让每个产品和渠道的毛利能解释、能改善。",ai("构建商品利润桥，识别高退货/高仓配/召回成本和降本机会。","成本/费用/退货/库存/质量","产品盈利与降本建议","财务与供应链确认数据和行动。")),
+      st("数据隐私、广告合规与质量风险监测","合规风险","监测会员/儿童个人信息、授权、广告功效、价格促销、产品质量和渠道合同风险，形成预警、整改和证据。",["法务 / 合规","信息安全","质量 / 品牌"],["合规监测","隐私 / 内容审核","QMS"],["授权、营销、投诉、广告和合同","法规词库与内部制度"],["风险事件","下架/整改/培训任务","合规证据包"],["最小授权和儿童数据保护","广告/医疗化宣称","事件分级和时限"],["高风险内容立即下架","重大质量/隐私事件上报"],"让增长和 AI 应用始终建立在合法授权与安全证据上。",ai("扫描内容/授权/投诉和合同异常，给风险分级、法规依据和整改草稿。","广告/授权/投诉/合同/法规","风险预警与整改草稿","法务、信息安全与质量负责人裁定。")),
+      st("经营复盘、风险预警与资源回流","经营闭环","贯通收入、毛利、费用、库存、退货、质量、会员、渠道和现金流，开展月度复盘并把结果反馈预算、商品与渠道策略。",["经营管理","财务","品牌 / 销售 / 供应链"],["BI / 经营驾驶舱","预算 / S&OP"],["端到端经营数据","预算目标与风险事件","改进行动与责任人"],["经营复盘","利润/现金改善项目","下一轮预算和资源分配"],["指标口径和数据血缘","风险阈值与责任人","改进效果验证"],["重大偏差专项","跨部门冲突升级"],"最后把经营结果反馈到下一轮商品、渠道、供应和 AI 投入。",ai("自动生成经营摘要、利润/费用/退货归因和改进任务，模拟资源重配效果。","经营/财务/供应/渠道/风险","经营摘要与情景建议","经营会确认归因、预算和行动。"))
+    ]}
+  ];
+  const maternalRows = [
+    [{id:"m-opportunity",domain:"rnd",step:0,icon:"洞",tag:"机会洞察",title:"消费者与新品机会",brief:"月龄、场景、差评与价格带"},{id:"m-formula",domain:"rnd",step:1,icon:"研",tag:"商品企划",title:"配方与规格企划",brief:"安全、成本、感官与供应链"},{id:"m-compliance",domain:"rnd",step:2,icon:"规",tag:"合规注册",title:"法规、检测与备案",brief:"原料、标签、宣称与送检"},{id:"m-launch",domain:"rnd",step:3,icon:"审",tag:"上市评审",title:"小试与上市评审",brief:"稳定性、用户测试与首批计划"}],
+    [{id:"m-supplier",domain:"quality",step:0,icon:"供",tag:"供应商",title:"供应商与原料风险",brief:"准入、审核、双供与年度复核"},{id:"m-batch",domain:"quality",step:1,icon:"产",tag:"批生产",title:"计划与电子批记录",brief:"称量、工艺、清场与批号"},{id:"m-inspect",domain:"quality",step:2,icon:"检",tag:"检验放行",title:"来料 / 过程 / 成品",brief:"隔离、检验、OOS 与放行"},{id:"m-trace",domain:"quality",step:3,icon:"溯",tag:"追溯召回",title:"效期与批次召回",brief:"原料、工单、库存与客户去向"}],
+    [{id:"m-channel",domain:"growth",step:0,icon:"渠",tag:"渠道准入",title:"渠道与授权分销",brief:"客群、资质、价格与区域"},{id:"m-content",domain:"growth",step:1,icon:"内",tag:"内容种草",title:"科学沟通与内容",brief:"月龄场景、证据与达人素材"},{id:"m-member",domain:"growth",step:2,icon:"会",tag:"会员私域",title:"会员分层与复购",brief:"月龄、购买周期、权益与频控"},{id:"m-promo",domain:"growth",step:3,icon:"效",tag:"增长复盘",title:"促销、费用与 ROI",brief:"拉新、复购、毛利和价格秩序"}],
+    [{id:"m-order",domain:"fulfilment",step:0,icon:"单",tag:"订单接入",title:"全渠道订单校验",brief:"商品、价格、支付、地址与风险"},{id:"m-stock",domain:"fulfilment",step:1,icon:"配",tag:"库存分配",title:"批次效期与仓配分配",brief:"可用库存、先进先出与承诺"},{id:"m-ship",domain:"fulfilment",step:2,icon:"送",tag:"仓配签收",title:"拣货、包装与签收",brief:"批次复核、破损拒收与温控"},{id:"m-service",domain:"fulfilment",step:3,icon:"服",tag:"服务闭环",title:"退换、咨询与质量反馈",brief:"退款、隔离、质量事件与会员挽回"},{id:"m-finance",domain:"finance",step:4,icon:"财",tag:"经营闭环",title:"预算、利润与合规复盘",brief:"预算、现金、毛利、风险与资源回流"}]
+  ];
+
+  const fmcgDomains = [
+    {id:"market",glyph:"市",name:"市场洞察与商品企划",short:"趋势到新品",summary:"消费者洞察、品类机会、新品概念、定价包装和上市评审。",ai:{summary:"炫萌AI作为市场与商品企划助手，聚类消费者声音、预测趋势和模拟定价/组合，不替代品牌和商业评审。",data:"社交/电商评论、销量、渠道、价格、竞品和成本",output:"趋势卡、概念草案、定价情景和评审摘要",guardrail:"功效/广告宣称、价格和食品安全承诺需品牌、法务、研发确认。"},steps:[
+      st("消费者与趋势洞察","趋势洞察","聚合社交、电商评论、搜索、渠道和终端反馈，识别场景、口味、成分、包装和价格趋势。",["市场研究","品牌策略"],["社交/电商数据","BI"],["评论、搜索、销量","竞品与区域趋势"],["趋势卡","人群与场景","机会优先级"],["样本与来源说明","异常声量识别"],["数据偏差扩大调研","高风险趋势专项"],"把碎片声音转成可验证的商业机会。",ai("主题聚类评论与趋势，生成机会卡并给出证据与置信度。","评论/搜索/销量/竞品","趋势与人群场景草案","市场研究确认样本和优先级。")),
+      st("新品概念、定位与商品组合","新品企划","定义产品概念、口味/成分、规格、包装、价格带和上市渠道，评估与现有品牌的 cannibalization 和组合。",["品牌","研发","商品企划"],["PLM","创新管理"],["趋势卡与品牌战略","成本、产能与渠道"],["新品概念","产品规格与价格带","上市渠道组合"],["品牌/产品组合","目标成本与可行性"],["概念测试失败迭代","与既有产品冲突重定位"],"形成有清晰人群、卖点和商业边界的新品。",ai("生成多组概念/名称/包装方向并模拟组合冲突。","趋势/品牌/成本/竞品","概念草案与测试问卷","品牌与研发评审决定方向。")),
+      st("定价、包装与渠道策略","价格策略","制定建议零售价、渠道价、促销深度、毛利和价格保护规则，选择重点区域/渠道。",["定价","渠道","财务"],["价格管理","BI"],["成本、竞品与品牌定位","渠道费和促销预算"],["价格带与价盘","包装规格","渠道上市策略"],["渠道价差和最低毛利","促销价保","区域控价"],["毛利不达标重算","渠道冲突调整策略"],"价格与渠道策略为后续分销和促销建立边界。",ai("模拟不同价格、促销和渠道组合的销量/毛利/份额。","成本/竞品/渠道/弹性模型","定价与促销情景","定价委员会确认价盘。")),
+      st("上市评审、试销与放大","上市评审","综合消费者测试、渠道接受、供应、法规和毛利，决定上市区域、首批量、营销资源和复盘节点。",["品牌","销售","供应链"],["项目 / 评审","BI"],["概念测试和试销","供应、法规与财务结论"],["上市/不上市决定","首批区域与数量","营销和复盘计划"],["上市闸门","首批供应与费用","试销指标"],["试销未达门槛不放大","供应不足延期"],"让新品从概念进入可控试销，而不是一次性压货。",ai("汇总试销和评审材料，生成风险、缺项和上市建议。","测试/试销/供应/财务","上市评审摘要","跨部门评审作最终决定。"))
+    ]},
+    {id:"supply",glyph:"供",name:"计划供应与生产质量",short:"预测到批次",summary:"S&OP、分仓补货、生产计划、采购供应、质量检验与批次追溯。",ai:{summary:"炫萌AI作为计划与质量分析助手，做需求/缺货/效期预测、排产建议、异常批记录核查与召回模拟。",data:"销量、渠道库存、预测、产能、原料、批记录、检验和物流",output:"需求预测、补货/排产建议、风险预警、追溯模拟",guardrail:"生产/检验/放行/召回由计划、生产和质量责任人确认。"},steps:[
+      st("S&OP、需求预测与分仓补货","需求计划","汇集销售、渠道库存、促销、天气和节庆形成共识预测，平衡产能、库容与效期，生成分仓补货。",["需求计划","销售","供应链"],["S&OP / APS","库存中心"],["销量、渠道库存与活动","产能、库容与交货周期"],["共识预测","补货/调拨计划","缺货和效期风险"],["预测版本与冻结期","渠道真实库存","效期和批量约束"],["大促偏差滚动修正","短缺触发优先级分配"],"使供应跟随真实动销而不是塞满渠道。",ai("按 SKU-仓-周预测需求，识别缺货/临期/大促风险并给补货建议。","POS/订单/库存/活动/天气","预测与补货建议","计划员确认异常和冻结区。")),
+      st("产能、排产与原料采购","计划采购","依据预测、库存、批次和产线能力安排生产/委外与原料采购，平衡换线、批次、效期和成本。",["生产计划","采购","工厂"],["APS / ERP","SRM"],["需求计划与库存","BOM、产能、交货期"],["生产/采购计划","原料到货与排产"],["齐套与关键料","换线和最小批量","供应商交期"],["缺料调整排产","供应商失联转替代"],"把需求计划变成物料与产线承诺。",ai("检查物料齐套和产线瓶颈，给排产/催料/替代建议并预测缺货影响。","MRP/产能/在途/订单","排产与催料建议","计划和采购确认调整。")),
+      st("工厂生产、批记录与效率","生产执行","按工单完成称量、混合、灌装、包装、清场和报工，记录批次、参数、损耗、停机和人员。",["工厂班组","生产管理"],["MES / SCADA","ERP 生产"],["生产工单与工艺","物料批次与设备状态"],["批记录与报工","在制/损耗/停机","成品批次"],["关键参数与清场","防混批和批次一致","报工与损耗"],["偏差暂停并隔离","设备故障调整排产"],"批记录把生产效率与质量追溯连接起来。",ai("实时比对参数、产出与停机，提示偏差、损耗异常和可能原因。","设备/工艺/报工/批记录","效率与偏差提示","班组长和 QA 确认处置。")),
+      st("质量检验、放行与追溯召回","质量追溯","执行原料/过程/成品检验与留样，放行后关联供应商批次、工厂、仓储、经销商与门店，必要时召回。",["QA/QC","仓储","销售"],["LIMS/QMS","追溯/WMS"],["检验与批记录","库存、出库和经销商流向"],["检验放行","追溯树","召回/冻结清单"],["OOS 调查与放行","批次谱系","召回审批"],["不合格隔离","谱系断点补录"],"让质量问题可以快速定位、冻结和召回。",ai("根据检验/投诉识别异常批次簇，模拟受影响库存与客户。","检验/批记录/库存/流向/投诉","风险批次与召回草案","质量和授权负责人决定召回。"))
+    ]},
+    {id:"channel",glyph:"渠",name:"渠道分销与终端执行",short:"铺货到动销",summary:"经销商、终端门店、订单促销、铺货陈列、费用核销和窜货管理。",ai:{summary:"炫萌AI作为渠道运营助手，评估经销商/门店、推荐铺货组合、识别陈列和费用异常，不替代合同和费用审批。",data:"经销商、门店、订单、库存、拜访、陈列照片、促销费用",output:"渠道画像、铺货建议、缺货/陈列/窜货预警、费用核查",guardrail:"合同、返利、费用核销和处罚需渠道与财务确认。"},steps:[
+      st("经销商与终端准入","渠道准入","评估经销商资金、仓储、配送、终端覆盖与价格执行，建立授权区域、产品和信用。",["渠道销售","信用 / 法务"],["DMS / CRM","信用平台"],["资质、覆盖和经营数据","区域策略与信用政策"],["准入与授权","信用额度","终端地图"],["区域/价格与授权","信用与库存能力"],["信用不足限制赊销","跨区冲突不授权"],"建立可控的渠道网络与责任边界。",ai("整合覆盖、动销、信用和库存，给经销商分层与风险建议。","DMS/信用/拜访/订单","渠道画像与准入建议","渠道和信用负责人确认。")),
+      st("经销商订单、库存与促销","渠道订单","接收补货订单，校验库存、信用、促销和区域，执行促销/组合装，跟踪经销商真实库存与动销。",["经销商","渠道运营","财务"],["DMS/OMS","促销/信用"],["订单、库存与信用","促销、价盘和返利"],["经销商订单","库存/促销/信用占用","补货与活动执行"],["价格区域与信用","渠道库存真实性","促销库存对应"],["压货/临期预警","价格异常暂停"],"订单要服务真实动销，防止压货和价格失控。",ai("识别压货、临期、异常补货和价格倒挂风险，建议订单/组合。","订单/库存/价格/促销","订单风险与促销建议","渠道和财务确认信用/价格。")),
+      st("终端铺货、陈列与缺货","终端执行","按门店画像配置必分销 SKU、陈列面、堆头和拜访任务，记录铺货、缺货、竞品与执行照片。",["业务代表","门店","渠道运营"],["SFA/巡店","图像识别"],["门店画像与任务","拜访、货架与库存"],["铺货/陈列结果","缺货与补货任务","执行评分"],["必分销清单","照片与定位","陈列标准"],["缺货/假陈列整改","数据造假复核"],"让品牌策略真正落到终端货架。",ai("识别陈列/缺货照片，检查拜访与订单异常，生成补货/整改任务。","货架照片/拜访/库存/订单","陈列评分与补货建议","业务主管复核照片与整改。")),
+      st("促销费用申请、核销与 ROI","费用核销","管理经销商/门店促销、陈列、返利与费用申请，基于真实执行和凭证核销，分析费用到销售。",["渠道","财务","业务代表"],["费用管理","BI"],["活动方案与预算","执行照片、订单和费用凭证"],["费用核销","ROI/费用率","异常与调整"],["预算/权限","执行与销售可关联","凭证查重"],["执行不足不核销","虚假费用调查"],"费用必须换来看得见的执行和可追踪的动销。",ai("核验执行证据与订单，识别重复/异常报销并预测活动 ROI。","申请/照片/订单/历史费用","核销建议与异常清单","渠道和财务审批核销。")),
+      st("窜货、价盘与渠道风险","渠道风控","监测跨区扫码、低价、线上乱价、库存和经销商信用异常，派发调查与处罚/整改。",["渠道风控","销售","法务"],["一物一码","价格监测"],["扫码/区域/价格线索","合同与处罚规则"],["窜货/乱价事件","冻结或处罚","整改闭环"],["证据与规则","跨区判定","处罚审批"],["争议复核","重大窜货升级"],"渠道风控保住价盘、利润和经销商公平。",ai("关联扫码、订单、物流和价格证据，给异常图谱与调查提纲。","扫码/订单/物流/价格","疑似窜货图谱","渠道/法务确认事实与处罚。"))
+    ]},
+    {id:"growth",glyph:"增",name:"履约增长与经营复盘",short:"全渠道到利润",summary:"全渠道库存、订单路由、仓配签收、内容会员、增长复盘和经营闭环。",ai:{summary:"炫萌AI作为增长与履约助手，优化订单路由、会员触达、内容和经营分析，不替代价格、退款和库存控制。",data:"订单、全渠道库存、仓配、会员、内容、价格、费用和财务",output:"路由/触达建议、风险预警、经营摘要",guardrail:"库存分配、价格、退款、广告宣称和费用需系统规则与人工确认。"},steps:[
+      st("全渠道库存与订单路由","库存订单","统一电商、经销商、门店和直营库存与订单，按承诺、成本、库存和区域选择履约仓/门店/经销商。",["电商","供应链","仓储"],["OMS/IOMS","WMS/门店库存"],["订单/库存与履约规则","成本、时效与区域"],["统一订单池","仓/店路由","拆单与缺货处理"],["库存所有权与可用量","超卖拦截","规则版本"],["异常缺货转调拨","渠道冲突人工确认"],"库存可见和路由决定履约成本与体验。",ai("预测订单风险，推荐仓/店路由、拆单和替代商品。","订单/库存/仓网/成本/天气","路由与拆单建议","供应链按规则确认异常。")),
+      st("仓配、交付与签收","仓配签收","执行拣货、复核、包装、承运交接、配送/自提和签收，记录破损、拒收、时效与费用。",["仓库","承运","门店"],["WMS/TMS","签收"],["拣货任务与包装","承运与客户预约"],["出库/配送/签收","异常回单","运费结算"],["扫描复核","时效/温控/危险品","签收凭证"],["破损拒收转售后","运费异常复核"],"交付数据同时服务售后、结算和承运绩效。",ai("预测延误/破损，生成客户通知、承运催办与费用异常提示。","TMS/天气/回单/运费","履约预警与通知草稿","物流/客服确认赔付和通知。")),
+      st("内容、会员与渠道增长","会员内容","基于购买、内容互动和渠道偏好进行分层，生成内容/优惠/会员触达，控制频次与品牌体验。",["品牌","CRM","电商"],["内容/CRM","CDP"],["会员与互动","授权、频控和价格"],["分群与内容","优惠/触达任务","转化/退订"],["隐私授权","频控与宣称","优惠毛利"],["投诉/退订降频","无效活动停止"],"增长任务围绕真实人群、内容与授权。",ai("生成人群、内容和优惠草案，预测响应并识别疲劳/投诉风险。","会员/互动/订单/优惠","分群、内容与优惠建议","CRM/品牌确认频控和价格。")),
+      st("经营复盘、预测与资源回流","经营闭环","贯通销量、库存、费用、毛利、渠道、交付和会员指标，复盘预测/供应/促销偏差并调整下一周期。",["经营管理","财务","销售/供应链"],["BI","S&OP"],["端到端经营数据和改进任务","预算/目标与风险"],["经营复盘","改进项目","下一轮预测/预算/费用策略"],["指标口径与数据血缘","改进责任人和时限","效果验证"],["指标异常立项","跨部门冲突升级"],"让一线数据和费用回到下一轮经营决策。",ai("自动生成经营摘要、异常归因和改进任务草稿，关联订单/渠道/库存证据。","销售/费用/库存/履约/财务","经营摘要与根因假设","经营会确认归因、目标和行动。"))
+    ]},
+    {id:"finance",glyph:"财",name:"经营财务与风险闭环",short:"费用到利润与合规",summary:"把预算费用、渠道返利、收入成本、库存/退货、食安广告合规和经营复盘连成品类/渠道/客户盈利闭环。",ai:{summary:"炫萌AI作为经营与风险助手，识别费用/毛利/渠道/合规异常并模拟情景，不替代财务核算、审批、食品安全和法务判断。",data:"预算、订单、渠道费用、返利、成本、库存、退货、广告和经营指标",output:"盈利桥、费用异常、风险预警、情景模拟和改进行动",guardrail:"账务确认、预算审批、食品安全、广告宣称、合同和付款由授权责任人确认。"},steps:[
+      st("年度预算、费用池与滚动预测","预算预测","把销量、渠道费用、促销/返利、品牌投入、供应成本、渠道信用和现金目标转成滚动预算与情景。",["FP&A","销售","品牌 / 渠道"],["预算","BI"],["销售/活动/费用计划","毛利、库存和现金目标"],["预算与费用池","滚动预测","缺口与风险"],["预算口径和审批","费用占用与预留","现金/信用边界"],["偏差大滚动修正","预算不足调整活动"],"让费用、销量、供应与现金在同一预算上平衡。",ai("预测费用/返利/回款并模拟不同活动组合对毛利和现金影响。","预算/活动/订单/费用/回款","预算情景与费用建议","财务和业务负责人确认预算。")),
+      st("收入、返利、费用与应收账款","收入费用","按发货/签收、退货、折让、返利和促销确认收入与应收，核对渠道费用、发票和回款。",["财务","应收","销售 / 渠道"],["ERP 财务","费用/返利"],["订单/发货/签收/退货","费用、返利与回款"],["收入与应收","费用/返利余额","回款与逾期"],["收入期间与退货匹配","费用/返利计提","信用额度与核销"],["回款不明挂账","争议费用冻结"],"把渠道订单和费用转成可信收入、应收与现金。",ai("勾稽订单/签收/退货/费用/回款，识别异常返利、应收和价格风险。","订单/签收/发票/费用/回款","应收与费用异常","财务与渠道确认账务和催收。")),
+      st("商品成本、渠道库存与退货损耗","盈利成本","归集采购/生产、仓配、平台/经销商费用、临期报废和退货到 SKU/渠道/客户，计算贡献毛利。",["成本会计","供应链","渠道"],["成本","库存/费用/退货"],["BOM/采购/生产/仓配成本","渠道费用、库存和退货"],["SKU/渠道成本与毛利","临期/退货/报废成本","贡献利润"],["成本分摊口径","库存/退货状态","费用与销售对应"],["异常成本调查","高退货/临期影响预测"],"识别真正赚钱的 SKU、渠道和活动，而不只看销售额。",ai("构建 SKU-渠道利润桥，识别高费用、高退货、临期和低贡献组合。","成本/费用/退货/库存/渠道","利润桥与优化建议","财务/供应链确认结果和行动。")),
+      st("食品安全、广告与渠道合规监测","合规风险","监测食品安全、标签/广告、价格促销、经销商合同、信用和隐私授权风险，形成预警、证据和整改。",["食品安全 / 法务","品牌","渠道 / 信息安全"],["合规监测","QMS / 内容审核"],["检验/投诉/广告/合同/授权","法规和企业制度"],["风险事件","内容下架/渠道整改","证据与报告"],["食安一票否决","广告宣称与证据","风险分级和时限"],["不合格冻结与召回","重大舆情/广告违规升级"],"确保高频营销和渠道费用建立在食品、广告与合同合规之上。",ai("识别广告/促销/投诉/合同异常并给出法规依据和整改草稿。","广告/投诉/检验/合同/授权","合规预警与整改任务","食品安全、法务和渠道负责人裁定。")),
+      st("经营复盘、利润改善与资源回流","经营闭环","贯通销售、渠道库存、费用、返利、毛利、现金、交付和合规，复盘预测/活动/渠道并重新分配预算与资源。",["经营管理","财务","销售/供应链"],["经营分析","S&OP"],["端到端经营数据","预算目标与改进项目"],["经营复盘","利润/现金改善任务","下一轮预算/费用/渠道策略"],["指标口径与数据血缘","改进责任人和时限","效果验证"],["重大偏差专项","跨部门冲突升级"],"让经营结果回到下一轮新品、渠道费用、供应和 AI 投入。",ai("生成经营摘要、利润/费用/渠道归因和资源重配情景。","销售/费用/返利/库存/财务","经营摘要与资源建议","经营会确认目标、预算和行动。"))
+    ]}
+  ];
+  const fmcgRows = [
+    [{id:"f-trend",domain:"market",step:0,icon:"趋",tag:"消费者",title:"趋势与人群洞察",brief:"社交、搜索、评论与场景"},{id:"f-concept",domain:"market",step:1,icon:"创",tag:"新品概念",title:"概念、定位与组合",brief:"口味、成分、规格与品牌"},{id:"f-price",domain:"market",step:2,icon:"价",tag:"定价渠道",title:"价格、包装与渠道",brief:"价盘、促销与毛利"},{id:"f-launch",domain:"market",step:3,icon:"试",tag:"上市评审",title:"试销与上市放大",brief:"测试、供应、法规与营销"}],
+    [{id:"f-sop",domain:"supply",step:0,icon:"预",tag:"S&OP",title:"预测与分仓补货",brief:"销量、活动、库存与效期"},{id:"f-capacity",domain:"supply",step:1,icon:"产",tag:"计划采购",title:"产能排产与采购",brief:"齐套、换线、委外与交期"},{id:"f-make",domain:"supply",step:2,icon:"制",tag:"生产质量",title:"批量生产与效率",brief:"批记录、参数、损耗与停机"},{id:"f-trace",domain:"supply",step:3,icon:"溯",tag:"追溯召回",title:"检验放行与召回",brief:"批次、留样、库存和流向"}],
+    [{id:"f-dealer",domain:"channel",step:0,icon:"商",tag:"经销商",title:"准入、信用与授权",brief:"覆盖、库存、信用与区域"},{id:"f-order",domain:"channel",step:1,icon:"单",tag:"渠道订单",title:"订单、库存与促销",brief:"补货、价盘、信用和动销"},{id:"f-store",domain:"channel",step:2,icon:"店",tag:"终端执行",title:"铺货、陈列与缺货",brief:"必分销、拜访、照片和补货"},{id:"f-fee",domain:"channel",step:3,icon:"费",tag:"费用核销",title:"促销费用与 ROI",brief:"申请、执行证据、预算和核销"},{id:"f-risk",domain:"channel",step:4,icon:"控",tag:"渠道风控",title:"窜货、价盘与风险",brief:"扫码、订单、物流与价格证据"}],
+    [{id:"f-route",domain:"growth",step:0,icon:"路",tag:"订单路由",title:"全渠道库存与路由",brief:"仓、店、经销商、承诺与成本"},{id:"f-deliver",domain:"growth",step:1,icon:"送",tag:"仓配签收",title:"仓配、交付与签收",brief:"复核、时效、破损和运费"},{id:"f-grow",domain:"growth",step:2,icon:"增",tag:"会员内容",title:"内容、会员与增长",brief:"分群、优惠、频控与转化"},{id:"f-review",domain:"growth",step:3,icon:"复",tag:"经营复盘",title:"预测、供应与经营回流",brief:"销量、费用、库存、交付和毛利"},{id:"f-finance",domain:"finance",step:4,icon:"财",tag:"财务合规",title:"预算、利润与风险复盘",brief:"费用/返利、毛利、现金、食安广告合规"}]
+  ];
+
+  const retailDomains = [
+    {id:"category",glyph:"类",name:"选址与品类空间",short:"商圈到货架",summary:"商圈客流、门店业态、品类角色、商品组合、价格带和空间陈列规划。",ai:{summary:"炫萌AI作为选址与品类规划助手，融合客流、交易、竞品和地图数据给出情景建议，不替代投资和门店评审。",data:"地图、客流、交易、竞品、商圈、品类和陈列",output:"选址评分、品类/商品组合、陈列草案",guardrail:"投资、租金、合同、价格和门店安全决策需人工审批。"},steps:[
+      st("商圈、客流与竞品调研","商圈洞察","分析居住/办公/学校/交通客流、消费能力、竞品密度、到店时段与线上竞争，形成商圈画像。",["拓展","运营分析"],["GIS/客流","商圈研究"],["地图、客流、交易和竞品","租金与物业条件"],["商圈画像","客群/时段/消费能力","候选点位"],["数据样本和时点","竞品变化","现场核验"],["数据不足现场调研","物业条件不符淘汰"],"商圈洞察决定门店卖什么、服务谁。",ai("汇总地图/客流/竞品，生成商圈分层与候选点位评分。","地图/客流/竞品/交易","点位评分与客群草案","拓展团队现场核验并确认。")),
+      st("门店业态、投资与盈利测算","门店模型","确定门店面积、业态、营业时段、人员、设备、初始投资、坪效和人效模型，测算盈亏平衡。",["拓展","财务","门店运营"],["投资模型","门店规划"],["商圈与候选点","面积、租金、装修和设备"],["门店业态与布局","投资/损益模型","开业里程碑"],["投资权限","坪效/人效/现金回收","安全和消防"],["测算不达标改模型","租金/工程超预算重审"],"先确定可持续的单店模型再投入建设。",ai("基于同类门店与商圈，模拟多种面积/业态/投资损益情景。","商圈/同类店/成本/租金","店型与盈利情景","财务和拓展评审确认模型。")),
+      st("品类角色、商品组合与价格带","品类规划","定义引流、利润、形象、便利和季节品类角色，选择 SKU、价格带、自有品牌和差异化商品组合。",["品类管理","采购","门店"],["品类管理","商品主数据"],["商圈客群与竞品","品类表现、毛利和供应"],["品类角色","商品组合与价格带","新品/淘汰清单"],["品类结构与重复度","价格带覆盖","毛利和库存周转"],["组合冲突调优","低效 SKU 淘汰"],"让货架组合同时满足客流、利润和差异化。",ai("按门店客群推荐品类角色/SKU 组合，模拟毛利、缺货和重复度。","交易/商品/价格/库存/竞品","品类与价格带建议","品类和采购确认组合。")),
+      st("卖场动线、陈列与开业准备","空间陈列","规划动线、区域、货架、端架、冷柜、价签和促销位，结合品类角色提高可见性与补货效率。",["空间 / 陈列","门店","运营"],["空间管理","陈列图"],["门店平面与设备","品类角色和销售数据"],["陈列图","货架/冷柜与价签","开业物料和人员计划"],["消防与动线","高毛利/引流位置","陈列版本和门店差异"],["空间冲突调整","设备未到位延期"],"空间和陈列把品类策略转成顾客可感知的货架。",ai("按动线/品类/SKU 生成多套陈列草案并识别缺货和可见性风险。","平面/品类/货架/销量","陈列与调整建议","品类/门店/空间团队确认最终图。"))
+    ]},
+    {id:"supply",glyph:"供",name:"采购供应与库存",short:"订货到补货",summary:"供应商、采购订单、到货验收、生鲜加工、库存批次和补货调拨。",ai:{summary:"炫萌AI作为采购与库存助手，预测需求/缺货/损耗、建议订单与调拨并识别供应风险，不替代采购合同和验收。",data:"销售、促销、库存、效期、供应商交期、天气和损耗",output:"采购/补货建议、缺货与效期预警、供应风险",guardrail:"采购下单、验收、质量判定和付款需授权人员确认。"},steps:[
+      st("供应商准入、商品资料与合同","供应商准入","审核资质、检测、产能、交付和价格，建立供应商、商品、税率、结算和退换条款。",["采购","品控","财务"],["SRM","供应商/合同"],["资质、检测、报价和产能","税务、结算和质量要求"],["合格供应商","合同与价目","商品供应规则"],["证照/检测有效","价格与结算","同一商品多供方"],["资质不全不采购","质量异常降级"],"为采购订单、验收和付款建立可信主数据。",ai("解析供应商资料与历史表现，生成准入风险清单和补充材料任务。","SRM/证照/检测/绩效","准入评分与补料清单","采购/品控确认并签署合同。")),
+      st("需求预测、采购订单与到货","采购到货","根据门店销售、促销、库存、效期和交期生成采购/配送订单，跟踪确认、到货、短少和逾期。",["采购","计划","仓库"],["ERP 采购","库存/预测"],["销售/库存/在途/促销","供应商交期与起订量"],["采购/配送订单","预计到货","缺货风险"],["信用/预算和权限","起订/交期","重复订单拦截"],["逾期催交或替代","短缺调整配货"],"把门店需求转成可控供应承诺。",ai("预测分门店/商品需求，建议采购/配送量与催交优先级。","销售/库存/效期/交期/天气","补货建议与缺货预警","采购和计划确认订单。")),
+      st("到货预约、验收与退货","到货验收","按订单/ASN预约收货，核对数量、包装、温度、效期、标签与检测，合格入库，不合格拒收/退换。",["仓库","品控","采购"],["WMS/ASN","QMS"],["到货与订单","抽样、效期、温控和标签"],["收货/验收记录","合格/隔离/退货","短少与索赔"],["先进先出与效期阈值","生鲜温控/农残","数量包装差异"],["不合格隔离","短少/破损索赔"],"验收状态决定库存可用和供应商责任。",ai("核对ASN/订单/标签和效期，识别短少、临期与温控异常。","ASN/订单/标签/温控/效期","验收差异清单","质检/仓库完成实物验收。")),
+      st("生鲜加工、库存批次与损耗","加工损耗","管理生鲜分级、加工、称重、转换、包装、报废和损耗，按批次/效期分配到门店与销售。",["生鲜加工","仓库/门店","成本"],["加工/称重","库存/成本"],["原料批次与加工计划","配方/出成率/损耗标准"],["加工品批次","成品/损耗/报废","可用库存"],["投入产出与出成率","效期与食品安全","报废审批"],["异常损耗调查","临期加工/降价规则"],"让生鲜从原料到加工品和损耗可核算。",ai("根据销售/效期/天气建议加工量，识别异常损耗和临期风险。","库存/效期/销售/出成率/天气","加工与促销建议","加工主管确认数量并执行食安规则。")),
+      st("库存健康、补货与调拨","库存补货","按门店销量、陈列、促销、效期和仓容生成补货/调拨，处理缺货、积压、临期和跨店调拨。",["计划","仓储","门店"],["库存/补货","调拨"],["库存/销售/在途","最低陈列/效期/仓容"],["补货/调拨任务","缺货与积压清单","临期处理建议"],["安全库存与服务水平","先进先出","调拨成本"],["缺货转仓/店","积压跨店调拨/退供"],"库存从“有多少”转向“放在哪、何时动”。",ai("预测门店/SKU 缺货和临期，推荐补货、调拨和促销组合。","库存/销售/在途/效期/天气","补货与调拨建议","计划和门店确认执行。"))
+    ]},
+    {id:"store",glyph:"店",name:"门店运营与损耗",short:"开店到日结",summary:"门店开业、日结、收货上架、价签促销、陈列缺货、盘点损耗和现场服务。",ai:{summary:"炫萌AI作为门店运营助手，识别缺货/陈列/价签异常、生成任务与话术，不自动修改库存、价格或盘点结果。",data:"POS、库存、价签、巡检/照片、盘点、损耗、排班",output:"异常检测、任务清单、排班/促销建议、班次摘要",guardrail:"价格、盘点、报废、退款和食品安全操作需门店授权人员确认。"},steps:[
+      st("开店、排班与设备检查","开店准备","按营业时段完成人员排班、钥匙/门禁、收银、冷柜、照明、卫生、现金和消防检查，确认开店。",["店长","店员","设备"],["门店运营","排班/巡检"],["排班、营业计划和设备状态","开店检查清单"],["开店确认","人员/设备异常","班次任务"],["现金/钥匙交接","设备与安全清单","异常升级"],["设备故障转报修","人员不足调整班次"],"开店清单让门店在安全、人员、设备可用时营业。",ai("结合客流/活动/排班建议班次，检查巡检缺失和设备异常。","排班/客流/设备/巡检","排班与开店风险提示","店长确认排班和开店。")),
+      st("收货、上架与后仓管理","收货上架","核对配送单/ASN和实物，按温区、批次、效期、库位与陈列需求收货上架，管理后仓先进先出。",["收货员","理货员","店长"],["WMS/门店系统","盘点"],["配送单与实物","陈列图、库位和效期规则"],["收货/上架记录","后仓与卖场库存","差异/退供"],["数量/效期/温区","扫描与库位","后仓先进先出"],["短少/破损差异","临期/错货隔离"],"收货上架使实物进入可销售与可追溯库存。",ai("识别配送/实物差异和建议库位，提示临期和错放风险。","ASN/实物扫码/效期/库位","上架与差异清单","收货员确认数量和状态。")),
+      st("价签、促销与陈列执行","价格陈列","按总部价盘和促销执行价签、POP、堆头/端架和货架陈列，处理变价生效、缺价签和价格争议。",["门店运营","收银","理货"],["价格/促销","价签/陈列"],["总部价盘与活动","货架/陈列图"],["价签与促销生效","陈列执行记录","价格异常反馈"],["价格版本与生效时间","价签/收银一致","促销库存和资格"],["价签/收银不一致暂停促销","陈列冲突调整"],"价格与陈列准确是顾客信任和合规的基础。",ai("比对货架照片、价签和系统价格，检测缺货、错签和陈列偏差。","价签/货架照片/系统价格/陈列图","异常清单与整改任务","理货/店长现场确认并整改。")),
+      st("缺货、临期、盘点与损耗","库存损耗","通过巡检、POS和盘点发现缺货、错放、临期、破损、盗损和账实差异，复盘原因并调整。",["店长","理货","防损/财务"],["门店库存","盘点/损耗"],["销售/库存/陈列/效期","盘点结果与损耗记录"],["盘点差异","报损/调账","缺货和防损任务"],["盘点权限与复核","报损/调账审批","高损耗商品监控"],["重大差异复盘","盗损/流程异常调查"],"盘点与损耗让库存金额和责任可解释。",ai("聚类高损耗/缺货/临期SKU，给原因假设和防损/订货建议。","销售/库存/盘点/损耗/视频事件","损耗分析与整改建议","店长/财务复核盘点并审批调整。")),
+      st("收银、日结、客服与交接班","日结交接","完成收银/退款/发票、班次交接、现金/支付对账、日结和顾客投诉/退换记录，向总部上报异常。",["收银","店长","客服"],["POS","支付/财务"],["交易/退款/支付流水","班次和现金盘点"],["日结报表","现金/支付差异","交接班与投诉记录"],["退款权限","现金/支付对账","交接班双签"],["长短款/支付差异调查","重大投诉升级"],"日结把销售、现金、库存和服务事实汇总到总部。",ai("汇总班次异常、退款/支付差异和投诉主题，生成交接摘要。","POS/支付/退款/交接/投诉","日结摘要与异常提示","店长核对并完成交接。"))
+    ]},
+    {id:"omnichannel",glyph:"全",name:"全渠道履约与会员经营",short:"订单到复购",summary:"线上订单、门店库存、拣货打包、即时配送/自提、退换客服、会员内容和经营复盘。",ai:{summary:"炫萌AI作为全渠道运营助手，优化订单路由/拣货波次、客服答复和会员触达，不替代退款、库存和价格确认。",data:"订单、门店/仓库存、履约、会员、内容、售后和财务",output:"路由/波次建议、客服草稿、会员运营与经营摘要",guardrail:"库存扣减、退款、补贴、价格和营销宣称需系统规则与授权确认。"},steps:[
+      st("线上订单接入与风险校验","订单接入","汇聚到家、到店、自提、社群和平台订单，校验用户、地址、库存、价格、支付、优惠和风控。",["电商","门店","风控"],["OMS/支付","会员/风控"],["渠道订单与支付","库存/价格/优惠规则"],["统一订单","异常/风控标记","履约承诺"],["重复/异常拦截","优惠与价格校验","隐私"],["支付/风控挂起","地址异常客服确认"],"统一订单是库存路由和会员服务的基础。",ai("检测刷单、地址/优惠异常，生成客服确认和风险处置建议。","订单/支付/地址/优惠/历史","风险评分与话术","风控/客服确认取消或放行。")),
+      st("门店/前置仓库存与订单路由","库存路由","按门店/前置仓库存、拣货能力、配送距离、时效、成本和商品温区选择履约点与波次。",["全渠道运营","门店","仓配"],["IOMS","门店库存/TMS"],["订单池与库存","履约能力、时效和成本"],["履约点","拣货/配送波次","拆单与缺货处理"],["库存占用和超卖","时效/温区/运力","成本阈值"],["缺货转其他店","运力不足调整时段"],"用最近可用库存履约，同时控制成本和体验。",ai("预测履约风险和运力，推荐门店/前置仓与波次组合。","订单/库存/距离/运力/天气","路由与波次建议","运营人员确认异常和拆单。")),
+      st("拣货、打包、自提与配送","拣配交付","门店/前置仓按批次效期拣货、复核、打包，交接骑手/顾客自提，记录备货、取货、送达与异常。",["门店拣货","仓配","骑手/客服"],["拣货/骑手","自提核销"],["拣货任务与批次","包装/温区/配送要求"],["备货完成","取货/送达签收","异常回单"],["扫描复核与批次效期","温区/包装","骑手交接与自提码"],["缺货/错拣拦截","超时/破损/拒收处理"],"履约数据进入售后、运费和门店绩效。",ai("优化拣货顺序，预测超时/缺货并生成顾客通知草案。","任务/库存/运力/天气/历史","拣货与超时预警","门店/客服确认替代和通知。")),
+      st("退换、客服、会员与经营复盘","服务增长","处理退换退款和投诉，基于购买/履约体验做会员内容与权益，复盘渠道、门店、品类、履约和毛利。",["客服","CRM","经营管理"],["客服/CRM","BI"],["订单/签收/退换/投诉","会员、内容、价格和费用","门店/品类/履约经营数据"],["退换与客服结论","会员分群和触达","经营复盘与改进任务"],["退款/售后政策","授权/频控/宣称","指标口径和改进时限"],["质量投诉升级","重大差异专项复盘"],"把每次履约和售后变成会员经营和下一轮门店决策。",ai("归类售后原因，生成客服草稿、会员挽回与经营改进建议。","订单/售后/会员/门店/利润","原因聚类、触达与经营摘要","客服/会员/经营负责人确认执行。"))
+    ]},
+    {id:"finance",glyph:"财",name:"经营财务与风险闭环",short:"单店到现金与合规",summary:"把单店预算、收入成本、支付对账、库存损耗、食安消防隐私与开店关店复盘连成零售经营闭环。",ai:{summary:"炫萌AI作为门店经营与风险分析助手，解释坪效/人效/损耗/履约/毛利偏差并生成行动建议，不替代财务、盘点、食安、消防和退款审批。",data:"门店预算、POS、成本费用、库存盘点、损耗、履约、会员和风险事件",output:"单店 P&L、经营预警、现金/损耗异常和行动建议",guardrail:"会计确认、盘点调整、支付退款、食安消防、隐私和投资决策由授权责任人确认。"},steps:[
+      st("门店投资、预算与单店目标","门店预算","把商圈、店型、租金、装修设备、人员、陈列和销售目标转成投资回报、年度预算与单店损益目标。",["拓展 / 财务","门店运营"],["投资模型","预算"],["商圈/店型/投资","销售、毛利、人效与费用目标"],["门店预算","投资回报/回收期","坪效/人效目标"],["投资审批与现金流","预算占用","风险和退出条件"],["测算不达标重审","租金/工程超支调整"],"在开店前把单店盈利和现金边界说清。",ai("用同类门店和商圈情景模拟销售/成本/回收期，生成预算压力测试。","商圈/投资/成本/同类店","单店盈利情景","财务和拓展评审确认预算与投资。")),
+      st("收入、成本费用与单店 P&L","门店损益","核算商品销售、生鲜加工、损耗、折让、会员权益、人工、租金、水电和平台履约成本，形成品类/门店毛利。",["财务 BP","门店","采购 / 供应链"],["ERP 财务","成本/费用"],["POS/退货/折让","商品成本、人工、租金、能耗和履约"],["门店/品类收入成本","费用与毛利","单店损益"],["收入与退货匹配","损耗/报废和费用归属","分摊口径"],["异常费用调查","亏损品类/门店专项"],"让门店销售、损耗与费用回到真实利润。",ai("构建门店利润桥，识别高损耗、高履约、低毛利和异常费用。","POS/成本/损耗/人工/费用","单店损益与改善建议","财务和门店确认数据、核算与行动。")),
+      st("收银、支付、退款与资金对账","资金对账","核对现金、银行卡、移动支付、平台、自提和退款，完成班次/日结、资金在途、长短款和费用对账。",["收银 / 财务","门店","平台"],["POS / 支付","银企 / 平台对账"],["交易、退款、支付和现金","结算周期与手续费"],["日结/月结","差异与手续费","资金到账计划"],["现金/支付/订单一致","退款权限与重复拦截","差异池和挂账"],["长短款调查","平台/支付差异专项"],"让每一笔销售和退款最终变成可解释的现金。",ai("匹配订单/支付/退款/到账，识别长短款、重复退款和异常手续费。","POS/支付/退款/到账","资金差异与对账建议","财务和收银复核并调整。")),
+      st("库存盘点、损耗与门店资产","资产损耗","把盘点、报损、调账、生鲜加工、设备资产、押金和低值易耗纳入核算，处理高损耗与固定资产处置。",["财务","盘点 / 防损","门店 / 设备"],["盘点 / 资产","成本核算"],["盘点结果与差异","报损、盗损、资产和处置"],["盘点/报损/调账","资产台账与折旧","损耗率"],["盘点审批与复核","报损/调账权限","资产状态与处置"],["重大差异复盘","盗损/流程异常调查"],"让库存与资产的账面、实物和责任一致。",ai("聚类高损耗 SKU/门店/班次，生成差异原因和防损建议。","盘点/损耗/销售/排班/资产","损耗异常与整改任务","财务、店长和防损复核并审批。")),
+      st("食安消防、隐私合规与经营复盘","合规回流","监测食品安全、冷链温控、消防、价格、会员隐私和促销合规，复盘门店/品类/渠道/履约/利润并决定开改关店。",["食品安全 / 法务","信息安全","经营管理"],["合规监测","BI / 投资"],["检查、温控、投诉、消防与授权","门店/品类/履约/财务数据"],["风险与整改","门店健康度/开关店建议","下一轮预算和资源分配"],["食安/消防一票否决","隐私授权与数据最小化","指标口径和改进时限"],["重大风险立即停业/上报","长期亏损店进入关店/改造"],"把风险、体验和利润反馈到下一轮选址、品类与门店资源配置。",ai("汇总合规/损耗/履约/会员/财务，生成风险预警、门店健康度和改进草案。","检查/温控/投诉/授权/经营","风险与开关店/改进建议","授权负责人裁定，经营会确认资源分配。"))
+    ]}
+  ];
+  const retailRows = [
+    [{id:"r-trade",domain:"category",step:0,icon:"圈",tag:"商圈洞察",title:"商圈、客流与竞品",brief:"居住、办公、学校、交通与竞品"},{id:"r-model",domain:"category",step:1,icon:"模",tag:"门店模型",title:"业态、投资与盈利",brief:"面积、租金、设备、坪效与人效"},{id:"r-assort",domain:"category",step:2,icon:"类",tag:"品类组合",title:"品类角色与商品组合",brief:"引流、利润、价格带与 SKU"},{id:"r-space",domain:"category",step:3,icon:"陈",tag:"空间陈列",title:"动线、货架与开业",brief:"陈列图、端架、冷柜与价签"}],
+    [{id:"r-vendor",domain:"supply",step:0,icon:"商",tag:"供应商",title:"准入、商品与合同",brief:"资质、检测、结算与价目"},{id:"r-po",domain:"supply",step:1,icon:"采",tag:"采购到货",title:"预测、订单与到货",brief:"门店需求、交期和缺货风险"},{id:"r-receive",domain:"supply",step:2,icon:"验",tag:"到货验收",title:"预约、验收与退货",brief:"数量、效期、温控和标签"},{id:"r-fresh",domain:"supply",step:3,icon:"鲜",tag:"加工损耗",title:"生鲜加工与库存损耗",brief:"投料、出成率、批次和报废"},{id:"r-replenish",domain:"supply",step:4,icon:"补",tag:"补货调拨",title:"库存健康与补货",brief:"销量、陈列、效期和仓容"}],
+    [{id:"r-open",domain:"store",step:0,icon:"开",tag:"开店准备",title:"开店、排班与设备",brief:"人员、现金、设备、安全与卫生"},{id:"r-putaway",domain:"store",step:1,icon:"上",tag:"收货上架",title:"收货、上架与后仓",brief:"温区、批次、效期和先进先出"},{id:"r-price",domain:"store",step:2,icon:"签",tag:"价格陈列",title:"价签、促销与陈列",brief:"总部价盘、POP、端架和堆头"},{id:"r-loss",domain:"store",step:3,icon:"损",tag:"盘点损耗",title:"缺货、盘点与损耗",brief:"账实差异、临期、盗损和报损"},{id:"r-day",domain:"store",step:4,icon:"结",tag:"日结交接",title:"收银、日结与客服",brief:"退款、现金、支付、交接和客诉"}],
+    [{id:"r-order",domain:"omnichannel",step:0,icon:"单",tag:"线上订单",title:"多渠道订单与风控",brief:"到家、到店、自提、社群与平台"},{id:"r-route",domain:"omnichannel",step:1,icon:"路",tag:"库存路由",title:"门店/前置仓与波次",brief:"库存、距离、时效、运力与成本"},{id:"r-pick",domain:"omnichannel",step:2,icon:"拣",tag:"履约交付",title:"拣货、打包与送达",brief:"批次效期、温区、骑手和自提"},{id:"r-growth",domain:"omnichannel",step:3,icon:"会",tag:"服务增长",title:"退换、会员与经营复盘",brief:"售后、权益、门店/品类和利润"},{id:"r-finance",domain:"finance",step:4,icon:"财",tag:"经营合规",title:"预算、资金、损耗与风险复盘",brief:"单店损益、支付对账、食安消防隐私"}]
+  ];
+
+  const maternalBP = laneBlueprint(maternalRows), fmcgBP = laneBlueprint(fmcgRows), retailBP = laneBlueprint(retailRows);
+  const commonScope = (title,p1,p2) => ({scopeTitle:title,scopeP1:p1,scopeP2:p2});
+  window.XUANMENG_SCENARIOS = {
+    maternal: {
+      nodes: maternalBP.nodes, paths: maternalBP.paths, width: 1160, height: 620, lanes: maternalBP.lanes, domains: maternalDomains,
+      flowMeta: {rnd:{start:"人群洞察",output:"可上市新品",exception:"不合规 · 失败 · 重评",riskStep:2},quality:{start:"供应输入",output:"安全批次",exception:"不合格 · 偏差 · 召回",riskStep:2},growth:{start:"渠道人群",output:"复购增长",exception:"违规 · 退订 · 亏损",riskStep:2},fulfilment:{start:"全渠道订单",output:"签收满意",exception:"异常 · 破损 · 投诉",riskStep:3},finance:{start:"预算目标",output:"利润与改进",exception:"超支 · 风险 · 亏损",riskStep:3}},
+      ui: {
+        title:"母婴行业", subtitle:"安全信任到复购", uiAgent:true,
+        eyebrowA:"炫萌AI × 母婴行业", eyebrowB:"行业智能体参考蓝图", lineOne:"从一罐奶粉到复购，", titleProduct:"母婴业务", titleQuestion:"如何安全增长？",
+        lead:"围绕商品研发合规、供应质量追溯、渠道会员内容和全渠道履约，把母婴行业最关键的“安全与信任”嵌入每个业务域。每个业务域都可独立开启或关闭炫萌AI。",
+        metrics:[["5","业务域"],["22","关键步骤"],["1","安全信任主线"],["1","炫萌AI开关/域"]],
+        ticket:{kicker:"行业对象 · 一款母婴新品",title:"婴幼儿配方新品 · 首批上市",status:"评审中",number:"MB-2026-01018 · BOM V6",steps:[["机会","done"],["研发","done"],["合规","current"],["首批",""],["复购",""]],fields:[["目标人群","12–36月龄 · 敏感场景"],["质量边界","法规/检测/批记录/召回"],["前序交接","小试 → 法规注册 → 批生产"],["下一节点","上市评审 → 渠道铺货"]],tags:["机会卡","配方/BOM","批记录","会员月龄","批次追溯"]},
+        overviewTitle:"母婴行业总体业务蓝图", overviewLead:"四层业务泳道覆盖研发合规、供应质量、渠道会员和履约服务；点击节点先看说明，再进入对应业务域。",
+        overviewNote:"母婴行业的核心不是流量，而是安全证据、真实月龄场景和长期信任；开启炫萌AI后，AI判断与人工责任边界会在每个步骤中同时显示。",
+        support:[["法规 / 检测","法规版本、检测、注册备案"],["批次追溯","原料、批记录、效期和召回"],["炫萌AI底座","知识、数据、建议、人工复核"]],
+        domainsTitle:"五个业务域，让每一次购买都有安全与经营依据", domainsCopy:"除研发合规、供应质量、渠道会员和履约服务外，补充预算、利润、现金与合规经营闭环；各域按真实业务拆成 4–5 步并独立控制炫萌AI。",
+        collabTitle:"炫萌AI整体规划：一个底座，四类行业智能体", collabCopy:"炫萌AI不是替代业务系统，而是在法规、供应、会员和履约数据之上提供感知、理解、生成、建议和协同，并把最终决策权留给清晰的人机边界。",
+        collabs:[["blue","01","知识与数据底座","把法规、配方、批次和会员知识接通","法规/原料→批记录→追溯→会员","统一证据和术语，AI回答必须能回到数据与法规来源。"],["green","02","行业智能体编排","按业务域调用不同智能体能力","洞察→研发助手→质量助手→增长助手","智能体输出结构化建议、引用和待办，不越过业务系统权限。"],["red","03","治理与价值闭环","每次AI建议都有人审、反馈和评测","风险拦截→人工确认→结果回写→评测","记录采纳率、纠错、投诉、召回和毛利，持续更新模型、提示与知识。"]],
+        ...commonScope("母婴行业口径与使用边界","本页是依据母婴行业常见业务与岗位思路整理的炫萌AI参考规划，不代表任何官方产品说明。母婴配方、特殊食品、化妆品/消毒产品等须遵循对应法规和注册要求。","页面用于行业方案讨论和智能体规划，不构成法规、医疗或投资建议。实际落地应由企业法规、研发、质量和数据安全负责人确认。"),
+        footerMark:"MB", footerText:"安全证据、真实场景与长期信任，是母婴增长的前提。"
+      }
+    },
+    fmcg: {
+      nodes: fmcgBP.nodes, paths: fmcgBP.paths, width: 1160, height: 620, lanes: fmcgBP.lanes, domains: fmcgDomains,
+      flowMeta: {market:{start:"消费趋势",output:"可上市新品",exception:"测试失败 · 重定位",riskStep:2},supply:{start:"需求计划",output:"合格交付",exception:"缺料 · 偏差 · 召回",riskStep:3},channel:{start:"渠道网络",output:"终端动销",exception:"压货 · 乱价 · 虚费",riskStep:3},growth:{start:"全渠道订单",output:"利润增长",exception:"延误 · 投诉 · 亏损",riskStep:3},finance:{start:"预算目标",output:"利润与合规",exception:"超支 · 异常 · 风险",riskStep:3}},
+      ui: {
+        title:"快消行业", subtitle:"洞察到终端动销", uiAgent:true,
+        eyebrowA:"炫萌AI × 快消行业", eyebrowB:"行业智能体参考蓝图", lineOne:"从消费者洞察到百万终端，", titleProduct:"快消业务", titleQuestion:"如何高效动销？",
+        lead:"贯通市场商品、计划供应、渠道终端和履约增长，让新品更快验证、供应更贴近真实动销、费用更能换来看得见的执行。每个业务域都可独立开启炫萌AI。",
+        metrics:[["5","业务域"],["22","关键步骤"],["1","端到端动销主线"],["1","炫萌AI开关/域"]],
+        ticket:{kicker:"行业对象 · 一款快消新品",title:"即饮新品 · 华东试销 2,000 家门店",status:"试销中",number:"FMCG-2026-01018 · 活动 V3",steps:[["概念","done"],["试产","done"],["铺市","current"],["动销",""],["复制",""]],fields:[["目标人群","18–30岁 · 通勤/运动场景"],["终端范围","CVS/KA/校园 · 2,000家"],["前序交接","试销评审 → 首批生产 → 经销商"],["下一节点","陈列/费用 → 动销复盘"]],tags:["概念测试","预测","门店任务","费用凭证","动销数据"]},
+        overviewTitle:"快消行业总体业务蓝图", overviewLead:"市场、供应、渠道和增长四层泳道，把消费者声音一路带到终端货架和经营结果。",
+        overviewNote:"快消的复杂性在百万终端与高频促销：数据是否实时、渠道库存是否可信、费用是否换来看得见的执行，决定了 AI 的价值。",
+        support:[["S&OP / DMS","预测、库存、渠道和费用"],["终端执行","铺货、陈列、拜访和核销"],["炫萌AI底座","趋势、预测、图像与经营分析"]],
+        domainsTitle:"五个业务域，让新品从趋势走到利润与合规", domainsCopy:"在商品、供应、渠道和增长基础上补充预算、费用、利润与风险闭环；各域按真实复杂度拆成 4–5 步并独立开关炫萌AI。",
+        collabTitle:"炫萌AI整体规划：让趋势、供应与终端执行同频", collabCopy:"炫萌AI连接消费者声音、S&OP、经销商、终端图像和费用，把建议嵌入业务动作，并用动销、费用和毛利检验效果。",
+        collabs:[["blue","01","市场与终端感知","听懂消费者，也看清货架","评论/搜索→趋势→新品→终端照片","多模态理解评论、货架和拜访证据，形成机会与执行风险。"],["green","02","计划与渠道协同","让供应跟着真实动销走","预测→排产→经销商库存→补货","智能体识别压货、缺货、临期和费用异常，给出可执行建议。"],["red","03","价值评测","不只看生成，更看动销与利润","销量→费用→毛利→经营复盘","记录建议采纳、活动和费用ROI，低效策略退出，高效策略可复制。"]],
+        ...commonScope("快消行业口径与使用边界","本页是依据快消行业常见业务与岗位思路整理的炫萌AI参考规划，不代表任何官方产品说明。","页面用于行业方案讨论和智能体规划；广告宣称、食品安全、经销商合同和费用核销应以企业制度与适用法规为准。"),
+        footerMark:"FMCG", footerText:"从消费者洞察到终端动销，让每一分供应和费用更有效。"
+      }
+    },
+    retail: {
+      nodes: retailBP.nodes, paths: retailBP.paths, width: 1160, height: 620, lanes: retailBP.lanes, domains: retailDomains,
+      flowMeta: {category:{start:"商圈客群",output:"门店模型",exception:"数据不足 · 不达标",riskStep:2},supply:{start:"需求预测",output:"可用库存",exception:"缺货 · 临期 · 质量",riskStep:3},store:{start:"开店准备",output:"日结闭环",exception:"缺货 · 差异 · 投诉",riskStep:3},omnichannel:{start:"全渠道订单",output:"会员复购",exception:"缺货 · 超时 · 退款",riskStep:2},finance:{start:"单店预算",output:"利润与资源",exception:"亏损 · 差异 · 风险",riskStep:3}},
+      ui: {
+        title:"零售行业", subtitle:"商品到全渠道履约", uiAgent:true,
+        eyebrowA:"炫萌AI × 零售行业", eyebrowB:"行业智能体参考蓝图", lineOne:"从商圈选址到一张线上订单，", titleProduct:"零售业务", titleQuestion:"如何提升坪效？",
+        lead:"围绕选址品类、采购供应、门店运营和全渠道会员，把商品、库存、空间、履约和顾客体验放到一条完整链路。每个业务域都可独立开启炫萌AI。",
+        metrics:[["5","业务域"],["23","关键步骤"],["1","门店—全渠道主线"],["1","炫萌AI开关/域"]],
+        ticket:{kicker:"行业对象 · 一家社区生鲜店",title:"社区店 · 线上线下融合运营",status:"营业中",number:"RT-2026-01018 · 店型 B",steps:[["选址","done"],["开业","done"],["补货","current"],["履约",""],["复盘",""]],fields:[["商圈","居住 60% · 办公 25% · 学校 15%"],["品类角色","生鲜引流 · 日百利润 · 自有品牌"],["当前责任链","店长 · 采购 · 前置仓"],["下一动作","缺货/临期 → 补货调拨"]],tags:["商圈","品类角色","价签/陈列","生鲜批次","全渠道会员"]},
+        overviewTitle:"零售行业总体业务蓝图", overviewLead:"用商圈客群、商品供应、门店执行和全渠道履约四层泳道，把战略选址一路连接到顾客复购。",
+        overviewNote:"零售是空间、库存和时间共同作用的生意：AI可以识别机会与异常，但价格、盘点、食安、退款和投资仍需要授权人员确认。",
+        support:[["POS / 库存 / 陈列","价格、批次、效期和门店任务"],["全渠道订单","到家、到店、自提和会员"],["炫萌AI底座","客流、图像、预测、客服与复盘"]],
+        domainsTitle:"五个业务域，把货架、订单、现金与风险连成闭环", domainsCopy:"在选址品类、供应、门店和全渠道基础上补充预算、资金、损耗、食品安全与隐私合规；各域按真实流程拆成 4–5 步并独立开关炫萌AI。",
+        collabTitle:"炫萌AI整体规划：看得见货架、库存、订单与会员", collabCopy:"炫萌AI把客流、交易、库存、图像、订单和会员数据变成门店任务、经营建议和顾客答复，并用缺货、损耗、履约和复购检验效果。",
+        collabs:[["blue","01","空间与商品智能","商圈、品类、货架同频","客流/竞品→品类角色→陈列/价签","用多模态识别货架和价签，生成门店差异化的商品与任务建议。"],["green","02","库存与履约智能","门店、前置仓和线上订单实时协同","需求→库存→补货→拣配→送达","预测缺货、临期、损耗和超时，优化订货、补货、调拨与波次。"],["red","03","服务与价值闭环","会员体验回到门店决策","退换/投诉→会员权益→经营复盘","记录 AI 建议的采纳和效果，把损耗、履约、复购与毛利反馈到下一周期。"]],
+        ...commonScope("零售行业口径与使用边界","本页是依据零售行业常见业务与岗位思路整理的炫萌AI参考规划，不代表任何官方产品说明。","页面用于行业方案讨论和智能体规划；食品安全、价格、盘点、退款、消防和会员隐私应以企业制度与适用法规为准。"),
+        footerMark:"RT", footerText:"让货架、库存、履约和会员体验，在同一套业务闭环里持续改善。"
+      }
+    }
+  };
+})();
+
+(function () {
+  "use strict";
+
+  const STORAGE_KEY = "xuanmeng-industry-ai-blueprint-v1";
+  let BLUEPRINT_WIDTH = window.FLOW_BLUEPRINT_WIDTH || 1160;
+  let BLUEPRINT_HEIGHT = window.FLOW_BLUEPRINT_HEIGHT || 500;
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+
+  const OVERVIEW = [
+    { no: "01", title: "需求进入", brief: "客户申请、市场信号、服务诉求汇入统一入口。", domain: "customer", tag: "客户 / 市场" },
+    { no: "02", title: "统一受理", brief: "识别客户与用电地址，形成可追踪的统一工单。", domain: "customer", tag: "客户与渠道" },
+    { no: "03", title: "业务办理", brief: "围绕供电方案、工程验收、接电与变更推进订单。", domain: "expansion", tag: "业扩报装" },
+    { no: "04", title: "计量采集", brief: "资产送货、装表调试、采集在线，建立量测关系。", domain: "metering", tag: "计量采集" },
+    { no: "05", title: "结算收费", brief: "冻结电量、核算电价、发行账单并完成收款对账。", domain: "billing", tag: "电费账务" },
+    { no: "06", title: "履约服务", brief: "处置客户诉求、跟踪满意度并衔接市场响应。", domain: "service", tag: "客户服务" },
+    { no: "07", title: "监督改进", brief: "监测异常、核查整改，把结果反馈到规则与流程。", domain: "audit", tag: "稽查风控" }
+  ];
+
+  const SUPPORT = {
+    "营配调协同": "expansion",
+    "财务交易协同": "billing",
+    "稽查分析回流": "audit"
+  };
+
+  let BLUEPRINT_NODES = [
+    { id: "customer-apply", domain: "customer", step: 0, kind: "entry", icon: "客", tag: "客户入口", title: "客户申请 / 变更", brief: "新装、增容、过户与用电变更", x: 70, y: 50, w: 200, h: 70 },
+    { id: "market-signal", domain: "market", step: 0, kind: "entry", icon: "市", tag: "市场入口", title: "市场 / 交易信号", brief: "零售交易、需求响应与商机", x: 410, y: 50, w: 220, h: 70 },
+    { id: "service-in", domain: "service", step: 0, kind: "entry", icon: "诉", tag: "服务入口", title: "95598 / 线上诉求", brief: "故障、咨询、投诉与建议", x: 780, y: 50, w: 230, h: 70 },
+    { id: "unified-intake", domain: "customer", step: 0, kind: "core", icon: "客", tag: "统一入口", title: "客户识别与统一受理", brief: "客户、地址、联系人与诉求归集", x: 70, y: 195, w: 220, h: 76 },
+    { id: "unified-order", domain: "customer", step: 2, kind: "core", icon: "单", tag: "订单中枢", title: "统一工单 / 订单", brief: "统一编号、分类、时限与过程留痕", x: 360, y: 195, w: 210, h: 76 },
+    { id: "expansion-order", domain: "expansion", step: 0, kind: "core", icon: "扩", tag: "核心办理", title: "业扩报装与变更", brief: "勘查、方案、验收、接电与归档", x: 650, y: 195, w: 220, h: 76 },
+    { id: "metering-data", domain: "metering", step: 2, kind: "delivery", icon: "计", tag: "现场物联", title: "计量采集", brief: "资产、装表、调试与采集在线", x: 880, y: 360, w: 190, h: 76 },
+    { id: "billing-settlement", domain: "billing", step: 1, kind: "delivery", icon: "费", tag: "资金结算", title: "电费账务", brief: "电量、试算、发行、收费与对账", x: 610, y: 360, w: 190, h: 76 },
+    { id: "service-fulfilment", domain: "service", step: 2, kind: "delivery", icon: "服", tag: "履约触达", title: "客户服务", brief: "派单、处置、回访与改进", x: 340, y: 360, w: 190, h: 76 },
+    { id: "audit-feedback", domain: "audit", step: 1, kind: "feedback", icon: "稽", tag: "监督回流", title: "稽查与风险", brief: "监测、核查、整改与规则优化", x: 70, y: 360, w: 210, h: 76 }
+  ];
+
+  let BLUEPRINT_PATHS = [
+    { d: "M170 120 V158 Q170 170 182 170 H203 Q215 170 215 182 V195", type: "solid" },
+    { d: "M520 120 V154 Q520 166 508 166 H477 Q465 166 465 178 V195", type: "trigger" },
+    { d: "M895 120 V158 Q895 170 883 170 H582 Q570 170 570 182 V195", type: "trigger" },
+    { d: "M290 233 H360", type: "solid" },
+    { d: "M570 233 H650", type: "solid" },
+    { d: "M760 271 V318 Q760 330 772 330 H958 Q970 330 970 342 V360", type: "solid" },
+    { d: "M880 398 H800", type: "solid" },
+    { d: "M610 398 H530", type: "solid" },
+    { d: "M340 398 H280", type: "solid" },
+    { d: "M70 398 H32 V180 Q32 170 42 170 H60 Q70 170 70 180 V195", type: "feedback" }
+  ];
+
+  let FLOW_META = {
+    customer: { start: "客户 / 渠道", output: "统一视图", exception: "补正 · 并档 · 升级", riskStep: 3 },
+    expansion: { start: "申请受理", output: "接电归档", exception: "补正 · 复验 · 重排", riskStep: 3 },
+    metering: { start: "计量需求", output: "可信电量", exception: "补库 · 退库 · 换表", riskStep: 4 },
+    billing: { start: "结算电量", output: "账务闭环", exception: "补采 · 重算 · 退补", riskStep: 3 },
+    market: { start: "客户洞察", output: "策略回流", exception: "关闭商机 · 复核", riskStep: 1 },
+    service: { start: "客户诉求", output: "办结满意", exception: "升级 · 重开 · 复核", riskStep: 3 },
+    audit: { start: "制度规则", output: "规则优化", exception: "补证 · 督办 · 重开", riskStep: 3 }
+  };
+
+  let selectedBlueprintNode = "unified-order";
+
+  let DOMAINS = [
+    {
+      id: "customer",
+      glyph: "客",
+      name: "客户与渠道",
+      short: "统一客户、统一入口",
+      summary: "把分散在营业厅、线上、95598、政务平台等渠道的客户与诉求识别为同一条可追踪的业务线索。",
+      roles: ["客户 / 经办人", "渠道受理员", "客户经理", "数据治理岗"],
+      steps: [
+        {
+          title: "识别客户与用电地址",
+          short: "身份识别",
+          description: "客户从任一渠道进入时，先核验主体身份、经办授权、联系方式和用电地址，识别个人、企业、委托代办等关系，避免后续订单挂错客户。",
+          roles: ["客户 / 经办人", "渠道受理员"], systems: ["网上国网", "营销2.0", "政务共享接口"],
+          inputs: ["身份证明或统一社会信用代码", "联系人及授权信息", "用电地址与申请事项"],
+          outputs: ["客户识别结果", "地址与联系人线索", "渠道受理记录"],
+          controls: ["实名与授权校验", "同一地址 / 主体重复线索比对", "敏感信息按权限展示与脱敏"],
+          exceptions: ["主体信息不一致时转入补正", "疑似重复客户进入并档核查", "高风险代办触发人工复核"],
+          handoff: "形成统一受理线索，为建档、派单和后续订单提供同一身份底座。"
+        },
+        {
+          title: "建立统一客户视图",
+          short: "客户建档",
+          description: "把客户主体、联系人、用电地址、用电户、结算户和受电设备关联起来。一个企业可以有多个用电地址，一个地址也可能经历过户、并户或销户。",
+          roles: ["客户档案岗", "客户经理", "数据治理岗"], systems: ["客户主数据", "营销2.0", "地理与地址服务"],
+          inputs: ["客户识别结果", "产权或用电权属材料", "已有户号与历史档案"],
+          outputs: ["客户主档", "用电户与结算户关系", "地址、联系人偏好"],
+          controls: ["主数据必填与编码规则", "一户多址 / 一址多户关系校验", "关键变更留痕与复核"],
+          exceptions: ["历史重户或空壳户进入治理清单", "地址无法标准化时人工定位", "关系冲突不得直接覆盖原档"],
+          handoff: "客户不再只是某个系统里的户号，而是贯穿业扩、计量、电费与服务的统一对象。"
+        },
+        {
+          title: "维护客户关系与并档治理",
+          short: "关系治理",
+          description: "受理联系人、经办人、用电权属、结算关系和通知偏好的变更；对历史重复客户、空壳户和一址多户关系开展并档、分户或关联核查，保持主数据长期可用。",
+          roles: ["客户档案岗", "数据治理岗", "客户经理"], systems: ["客户主数据", "营销2.0", "统一工单"],
+          inputs: ["客户变更申请或治理线索", "权属、租赁或授权材料", "已有客户、地址和账户关系"],
+          outputs: ["关系变更版本", "并档 / 分户结论", "客户联系人与通知偏好"],
+          controls: ["关键关系变更双人复核", "历史版本和影响范围留痕", "并档前检查在途订单、计量点与账单"],
+          exceptions: ["权属争议先冻结关键变更", "并档影响在途业务转专项处理", "联系人高风险变更触发重新核验"],
+          handoff: "客户主档不是一次建档就结束，而是在关系变更中保持连续、准确和可追溯。"
+        },
+        {
+          title: "把诉求变成统一工单",
+          short: "需求分类",
+          description: "将新装增容、变更、故障报修、咨询、投诉举报等诉求按业务类型、紧急程度、服务时限和受理渠道分类，生成可派发、可跟踪的统一工单。",
+          roles: ["受理员", "服务调度", "客户经理"], systems: ["统一工单", "95598系统", "营销2.0"],
+          inputs: ["客户与地址线索", "诉求内容和附件", "渠道、时间与紧急程度"],
+          outputs: ["统一工单编号", "业务分类与优先级", "时限与承办责任"],
+          controls: ["分类字典与必填项校验", "重复来电 / 重复订单合并", "紧急工单升级规则"],
+          exceptions: ["诉求不清时回访确认", "同一事项重复提交进入合并判断", "涉人身安全或重大投诉立即升级"],
+          handoff: "工单成为跨渠道、跨班组协同的最小管理单元。"
+        },
+        {
+          title: "预约、通知与过程留痕",
+          short: "渠道协同",
+          description: "线上、营业厅、热线和现场人员共享同一进度；客户可收到受理、预约、补件、办理和结果通知，每一次联系与材料补充都留在同一工单时间线上。",
+          roles: ["渠道受理员", "客户经理", "客户"], systems: ["线上渠道", "短信 / 消息中心", "统一工单"],
+          inputs: ["工单进度", "人员排班与预约资源", "客户通知偏好"],
+          outputs: ["预约记录", "通知回执", "客户沟通时间线"],
+          controls: ["渠道权限与隐私保护", "通知模板和频次控制", "关键状态变化必须留痕"],
+          exceptions: ["多次联系不到客户进入待补正", "预约失败重新排程", "渠道状态不同步时以统一工单为准"],
+          handoff: "让客户看到的进度、内部人员操作的进度和最终归档依据保持一致。"
+        }
+      ]
+    },
+    {
+      id: "expansion",
+      glyph: "扩",
+      name: "业扩报装",
+      short: "申请到接电",
+      summary: "围绕新装、增容、临时用电和变更用电，把现场勘查、供电方案、工程验收与接电归档连成一条订单链。",
+      roles: ["客户经理", "勘查 / 方案岗", "工程与验收岗", "计量装表岗"],
+      steps: [
+        {
+          title: "受理申请并校验资料",
+          short: "受理校验",
+          description: "确认新装、增容、临时用电或变更用电类型，校验主体、权属、负荷清单和授权资料，建立业扩项目与统一订单，明确受理时间和客户经理。",
+          roles: ["渠道受理员", "客户经理", "资料校验岗"], systems: ["营销2.0", "统一工单", "政务共享接口"],
+          inputs: ["客户申请与用电需求", "主体、权属和授权资料", "容量、设备清单与项目信息"],
+          outputs: ["业扩订单与项目编号", "资料完整性结论", "客户经理和时限"],
+          controls: ["申请类型与必填资料校验", "同一客户 / 地址重复项目比对", "受理时间与服务时限留痕"],
+          exceptions: ["资料缺失生成补正清单", "需求不清先预约预勘查", "重复项目并入已有订单或说明边界"],
+          handoff: "先把“客户想办什么”定义清楚，再进入现场勘查，避免后续反复补件。"
+        },
+        {
+          title: "现场勘查与容量核实",
+          short: "现场勘查",
+          description: "根据申请容量、负荷性质、场地条件和周边网架开展联合勘查，确认电源点、接入路径、计量方式和是否需要配套工程，形成可追溯的勘查记录。",
+          roles: ["客户经理", "勘查人员", "配网专业"], systems: ["营销2.0", "电网GIS", "现场移动作业"],
+          inputs: ["业扩工单", "客户负荷与设备清单", "周边线路、台区与可开放容量"],
+          outputs: ["勘查记录", "电源点与接入初判", "配套工程需求"],
+          controls: ["现场资料与申请信息一致性", "可开放容量和供电条件校验", "照片、坐标与时间戳留痕"],
+          exceptions: ["容量不足转入配套改造评估", "现场与申报不符要求补正", "权属争议暂停并挂起说明"],
+          handoff: "为供电方案、配套工程和后续计量点设置提供现场事实依据。"
+        },
+        {
+          title: "形成供电方案与费用估算",
+          short: "供电方案",
+          description: "依据勘查结果确定供电电压、电源与接入方式、计量与受电工程界面、里程碑和费用估算；需要配套工程的，与规划、建设、配网等专业协同排程。",
+          roles: ["方案岗", "客户经理", "配网 / 建设协同"], systems: ["营销2.0", "电网规划与项目系统"],
+          inputs: ["勘查记录", "容量与负荷特性", "可用电源点和工程边界"],
+          outputs: ["供电方案", "费用估算与工程界面", "计划接电节点"],
+          controls: ["方案分级审核", "计价与收费项目校验", "跨专业里程碑一致性"],
+          exceptions: ["客户对方案有异议进入复核答复", "外部审批影响节点时调整计划", "超权限方案升级审批"],
+          handoff: "把技术方案、客户预期、费用和内部配套工程放到同一时间表上。"
+        },
+        {
+          title: "工程推进、检验与计量协同",
+          short: "工程验收",
+          description: "跟踪客户受电工程和内部配套工程进度，按节点完成中间检查、竣工检验和缺陷整改；同步触发计量点建立、表计领用和装表计划。",
+          roles: ["客户经理", "检验人员", "施工单位", "计量装表岗"], systems: ["业扩工单", "移动作业", "计量资产"],
+          inputs: ["供电方案与工程界面", "施工与整改资料", "计量点与表计需求"],
+          outputs: ["检验记录与缺陷清单", "整改闭环", "装表任务与预约"],
+          controls: ["关键节点前置条件校验", "隐蔽工程与竣工资料完整性", "计量装置领用和人员派工留痕"],
+          exceptions: ["检验不合格生成整改复验", "计量资产缺货调整配送计划", "工程延期记录原因并重排里程碑"],
+          handoff: "工程具备条件后，订单从“建设交付”进入“装表接电”。"
+        },
+        {
+          title: "合同、接电与档案移交",
+          short: "接电归档",
+          description: "完成供用电合同或相关协议、计量装置加封与通电检查，确认用电户、计量点、电价和执行时间，完成接电并归档；同时向计量、电费和服务条线交接。",
+          roles: ["客户经理", "装表接电人员", "档案岗", "电费 / 服务"], systems: ["营销2.0", "计量采集", "电子签章"],
+          inputs: ["验收与整改结果", "合同和协议", "计量点、表计与电价信息"],
+          outputs: ["接电记录", "计量点—客户关系", "计费档案与归档订单"],
+          controls: ["接电前清单式校验", "合同、计量、电价信息一致", "接电时间与首期结算边界确认"],
+          exceptions: ["资料缺失不得直接归档", "接电异常转现场处置", "电价或计量关系错误进入更正流程"],
+          handoff: "订单完成不等于结束：计量开始产生电量，电费开始形成账户，服务开始承接后续诉求。"
+        }
+      ]
+    },
+    {
+      id: "metering",
+      glyph: "计",
+      name: "计量采集",
+      short: "资产到数据",
+      summary: "把电能表、互感器、采集终端等资产从入库、配送、安装到采集运维管起来，让现场状态持续转化为可信电量数据。",
+      roles: ["计量资产岗", "装表接电岗", "采集运维岗", "库房 / 配送人员"],
+      steps: [
+        {
+          title: "确认计量点与装置选型",
+          short: "计量选型",
+          description: "依据供电方案、客户容量、负荷性质、电价与采集要求确认计量点位置、接线方式、表计和互感器规格、精度与通信方式，形成计量装置需求。",
+          roles: ["计量方案岗", "客户经理", "采集技术岗"], systems: ["营销2.0", "业扩工单", "计量资产"],
+          inputs: ["供电方案与受电设备信息", "容量、电压和计量方式", "远程采集与费控要求"],
+          outputs: ["计量点与装置清单", "表计、互感器和终端规格", "装表与采集需求"],
+          controls: ["计量方式与电价、容量匹配", "装置规格与接线方式校验", "计量点前置条件确认"],
+          exceptions: ["现场条件变化回退勘查", "特殊装置无库存转定制或替代评审", "计量点不具备条件调整接电节点"],
+          handoff: "把供电方案翻译成可采购、可领用、可安装的计量装置与现场任务。"
+        },
+        {
+          title: "资产建档、检定与入库",
+          short: "资产建档",
+          description: "对电能表、互感器、采集终端等建立唯一资产身份，记录型号、规格、检定或检测状态、封印和库位；领用时必须能追踪到具体设备。",
+          roles: ["计量资产岗", "库房人员", "质量校验人员"], systems: ["计量资产库", "营销2.0", "仓储 / 物流"],
+          inputs: ["采购与到货信息", "检定或检测结果", "设备条码和规格参数"],
+          outputs: ["资产唯一编码", "可用库存与库位", "检定和质量状态"],
+          controls: ["一物一码", "状态不符不得出库", "盘点与库龄监测"],
+          exceptions: ["检定不合格隔离退换", "条码重复或缺失重新赋码", "库存差异触发盘点"],
+          handoff: "形成可被工单领用、可追踪到现场、可对账到项目成本的资产底座。"
+        },
+        {
+          title: "按工单领用与配送",
+          short: "领用配送",
+          description: "业务工单提出表计或终端需求后，按容量、精度、通信方式和现场条件匹配资产，完成出库、配送和人员交接；未用设备须退库并说明原因。",
+          roles: ["计量资产岗", "配送人员", "装表人员"], systems: ["计量资产", "业扩 / 采集工单", "移动作业"],
+          inputs: ["工单与计量点需求", "可用库存", "预约时间和现场地址"],
+          outputs: ["领用单", "配送与交接记录", "现场人员待装清单"],
+          controls: ["需求与设备规格匹配", "领用—配送—签收交接", "超期未装与退库校验"],
+          exceptions: ["库存不足触发补库或替代方案", "运输损坏转质量处理", "工单取消后退库销账"],
+          handoff: "让每一只表从仓库到现场都有责任人和业务用途。"
+        },
+        {
+          title: "安装、调试与关系确认",
+          short: "安装调试",
+          description: "按接线规范完成表计、互感器和终端安装，核对户表关系、倍率、通信参数与时钟，进行通电测试和封印，确保现场设备与系统档案一致。",
+          roles: ["装表接电岗", "采集调试人员"], systems: ["移动作业", "采集主站", "营销2.0"],
+          inputs: ["领用设备", "计量点与接线方案", "客户、表箱和线路信息"],
+          outputs: ["安装调试记录", "资产—计量点关系", "封印、倍率与通信参数"],
+          controls: ["接线与相序检查", "户表关系拍照核对", "采集上线与首轮数据验证"],
+          exceptions: ["无法上线转通信排查", "接线或档案不一致不得投运", "现场不具备条件转二次预约"],
+          handoff: "现场装置、系统档案和采集数据三者对齐后，才形成可用于结算的计量关系。"
+        },
+        {
+          title: "采集监测、事件处置与更换",
+          short: "采集运维",
+          description: "持续监测数据完整率、时钟、电压电流、通信和费控等事件，对无数据、异常曲线、表计故障或现场更换生成工单，派发核查并在处理后验证恢复。",
+          roles: ["采集运维岗", "现场处置人员", "数据监测人员"], systems: ["采集主站", "物联通信", "统一工单"],
+          inputs: ["采集曲线与事件告警", "设备与通信档案", "历史工单和现场状态"],
+          outputs: ["事件工单", "现场核查与更换记录", "采集恢复和电量补采结果"],
+          controls: ["事件分级与阈值", "派单—到场—恢复闭环", "换表底度、拆回资产与旧表处理"],
+          exceptions: ["批量离线判断通信 / 主站故障", "电量异常进入稽查或现场校验", "无法恢复时安排换表并处理结算边界"],
+          handoff: "采集是否可信直接影响电费结算、市场分析和客户服务，不能只当作设备运维。"
+        },
+        {
+          title: "换表退库与电量边界衔接",
+          short: "换表退库",
+          description: "对故障、周期轮换或违约处理等换表场景，记录旧表底度、拆回资产、封印和新表起度，确认换表时间点，并向核算与采集传递电量分段和追补依据。",
+          roles: ["装表接电岗", "库房人员", "电费核算岗"], systems: ["移动作业", "计量资产", "采集主站 / 营销2.0"],
+          inputs: ["换表工单", "旧表底度与拆回设备", "新表资产、起度和换表时间"],
+          outputs: ["旧表拆回与入库记录", "新表安装与底度衔接", "电量分段 / 追补依据"],
+          controls: ["旧表新表照片和底度双确认", "拆回资产销账或待检隔离", "换表时点与结算批次一致"],
+          exceptions: ["底度不清进入现场复核或校验", "旧表损坏按证据链专项处理", "电量断层回退采集补采或核算更正"],
+          handoff: "换表不是资产动作的终点，还必须把计量关系的变更准确交给电费结算。"
+        }
+      ]
+    },
+    {
+      id: "billing",
+      glyph: "费",
+      name: "电费账务",
+      short: "电量到资金",
+      summary: "把采集或抄表电量、客户计费档案、电价和市场交易信息合成为应收电费，完成发行、收费、对账与差错处理。",
+      roles: ["抄表 / 核算岗", "电费审核岗", "收费员", "财务对账岗"],
+      steps: [
+        {
+          title: "电量获取、复核与冻结",
+          short: "电量冻结",
+          description: "按结算周期获取采集电量或人工抄表数据，核对表底、倍率、换表记录和异常曲线，对缺数进行补采或估抄复核；确认后冻结本期结算电量。",
+          roles: ["抄表 / 采集岗", "电费核算岗"], systems: ["采集主站", "营销2.0", "抄表核算"],
+          inputs: ["采集曲线 / 表底", "计量点、倍率与换表记录", "上期电量与异常事件"],
+          outputs: ["结算电量", "缺数补采 / 估抄记录", "电量冻结批次"],
+          controls: ["换表底度衔接", "突增突减和零电量复核", "冻结后调整须走更正流程"],
+          exceptions: ["采集失败转补采或现场核抄", "计量异常转校验 / 稽查", "冻结后发现错误生成退补或重算"],
+          handoff: "电量是结算输入，冻结批次决定了本期账单使用哪一版数据。"
+        },
+        {
+          title: "电价匹配与电费试算",
+          short: "电费试算",
+          description: "根据客户类别、用电性质、电压等级、计费方式、分时季节规则，以及参与市场交易或需求响应等标签，匹配电价并完成试算和异常复核。",
+          roles: ["电价 / 核算岗", "审核人员", "市场交易协同"], systems: ["营销2.0", "电价规则", "交易 / 财务接口"],
+          inputs: ["冻结电量", "计费档案和电价标签", "市场化交易或政策调整参数"],
+          outputs: ["试算账单", "电价与算法版本", "异常客户复核清单"],
+          controls: ["电价适用性校验", "试算结果同比环比波动阈值", "政策切换生效时间核对"],
+          exceptions: ["电价标签冲突退回档案更正", "试算畸高畸低进入复核", "规则版本错误批量重算"],
+          handoff: "试算把电量转成金额，但仍需复核后才可对外发行。"
+        },
+        {
+          title: "账单复核与应收发行",
+          short: "复核发行",
+          description: "对试算批次、异常客户、电价版本和电量边界进行复核，确认无误后发行正式应收账单，形成营销应收与财务口径一致的发行批次。",
+          roles: ["电费审核岗", "核算复核人员"], systems: ["营销2.0", "电价规则", "财务接口"],
+          inputs: ["试算结果与异常清单", "电价、政策和交易版本", "上期对比与复核意见"],
+          outputs: ["正式应收账单", "发行批次与版本", "财务应收衔接记录"],
+          controls: ["高风险账单人工复核", "批次总额与异常清单校验", "发行后金额调整走更正流程"],
+          exceptions: ["复核不通过退回试算或档案", "部分客户挂起不影响整批时单独标识", "重复发行必须拦截并留痕"],
+          handoff: "发行把试算金额确认为正式应收，但还需要可靠送达和异议处理。"
+        },
+        {
+          title: "票据送达、通知与异议处理",
+          short: "送达答疑",
+          description: "生成电子账单、票据或通知，按客户偏好通过线上、短信、邮件等渠道送达；对客户异议关联账单、计量和电价依据进行复核答复，必要时转更正。",
+          roles: ["渠道运营", "客户经理", "电费答疑岗"], systems: ["营销2.0", "线上渠道", "消息 / 票据中心"],
+          inputs: ["正式应收账单", "客户通知偏好", "票据和客服知识信息"],
+          outputs: ["送达与阅读回执", "计费答疑工单", "异议复核或更正线索"],
+          controls: ["通知内容脱敏", "账单版本与重发留痕", "异议答复与计费依据可追溯"],
+          exceptions: ["发行失败排查档案或渠道", "客户异议先核依据再决定是否更正", "重复通知受频次控制"],
+          handoff: "客户收到并理解账单，应收才真正进入缴费和客户关系阶段。"
+        },
+        {
+          title: "多渠道收费、对账与欠费管理",
+          short: "收费对账",
+          description: "接收柜台、银行、第三方支付等渠道的缴费结果，完成销账、票据、日终对账和退补；对逾期客户开展提醒、催收或按规则进入后续程序。",
+          roles: ["收费员", "财务对账岗", "客户经理"], systems: ["营销2.0", "银行 / 支付接口", "财务核算"],
+          inputs: ["应收账单", "支付流水与回单", "退补、调整和欠费规则"],
+          outputs: ["收费凭证与销账结果", "银企 / 渠道对账结果", "欠费清单与催收记录"],
+          controls: ["订单、支付与票据三方一致", "日终自动对账与差异处理", "退费分级审批和原路校验"],
+          exceptions: ["单边账进入差异池人工核实", "重复支付转退款", "销账错误走红冲或调整，不直接删流水"],
+          handoff: "资金流必须回到应收与凭证，营销、财务和银行渠道在同一账务事实上闭环。"
+        }
+      ]
+    },
+    {
+      id: "market",
+      glyph: "市",
+      name: "市场与响应",
+      short: "洞察到响应",
+      summary: "让客户、电量、设备和市场数据转为可执行的产品与响应策略，衔接零售交易、需求响应、有序用电和综合能源服务。",
+      roles: ["市场分析岗", "产品 / 客户经理", "交易协同岗", "运营评估岗"],
+      steps: [
+        {
+          title: "客户洞察与市场分群",
+          short: "洞察分群",
+          description: "在统一客户视图之上，结合行业、容量、负荷曲线、服务历史、缴费与响应记录，形成可解释的客户分群和商机线索，为差异化服务提供依据。",
+          roles: ["市场分析岗", "数据运营岗"], systems: ["数据中台", "营销2.0", "分析模型"],
+          inputs: ["客户与用电档案", "采集负荷曲线", "服务、交易和渠道行为"],
+          outputs: ["客户标签与分群", "负荷 / 行业洞察", "商机线索清单"],
+          controls: ["标签口径与更新时间", "敏感信息和营销触达授权", "模型结果可解释、可回溯"],
+          exceptions: ["数据缺失标记置信度", "异常标签进入数据治理", "不得仅凭模型标签自动作出不利决定"],
+          handoff: "洞察要落到具体客户、具体场景和可执行动作，而不是停留在报表。"
+        },
+        {
+          title: "设计产品并匹配商机",
+          short: "商机产品",
+          description: "围绕电能替代、综合能效、需求响应、增值服务等场景配置产品、规则和权益，把客户分群转化为客户经理可跟进的商机与建议方案。",
+          roles: ["产品经理", "客户经理", "运营岗"], systems: ["产品目录", "商机管理", "线上渠道"],
+          inputs: ["客户分群与负荷特征", "可提供产品和服务能力", "价格、权益与准入规则"],
+          outputs: ["产品配置", "客户商机", "建议方案与跟进任务"],
+          controls: ["产品准入与收益测算", "宣传口径合规", "商机去重与跟进时限"],
+          exceptions: ["能力不匹配不生成承诺", "客户拒绝记录原因并关闭商机", "产品下线后停止新增并处理存量"],
+          handoff: "形成“客户—场景—产品—责任人”的商机记录，可继续转入交易或服务流程。"
+        },
+        {
+          title: "交易衔接与需求响应执行",
+          short: "交易响应",
+          description: "对参与零售交易、需求响应或有序用电的客户，按邀约、确认、基线、执行、计量与结算规则联动；营销侧负责客户关系与执行协同，交易侧负责市场和结算规则。",
+          roles: ["客户经理", "市场 / 交易协同岗", "调度协同"], systems: ["营销2.0", "交易平台", "需求响应 / 负荷管理"],
+          inputs: ["客户授权与可调能力", "市场邀约或执行指令", "基线与采集数据"],
+          outputs: ["邀约确认", "响应执行记录", "可结算的响应结果"],
+          controls: ["授权和合同有效", "响应时段、基线算法与计量一致性", "执行过程实时监测"],
+          exceptions: ["客户未确认不纳入执行", "响应不足或数据异常进入核验", "紧急指令按安全和服务边界升级"],
+          handoff: "市场承诺最终要由客户执行和可信数据共同兑现。"
+        },
+        {
+          title: "成效评估与策略回流",
+          short: "成效复盘",
+          description: "评估负荷变化、响应完成度、客户满意度、业务成本和经济效益，复盘产品、触达、基线模型与执行组织，把结果反馈到下一轮分群与产品配置。",
+          roles: ["运营评估岗", "财务 / 交易协同", "产品经理"], systems: ["分析看板", "营销2.0", "财务 / 交易数据"],
+          inputs: ["商机与产品数据", "响应执行与结算结果", "客户反馈、成本和收益"],
+          outputs: ["产品成效报告", "客户体验问题清单", "策略和模型优化建议"],
+          controls: ["口径统一与跨周期可比", "收益成本可回溯", "优化建议有责任人和完成时限"],
+          exceptions: ["样本不足不作过度结论", "异常收益进入专项核查", "负向体验回流服务整改"],
+          handoff: "市场响应不是一次性活动，评估结果重新进入客户洞察和服务改进。"
+        }
+      ]
+    },
+    {
+      id: "service",
+      glyph: "服",
+      name: "客户服务",
+      short: "诉求到满意",
+      summary: "围绕95598、线上、营业厅和监管转办等诉求，完成受理、派单、处置、回访与知识回流，让客户问题真正闭环。",
+      roles: ["95598 / 线上受理", "服务调度", "台区 / 客户经理", "回访与质量岗"],
+      steps: [
+        {
+          title: "统一受理与诉求分级",
+          short: "诉求受理",
+          description: "记录客户身份、户号、地址、问题现象、发生时间、紧急程度和期望，对故障、咨询、投诉、举报、建议等进行分类，关联历史工单、账单和停送电信息。",
+          roles: ["热线 / 线上受理员", "服务调度"], systems: ["95598", "统一工单", "营销2.0"],
+          inputs: ["客户描述与附件", "户号、地址和服务历史", "停复电、采集、账单等关联信息"],
+          outputs: ["服务工单", "诉求分类与紧急等级", "客户承诺和时限"],
+          controls: ["分类和必填项校验", "人身安全、重要客户等紧急标签", "投诉举报按制度单独标识"],
+          exceptions: ["信息不足先核实再派单", "重复来电合并并补充新信息", "重大敏感诉求立即升级"],
+          handoff: "受理不是“记一条”，而是把客户语言转换为可派发、可考核、可回访的服务任务。"
+        },
+        {
+          title: "精准派单与协同支撑",
+          short: "派单协同",
+          description: "按问题归属、地理台区、客户经理关系和当前负载派到合适班组；需要时同屏查看户表关系、采集事件、业扩订单、电费账单与历史工单，减少客户重复描述。",
+          roles: ["服务调度", "台区经理", "专业协同人员"], systems: ["统一工单", "营销2.0", "电网GIS / 采集"],
+          inputs: ["服务工单", "组织、台区和人员排班", "客户 360 视图与历史处置"],
+          outputs: ["派单与签收记录", "协同任务", "预计联系和到场时间"],
+          controls: ["派单边界和责任归属规则", "超时未签收升级", "跨专业协同保留主责与协办"],
+          exceptions: ["归属争议由调度指定主责", "人员不可用重新派单并说明", "跨专业问题建立协同子任务"],
+          handoff: "统一客户视图减少“再核实一遍”，但派单仍要明确一个主责团队。"
+        },
+        {
+          title: "联系、处置与临时措施",
+          short: "过程处置",
+          description: "承办人联系客户确认现象、预约或到场，记录检查、操作、恢复、解释和客户反馈；暂时不能解决的，说明原因、下一步和预计时间，并升级到相应专业。",
+          roles: ["台区 / 客户经理", "现场处置人员", "专业支撑"], systems: ["移动作业", "统一工单", "采集 / 业扩 / 电费"],
+          inputs: ["派单任务与客户 360", "现场检查结果", "故障、计量或账单专业结论"],
+          outputs: ["处置记录与证据", "恢复 / 解释结果", "升级或转办记录"],
+          controls: ["到场和关键动作留痕", "对客户承诺与制度口径一致", "安全类问题先隔离风险再处理"],
+          exceptions: ["现场无法立即恢复转应急或工程", "需其他专业进入升级工单", "客户不接受解释进入复核 / 投诉流程"],
+          handoff: "主工单保持完整，专业子任务可以并行，但客户只面对一个最终答复。"
+        },
+        {
+          title: "办结确认与客户回访",
+          short: "办结回访",
+          description: "确认问题是否真正解决、客户是否接受答复，记录办结依据并按规则回访满意度和服务态度；未解决或客户不接受的工单重新打开或进入复核。",
+          roles: ["承办人员", "回访 / 质量岗"], systems: ["统一工单", "回访系统", "消息中心"],
+          inputs: ["处置记录与证据", "客户确认或反馈", "回访规则与样本"],
+          outputs: ["办结结论", "满意度与问题标签", "重开 / 复核工单"],
+          controls: ["办结条件和客户确认", "回访抽样与质检", "重开原因和二次时限"],
+          exceptions: ["问题未解决重新打开工单", "回访不满意进入复核", "无法联系客户按规则留痕后处理"],
+          handoff: "只有客户问题和答复真正被确认，单个服务工单才具备办结条件。"
+        },
+        {
+          title: "体验分析、复盘与知识回流",
+          short: "复盘回流",
+          description: "对高频问题、错误答复、超时节点、退单和典型案例进行聚类分析，形成流程专项、培训案例、知识库更新和规则模型优化建议，并跟踪改进效果。",
+          roles: ["服务管理", "质量分析岗", "流程 / 培训"], systems: ["分析看板", "知识库", "规则 / 流程平台"],
+          inputs: ["工单、回访和质检数据", "重复来电与超时退单", "跨专业典型案例"],
+          outputs: ["体验分析报告", "流程与培训改进任务", "知识条目和规则优化建议"],
+          controls: ["问题分类口径统一", "改进事项责任人和完成时限", "改进前后指标对比"],
+          exceptions: ["高频问题升级为流程专项", "错误知识条目立即下架修订", "跨域问题指定牵头部门"],
+          handoff: "服务闭环不仅让这一单结束，还要让同类问题下一次更少发生。"
+        }
+      ]
+    },
+    {
+      id: "audit",
+      glyph: "稽",
+      name: "稽查与风险",
+      short: "监测到整改",
+      summary: "把制度、规则和指标变成可执行的监测模型，对档案、工单、计量、电量、电费、收费和服务行为预警、核查、整改并反馈规则。",
+      roles: ["稽查建模岗", "数据监测岗", "现场核查人员", "专业整改责任人"],
+      steps: [
+        {
+          title: "把制度转成规则与指标",
+          short: "规则建模",
+          description: "将电价政策、业扩时限、计量接线、采集异常、收费对账、服务规范等要求拆成可计算规则、阈值和抽样策略，明确适用范围、证据要求和处置责任。",
+          roles: ["稽查建模岗", "业务专家", "数据治理岗"], systems: ["规则引擎", "指标平台", "制度知识库"],
+          inputs: ["制度与业务规则", "历史异常和检查案例", "数据字典与质量状态"],
+          outputs: ["监测规则", "风险指标与阈值", "核查表单与取证清单"],
+          controls: ["规则上线前业务和技术双审", "版本、生效期和适用范围管理", "误报与漏报定期评估"],
+          exceptions: ["数据口径不明不得直接上线", "规则冲突进入专家评审", "重大政策变更触发批量复盘"],
+          handoff: "每条预警都应能追溯到一条规则、一组数据证据和一个处置责任。"
+        },
+        {
+          title: "持续监测与异常预警",
+          short: "监测预警",
+          description: "对客户档案、业扩节点、计量采集、电量波动、电价适用、账单收费和服务工单进行批量或近实时扫描，将命中规则的记录生成分级预警和核查任务。",
+          roles: ["数据监测岗", "稽查人员"], systems: ["营销2.0", "采集主站", "规则引擎 / 风控看板"],
+          inputs: ["规则与阈值", "跨域业务记录", "采集曲线、支付对账和服务数据"],
+          outputs: ["风险预警清单", "核查任务与优先级", "证据快照和指标分布"],
+          controls: ["预警分级和合并", "核查时限与超期升级", "处置前不得随意修改关键证据"],
+          exceptions: ["疑似批量或系统性问题立即升级", "误报标记原因并回流调参", "证据不足转补充数据而不是直接定性"],
+          handoff: "预警只代表风险线索，仍需独立核查才能形成事实结论。"
+        },
+        {
+          title: "派发核查与证据采集",
+          short: "核查取证",
+          description: "按风险类型派发线上核查、现场检查或专项审计；收集档案、照片、表计、曲线、账单、访谈与系统日志，确保证据能够复现业务事实。",
+          roles: ["稽查人员", "现场核查人员", "相关专业责任人"], systems: ["稽查工单", "移动作业", "证据与档案系统"],
+          inputs: ["预警任务与证据快照", "制度依据和核查表单", "现场检查、访谈和业务原始记录"],
+          outputs: ["核查记录与证据包", "疑点事实清单", "需会商的专业问题"],
+          controls: ["双人 / 回避等程序要求", "证据完整性和原始性", "取证过程与时间戳留痕"],
+          exceptions: ["现场无法取证转补充调查", "涉及重大资金或安全立即上报", "关键证据缺失不得形成结论"],
+          handoff: "先形成证据充分的事实包，再由对应专业共同判断问题性质与责任。"
+        },
+        {
+          title: "专业会商与问题定性",
+          short: "会商定性",
+          description: "对跨专业、责任边界或金额影响复杂的问题，组织营销、计量、财务、配网、交易等相关专业会商；将证据与制度条款逐项对应，形成问题成立与否、责任和影响金额结论。",
+          roles: ["稽查主查人", "营销 / 计量 / 财务专业", "复核人员"], systems: ["稽查工单", "制度知识库", "证据档案"],
+          inputs: ["核查事实与证据包", "适用制度和业务规则", "各专业意见与影响测算"],
+          outputs: ["问题定性结论", "责任主体与影响金额", "处理建议和分歧记录"],
+          controls: ["问题事实、制度条款、证据一一对应", "重大或有争议问题集体审议", "利益相关方回避与复核"],
+          exceptions: ["证据不足退回补充核查", "专业意见不一致提交上级评审", "涉嫌重大违规或安全风险升级专项"],
+          handoff: "把“系统说异常”转成有证据、有依据、可复核的处理结论。"
+        },
+        {
+          title: "整改、复核与规则回流",
+          short: "整改闭环",
+          description: "针对已确认问题明确整改责任人、期限和措施，完成退补、档案更正、流程修复、追责或培训；复核销项后，将典型案例和漏报误报反馈到规则、产品与培训。",
+          roles: ["整改责任人", "稽查复核人", "流程 / 培训", "规则建模岗"], systems: ["整改台账", "营销2.0", "知识库 / 规则平台"],
+          inputs: ["核查结论与整改要求", "退补、更正或修复结果", "复核证据和客户反馈"],
+          outputs: ["整改完成记录", "复核销项结论", "规则优化和培训案例"],
+          controls: ["整改证据与期限", "复核人与原核查适当分离", "销项后效果跟踪"],
+          exceptions: ["逾期未整改升级督办", "复核不通过重新打开", "同类问题频发升级为系统性专项"],
+          handoff: "稽查的终点不是扣分，而是让流程、数据、规则和人员能力一起变好。"
+        }
+      ]
+    }
+  ];
+
+  const SCENARIOS = {
+    marketing: {
+      domains: DOMAINS, nodes: BLUEPRINT_NODES, paths: BLUEPRINT_PATHS, flowMeta: FLOW_META,
+      width: 1160, height: 500, lanes: ["入口层", "受理与订单层", "交付与闭环层"], defaultNode: "unified-order",
+      ui: {
+        title: "电网营销 2.0", subtitle: "客户到服务全流程", eyebrowA: "能源互联网营销服务系统", eyebrowB: "交互式业务蓝图",
+        titleProduct: "电网营销 2.0", titleQuestion: "怎样运转？",
+        lineOne: "一张电费单背后，",
+        lead: "从客户的一次申请、市场的一条信号，到装表接电、电量采集、电费结算与服务闭环。先看端到端主流程，再进入七大业务域逐步拆解。",
+        metrics: [["7","业务域"],["35","关键步骤"],["1","订单主线"],["3","跨域闭环"]],
+        ticket: { kicker:"统一业务工单", title:"高压业扩报装 · 增容", status:"办理中", number:"NO. YX2-2026-01018", steps:[["受理","done"],["勘查","done"],["方案","current"],["验收",""],["接电",""]], fields:[["客户","某智能制造企业"],["申请容量","2,500 kW"],["当前责任人","客户经理 · 方案岗"],["下一交接","计量装表"]], tags:["客户档案","业扩订单","计量点","结算账户"] },
+        overviewTitle: "端到端总流程", overviewLead: "点击任一节点，先查看节点说明，再由“进入业务域”按钮跳转。实线是主业务链，绿色是经营闭环。",
+        lanes: ["入口层", "受理与订单层", "交付与闭环层"], defaultNode: "unified-order",
+        overviewNote: "主链回答“一件事怎样被办完”；业务域回答“每个环节谁来做、用什么数据、在哪里控制”；跨域协同回答“为什么它不能在各专业系统里各自为战”。",
+        support: [["营配调","方案 · 接电 · 计量 · 抢修"],["财务 / 交易","结算 · 对账 · 市场响应"],["数据 / 风控","采集 · 分析 · 预警 · 整改"]],
+        domainsTitle: "七个业务域，读懂一张网的营销协同",
+        domainsCopy: "步骤数按业务复杂度拆解，从 4 步到 6 步不等。选中业务域后，用本域流程图或“上一步／下一步”阅读；蓝色是当前环节，绿色是已读完成，红色只表示异常、阻断或退回。",
+        collabTitle: "流程不是串行审批，而是三股流同时运转", collabCopy: "营销2.0公开资料强调营配调、财务、交易及外部数据的贯通。把复杂流程看成订单流、数据流和风险流，比把它背成一串部门名称更有用。",
+        collabs: [
+          ["blue","01","订单流","一件事从受理走到归档",["客户需求","统一工单","业务办理","计量结算","服务归档"],"统一客户、地址、订单与工单标识，才能把跨渠道、跨班组、跨专业的办理过程串起来。"],
+          ["green","02","数据流","现场动作变成可用数据",["装表接电","物联采集","电量冻结","结算 / 分析"],"计量资产、客户关系、采集事件、电量与账单应可追溯。"],
+          ["red","03","风险流","异常被看见，也能回到规则",["规则模型","监测预警","现场核查","整改复核","优化规则"],"风险控制嵌在档案、工单、计量、电费与收费中，核查结果还要反馈到规则与培训。"]
+        ],
+        scopeTitle: "这是一张参考业务蓝图",
+        scopeP1: "“营销2.0”是国家电网新一代电力营销服务系统的公开称谓，强调统一客户服务、物联采集、营配调及财务交易协同、数据贯通和智慧决策。",
+        scopeP2: "它不是官方制度文件或某一省公司的实施细则。不同单位的岗位名称、审批层级、时限、系统边界和例外流程可能存在差异；落地时应以本单位正式制度、业务规范和系统配置为准。",
+        footerMark: "2.0", footerText: "从一张工单，看见整个营销服务系统。"
+      }
+    },
+    ...(window.XUANMENG_SCENARIOS || window.EXTRA_SCENARIOS || {})
+  };
+  if (window.XUANMENG_SCENARIOS) delete SCENARIOS.marketing;
+  let activeScenarioId = window.XUANMENG_SCENARIOS ? Object.keys(window.XUANMENG_SCENARIOS)[0] : "marketing";
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {};
+    if (SCENARIOS[saved.scenarioId]) activeScenarioId = saved.scenarioId;
+  } catch (_) {}
+
+  function activateScenarioData(id) {
+    const scenario = SCENARIOS[id] || SCENARIOS.marketing;
+    activeScenarioId = id in SCENARIOS ? id : "marketing";
+    const powerHints = window.POWER_AI?.[activeScenarioId];
+    if (powerHints) {
+      scenario.ui.uiAgent = true;
+      scenario.ui.aiOverlay = true;
+      scenario.ui.agentName = powerHints.ui.agentName;
+      scenario.ui.agentShort = powerHints.ui.agentShort;
+      scenario.ui.aiCapabilities = powerHints.ui.aiCapabilities;
+      scenario.domains.forEach((domain) => {
+        const hint = powerHints.domains[domain.id];
+        if (!hint) return;
+        domain.ai = {
+          summary: hint.summary, models: hint.models, data: hint.data,
+          output: hint.output, guardrail: hint.guardrail
+        };
+        domain.steps.forEach((step, index) => {
+          const action = hint.actions[index] || hint.actions[hint.actions.length - 1];
+          step.ai = {
+            action: action.action,
+            models: action.models?.length ? action.models : hint.models,
+            read: step.inputs.slice(0, 2).join("、"),
+            output: step.outputs.slice(0, 2).join("、"),
+            human: hint.guardrail
+          };
+        });
+      });
+    }
+    DOMAINS = scenario.domains;
+    BLUEPRINT_NODES = scenario.nodes;
+    BLUEPRINT_PATHS = scenario.paths;
+    FLOW_META = scenario.flowMeta;
+    BLUEPRINT_WIDTH = scenario.width || 1160;
+    BLUEPRINT_HEIGHT = scenario.height || 500;
+    selectedBlueprintNode = scenario.ui.defaultNode || scenario.defaultNode || scenario.nodes[0].id;
+    return scenario;
+  }
+
+  activateScenarioData(activeScenarioId);
+
+  function loadState() {
+    try {
+      const value = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {};
+      const sameScenario = value.scenarioId === activeScenarioId;
+      return {
+        domainId: sameScenario && DOMAINS.some((item) => item.id === value.domainId) ? value.domainId : DOMAINS[0].id,
+        stepByDomain: sameScenario && value.stepByDomain && typeof value.stepByDomain === "object" ? value.stepByDomain : {},
+        read: new Set(sameScenario && Array.isArray(value.read) ? value.read : []),
+        aiDomains: new Set(sameScenario && Array.isArray(value.aiDomains) ? value.aiDomains : [])
+      };
+    } catch (_) {
+      return { domainId: DOMAINS[0].id, stepByDomain: {}, read: new Set(), aiDomains: new Set() };
+    }
+  }
+
+  const state = loadState();
+  let domainById = new Map(DOMAINS.map((domain) => [domain.id, domain]));
+  let toastTimer = 0;
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        scenarioId: activeScenarioId,
+        domainId: state.domainId,
+        stepByDomain: state.stepByDomain,
+        read: Array.from(state.read),
+        aiDomains: Array.from(state.aiDomains || [])
+      }));
+    } catch (_) {}
+  }
+
+  function toast(message) {
+    const node = $("#toast");
+    node.textContent = message;
+    node.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => node.classList.remove("show"), 2200);
+  }
+
+  function renderOverview() {
+    const flow = $("#overviewFlow");
+    flow.replaceChildren();
+    const svg = $(".blueprint-lines");
+    svg.setAttribute("viewBox", `0 0 ${BLUEPRINT_WIDTH} ${BLUEPRINT_HEIGHT}`);
+    const canvas = $(".blueprint-canvas");
+    canvas.style.aspectRatio = `${BLUEPRINT_WIDTH} / ${BLUEPRINT_HEIGHT}`;
+    const ns = "http://www.w3.org/2000/svg";
+    svg.innerHTML = `
+      <defs>
+        <marker id="bp-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#2563eb"></path></marker>
+        <marker id="bp-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#94a3b8"></path></marker>
+        <marker id="bp-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#e5484d"></path></marker>
+        <marker id="bp-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#16a34a"></path></marker>
+      </defs>`;
+    BLUEPRINT_PATHS.forEach((link) => {
+      const path = document.createElementNS(ns, "path");
+      path.setAttribute("d", link.d);
+      path.setAttribute("fill", "none");
+      path.setAttribute("stroke-width", link.type === "solid" ? "2" : "1.7");
+      path.setAttribute("stroke-linecap", "round");
+      path.setAttribute("stroke-linejoin", "round");
+      if (link.type === "solid") {
+        path.setAttribute("stroke", "#60a5fa");
+        path.setAttribute("marker-end", "url(#bp-blue)");
+      } else if (link.type === "trigger") {
+        path.setAttribute("stroke", "#94a3b8");
+        path.setAttribute("stroke-dasharray", "5 6");
+        path.setAttribute("marker-end", "url(#bp-gray)");
+      } else if (link.type === "return") {
+        path.setAttribute("stroke", "#16a34a");
+        path.setAttribute("stroke-dasharray", "6 6");
+        path.setAttribute("marker-end", "url(#bp-green)");
+      } else {
+        path.setAttribute("stroke", "#e5484d");
+        path.setAttribute("stroke-dasharray", "6 6");
+        path.setAttribute("marker-end", "url(#bp-red)");
+      }
+      svg.appendChild(path);
+    });
+
+    BLUEPRINT_NODES.forEach((node) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = `bp-node ${node.kind}`;
+      if ((SCENARIOS[activeScenarioId].ui.aiOverlay || SCENARIOS[activeScenarioId].ui.uiAgent) && state.aiDomains?.has(node.domain)) button.classList.add("ai-active");
+      button.dataset.node = node.id;
+      button.dataset.domain = node.domain;
+      button.style.left = `${node.x / BLUEPRINT_WIDTH * 100}%`;
+      button.style.top = `${node.y / BLUEPRINT_HEIGHT * 100}%`;
+      button.style.width = `${node.w / BLUEPRINT_WIDTH * 100}%`;
+      button.style.height = `${node.h / BLUEPRINT_HEIGHT * 100}%`;
+      button.innerHTML = `<span class="bp-top"><i>${node.icon}</i>${node.tag}</span><b>${node.title}</b><small>${node.brief}</small>`;
+      button.addEventListener("click", () => selectBlueprintNode(node.id));
+      flow.appendChild(button);
+    });
+    renderBlueprintSelection();
+  }
+
+  function selectBlueprintNode(id) {
+    if (!BLUEPRINT_NODES.some((node) => node.id === id)) return;
+    selectedBlueprintNode = id;
+    renderBlueprintSelection();
+  }
+
+  function renderBlueprintSelection() {
+    const node = BLUEPRINT_NODES.find((item) => item.id === selectedBlueprintNode) || BLUEPRINT_NODES[0];
+    $$(".bp-node").forEach((button) => button.classList.toggle("selected", button.dataset.node === node.id));
+    const domain = domainById.get(node.domain);
+    const detail = $("#blueprintDetail");
+    detail.innerHTML = `
+      <span class="bp-detail-icon">${node.icon}</span>
+      <div><small>${node.tag} · ${domain.name}</small><b>${node.title}</b><p>${node.brief}。进入业务域后从“${domain.steps[node.step || 0].short}”开始阅读。</p></div>
+      <button type="button" class="bp-enter" data-enter-domain="${domain.id}" data-enter-step="${node.step || 0}">进入 ${domain.name} →</button>`;
+    $(".bp-enter", detail).addEventListener("click", (event) => {
+      selectDomain(event.currentTarget.dataset.enterDomain, { scroll: true, focusStep: Number(event.currentTarget.dataset.enterStep) || 0 });
+    });
+  }
+
+  function renderDomainTabs() {
+    const tabs = $("#domainTabs");
+    tabs.replaceChildren();
+    tabs.style.setProperty("--domain-count", DOMAINS.length);
+    DOMAINS.forEach((domain, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = `domain-tab${state.aiDomains?.has(domain.id) ? " ai-on" : ""}`;
+      button.setAttribute("role", "tab");
+      button.dataset.domain = domain.id;
+      button.innerHTML = `<span class="tab-no">${String(index + 1).padStart(2, "0")}</span><b>${domain.name}</b><span>${domain.steps.length} 步 · ${domain.short}</span>`;
+      button.addEventListener("click", () => selectDomain(domain.id, { scroll: false }));
+      tabs.appendChild(button);
+    });
+  }
+
+  function currentStepIndex(domain) {
+    const saved = Number(state.stepByDomain[domain.id]);
+    return Number.isInteger(saved) && saved >= 0 && saved < domain.steps.length ? saved : 0;
+  }
+
+  function selectDomain(id, options = {}) {
+    const domain = domainById.get(id);
+    if (!domain) return;
+    state.domainId = id;
+    saveState();
+    $$(".domain-tab").forEach((button) => {
+      const active = button.dataset.domain === id;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-selected", String(active));
+    });
+    requestAnimationFrame(() => {
+      const tabs = $("#domainTabs");
+      const activeTab = $(".domain-tab.active", tabs);
+      if (activeTab && tabs.scrollWidth > tabs.clientWidth) {
+        const left = tabs.scrollLeft + activeTab.getBoundingClientRect().left - tabs.getBoundingClientRect().left - (tabs.clientWidth - activeTab.offsetWidth) / 2;
+        tabs.scrollTo({ left: Math.max(0, left), behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      }
+    });
+    const matchedNode = BLUEPRINT_NODES.find((node) => node.domain === id);
+    if (matchedNode) {
+      selectedBlueprintNode = matchedNode.id;
+      renderBlueprintSelection();
+    }
+    renderDomainHeader(domain);
+    renderStepTabs(domain);
+    selectStep(options.focusStep ?? currentStepIndex(domain), { markRead: true, animate: false });
+    if (options.scroll) {
+      requestAnimationFrame(() => $("#domains").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }));
+    }
+  }
+
+  function renderDomainHeader(domain) {
+    const index = DOMAINS.findIndex((item) => item.id === domain.id);
+    $("#domainGlyph").textContent = domain.glyph;
+    $("#domainIndex").textContent = `业务域 ${String(index + 1).padStart(2, "0")} / ${String(DOMAINS.length).padStart(2, "0")}`;
+    $("#domainName").textContent = domain.name;
+    $("#domainSummary").textContent = domain.summary;
+    const roles = $("#domainRoles");
+    roles.replaceChildren();
+    const roleList = domain.roles?.length ? domain.roles : [...new Set(domain.steps.flatMap((step) => step.roles || []))].slice(0, 5);
+    roleList.forEach((role) => {
+      const span = document.createElement("span");
+      span.textContent = role;
+      roles.appendChild(span);
+    });
+    const control = $("#domainAiControl");
+    const banner = $("#domainAiBanner");
+    const aiSupported = Boolean(SCENARIOS[activeScenarioId].ui.uiAgent && domain.ai);
+    const agent = currentAgent();
+    if (control) {
+      control.hidden = !aiSupported;
+      if (aiSupported) {
+        const enabled = state.aiDomains.has(domain.id);
+        control.innerHTML = `<div><small>${enabled ? `${agent.name}已接入本业务域` : "当前为原有业务流程"}</small><b>${agent.name}</b></div><label class="xm-switch"><input type="checkbox" id="xmDomainToggle"${enabled ? " checked" : ""}><span class="xm-switch-ui"></span><em>${enabled ? "已开启" : "未开启"}</em></label>`;
+        $("#xmDomainToggle", control).addEventListener("change", (event) => toggleDomainAI(domain.id, event.target.checked));
+      } else {
+        control.replaceChildren();
+      }
+    }
+    if (banner) {
+      const enabled = Boolean(aiSupported && state.aiDomains.has(domain.id));
+      banner.hidden = !enabled;
+      if (enabled) {
+        const models = (domain.ai.models || []).map((model) => `<i>${model}</i>`).join("");
+        banner.innerHTML = `<span class="xm-banner-mark">${agent.short}</span><div><small>${agent.name} · ${domain.name}</small><b>${domain.ai.summary}</b>${models ? `<div class="xm-model-tags">${models}</div>` : ""}<p><span>读取：${domain.ai.data}</span><span>输出：${domain.ai.output}</span><span>人工边界：${domain.ai.guardrail}</span></p></div>`;
+      } else banner.replaceChildren();
+    }
+    $("#domainReader")?.classList.toggle("ai-enabled", Boolean(aiSupported && state.aiDomains.has(domain.id)));
+  }
+
+  function currentAgent() {
+    const ui = SCENARIOS[activeScenarioId].ui;
+    const fallback = window.XUANMENG_SCENARIOS ? "炫萌AI" : "AI助手";
+    return { name: ui.agentName || fallback, short: ui.agentShort || (window.XUANMENG_SCENARIOS ? "炫" : "AI") };
+  }
+
+  function toggleDomainAI(domainId, enabled) {
+    if (enabled) state.aiDomains.add(domainId);
+    else state.aiDomains.delete(domainId);
+    saveState();
+    const domain = domainById.get(state.domainId);
+    renderDomainHeader(domain);
+    renderStepTabs(domain);
+    selectStep(currentStepIndex(domain), { markRead: true, animate: false });
+    $$(".bp-node").forEach((node) => { if (node.dataset.domain === domainId) node.classList.toggle("ai-active", enabled); });
+    const tab = $(`.domain-tab[data-domain="${domainId}"]`);
+    tab?.classList.toggle("ai-on", enabled);
+  }
+
+  function renderStepTabs(domain) {
+    const bar = $("#domainSteps");
+    const meta = FLOW_META[domain.id];
+    const count = domain.steps.length;
+    const positions = Array.from({ length: count }, (_, index) => 165 + index * 230);
+    const lastEnd = positions[positions.length - 1] + 180;
+    const outputX = lastEnd + 35;
+    const canvasWidth = outputX + 82 + 20;
+    const riskX = positions[meta.riskStep] - 60;
+    const canvas = document.createElement("div");
+    canvas.className = "flow-canvas";
+    canvas.style.setProperty("--flow-min", `${Math.round(canvasWidth * .86)}px`);
+    const nodePercent = (value, total) => `${value / total * 100}%`;
+    let connectorPaths = `<path d="M130 120 H165" stroke="#60a5fa" stroke-width="2" marker-end="url(#flow-blue)"/>`;
+    for (let index = 0; index < count - 1; index += 1) {
+      connectorPaths += `<path d="M${positions[index] + 180} 105 H${positions[index + 1]}" stroke="#60a5fa" stroke-width="2" marker-end="url(#flow-blue)"/>`;
+    }
+    connectorPaths += `<path d="M${lastEnd} 105 H${outputX}" stroke="#60a5fa" stroke-width="2" marker-end="url(#flow-blue)"/>`;
+    connectorPaths += `<path d="M${riskX + 150} 152 V190" stroke="#e5484d" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#flow-red)"/>`;
+    connectorPaths += `<path d="M${riskX + 300} 212 H${outputX - 12} Q${outputX + 2} 212 ${outputX + 2} 226 V246 H${canvasWidth - 26} V145" stroke="#16a34a" stroke-width="1.6" stroke-dasharray="5 5" marker-end="url(#flow-green)"/>`;
+    const svg = `<svg class="flow-lines" viewBox="0 0 ${canvasWidth} 260" preserveAspectRatio="none" aria-hidden="true"><defs>
+      <marker id="flow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#2563eb"></path></marker>
+      <marker id="flow-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#e5484d"></path></marker>
+      <marker id="flow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#16a34a"></path></marker>
+      </defs><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      ${connectorPaths}
+      </g></svg>`;
+    canvas.innerHTML = svg;
+    const start = document.createElement("div");
+    start.className = "flow-pill start";
+    Object.assign(start.style, { left: nodePercent(20, canvasWidth), top: nodePercent(95, 260), width: nodePercent(110, canvasWidth), height: nodePercent(50, 260) });
+    start.textContent = meta.start;
+    canvas.appendChild(start);
+    domain.steps.forEach((step, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = `step-tab flow-step${state.aiDomains?.has(domain.id) ? " ai-step" : ""}`;
+      button.dataset.step = String(index);
+      Object.assign(button.style, { left: nodePercent(positions[index], canvasWidth), top: nodePercent(58, 260), width: nodePercent(180, canvasWidth), height: nodePercent(94, 260) });
+      button.innerHTML = `<span class="flow-step-top"><span class="flow-step-no">${String(index + 1).padStart(2, "0")}</span><span class="flow-state">待阅读</span></span><b>${step.short}</b><small>主责：${step.roles[0]}</small>${state.aiDomains?.has(domain.id) ? `<span class="ai-node-badge">${currentAgent().name}</span>` : ""}`;
+      button.addEventListener("click", () => selectStep(index, { markRead: true, animate: true }));
+      canvas.appendChild(button);
+    });
+    const output = document.createElement("div");
+    output.className = "flow-pill output";
+    Object.assign(output.style, { left: nodePercent(outputX, canvasWidth), top: nodePercent(95, 260), width: nodePercent(82, canvasWidth), height: nodePercent(50, 260) });
+    output.textContent = meta.output;
+    canvas.appendChild(output);
+    const exception = document.createElement("button");
+    exception.type = "button";
+    exception.className = "flow-pill exception";
+    exception.dataset.step = String(meta.riskStep);
+    Object.assign(exception.style, { left: nodePercent(riskX, canvasWidth), top: nodePercent(190, 260), width: nodePercent(300, canvasWidth), height: nodePercent(44, 260) });
+    exception.textContent = `异常 / 退回：${meta.exception}`;
+    exception.addEventListener("click", () => selectStep(meta.riskStep, { markRead: true, animate: true }));
+    canvas.appendChild(exception);
+    bar.replaceChildren(canvas);
+  }
+
+  function selectStep(index, options = {}) {
+    const domain = domainById.get(state.domainId);
+    const next = Math.min(domain.steps.length - 1, Math.max(0, Number(index) || 0));
+    state.stepByDomain[domain.id] = next;
+    state.read.add(`${domain.id}:${next}`);
+    saveState();
+    $$(".step-tab").forEach((button) => {
+      const active = Number(button.dataset.step) === next;
+      button.classList.toggle("active", active);
+      button.classList.toggle("read", state.read.has(`${domain.id}:${button.dataset.step}`));
+      button.setAttribute("aria-current", active ? "step" : "false");
+      const stateLabel = $(".flow-state", button);
+      if (stateLabel) stateLabel.textContent = active ? "当前" : button.classList.contains("read") ? "已读" : "待阅读";
+    });
+    requestAnimationFrame(() => {
+      const scroller = $("#domainSteps");
+      const activeNode = $(".flow-step.active", scroller);
+      if (activeNode && scroller.scrollWidth > scroller.clientWidth) {
+        const left = scroller.scrollLeft + activeNode.getBoundingClientRect().left - scroller.getBoundingClientRect().left - (scroller.clientWidth - activeNode.offsetWidth) / 2;
+        scroller.scrollTo({ left: Math.max(0, left), behavior: options.animate === false || matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      }
+    });
+    renderStepCard(domain, next, options.animate !== false);
+    updatePager(domain, next);
+    updateDomainProgress(domain);
+  }
+
+  function listItems(items) {
+    return `<ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>`;
+  }
+
+  function renderStepCard(domain, index, animate) {
+    const step = domain.steps[index];
+    const stage = $("#stepStage");
+    const aiOn = Boolean(SCENARIOS[activeScenarioId].ui.uiAgent && state.aiDomains?.has(domain.id) && step.ai);
+    stage.innerHTML = `
+      <div class="step-card"${animate ? "" : ' style="animation:none"'}>
+        <section class="step-action">
+          <div class="step-eyebrow">第 ${String(index + 1).padStart(2, "0")} 步 · 关键动作</div>
+          <h4>${step.title}</h4>
+          <p>${step.description}</p>
+          ${aiOn ? `<div class="xm-ai-step"><div class="xm-ai-step-head"><span>${currentAgent().short}</span><div><small>${currentAgent().name} · 已接入本环节</small><b>${step.ai.action}</b></div><em>人机协同</em></div>${(step.ai.models || []).length ? `<div class="xm-model-tags">${step.ai.models.map((model) => `<i>${model}</i>`).join("")}</div>` : ""}<div class="xm-ai-grid"><div><small>AI 读取</small><p>${step.ai.read}</p></div><div><small>AI 建议 / 输出</small><p>${step.ai.output}</p></div><div class="human"><small>人工边界</small><p>${step.ai.human}</p></div></div></div>` : ""}
+          <div class="object-flow" aria-label="本步骤主要对象流">
+            <div class="object-box"><small>典型输入</small><b title="${step.inputs[0]}">${step.inputs[0]}</b></div>
+            <span class="object-arrow">→</span>
+            <div class="object-box action"><small>核心动作</small><b>${step.short}</b></div>
+            <span class="object-arrow">→</span>
+            <div class="object-box"><small>关键输出</small><b title="${step.outputs[0]}">${step.outputs[0]}</b></div>
+          </div>
+          <div class="step-facts">
+            <span><b>${step.roles.length}</b> 类角色</span>
+            <span><b>${step.systems.length}</b> 个系统 / 数据源</span>
+            <span><b>${step.controls.length}</b> 个控制点</span>
+            <span><b>${step.exceptions.length}</b> 条异常分支</span>
+          </div>
+          <div class="chip-groups">
+            <div class="chip-group"><small>参与角色</small><div class="chip-list">${step.roles.map((item) => `<span>${item}</span>`).join("")}</div></div>
+            <div class="chip-group"><small>系统 / 数据协同</small><div class="chip-list data">${step.systems.map((item) => `<span>${item}</span>`).join("")}</div></div>
+          </div>
+        </section>
+        <section class="step-control">
+          <div class="control-list">
+            <div class="control-row input"><span class="control-icon">入</span><div><h5>输入</h5>${listItems(step.inputs)}</div></div>
+            <div class="control-row output"><span class="control-icon">出</span><div><h5>输出与留痕</h5>${listItems(step.outputs)}</div></div>
+            <div class="control-row control"><span class="control-icon">控</span><div><h5>规则与控制点</h5>${listItems(step.controls)}</div></div>
+            <div class="control-row exception"><span class="control-icon">异</span><div><h5>异常与退回</h5>${listItems(step.exceptions)}</div></div>
+          </div>
+        </section>
+        <div class="handoff-note"><span>交接价值</span><p>${step.handoff}</p></div>
+      </div>`;
+  }
+
+  function updatePager(domain, index) {
+    const prev = $("#domainPrev");
+    const next = $("#domainNext");
+    const previous = domain.steps[index - 1];
+    const following = domain.steps[index + 1];
+    prev.disabled = !previous;
+    next.disabled = !following;
+    $("b", prev).textContent = previous ? previous.short : "已是本域开头";
+    $("b", next).textContent = following ? following.short : "已是本域结尾";
+    $("#domainStepNumber").textContent = `${String(index + 1).padStart(2, "0")} / ${String(domain.steps.length).padStart(2, "0")}`;
+  }
+
+  function updateDomainProgress(domain) {
+    const readCount = domain.steps.filter((_, index) => state.read.has(`${domain.id}:${index}`)).length;
+    $("#domainProgressText").textContent = `已读 ${readCount} / ${domain.steps.length}`;
+    const tab = $(`.domain-tab[data-domain="${domain.id}"] span:last-child`);
+    if (tab) tab.textContent = `${readCount}/${domain.steps.length} 步 · ${domain.short}`;
+  }
+
+  function applyScenarioUI() {
+    const scenario = SCENARIOS[activeScenarioId];
+    const ui = scenario.ui;
+    document.title = `${ui.title} · 业务流程交互图解`;
+    $("#brandSubtitle").textContent = `${ui.title} · ${ui.subtitle}`;
+    $$(".scenario-tab").forEach((button) => {
+      const active = button.dataset.scenario === activeScenarioId;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+    $("#heroEyebrowA").textContent = ui.eyebrowA;
+    $("#heroEyebrowB").textContent = ui.eyebrowB;
+    $("#heroLineOne").textContent = ui.lineOne || "";
+    $("#heroTitleProduct").textContent = ui.titleProduct;
+    $("#heroTitleQuestion").textContent = ui.titleQuestion;
+    $("#heroLead").textContent = ui.lead;
+    $("#heroMetrics").innerHTML = ui.metrics.map(([value, label]) => `<div><b>${value}</b><span>${label}</span></div>`).join("");
+    const ticket = ui.ticket;
+    $("#orderPreview").innerHTML = `
+      <div class="ticket-top"><div><small>${ticket.kicker}</small><b>${ticket.title}</b></div><span class="status-badge">${ticket.status}</span></div>
+      <div class="ticket-number">${ticket.number}</div>
+      <div class="ticket-progress">${ticket.steps.map(([label, state], index) => `${index ? "<i></i>" : ""}<span class="${state}">${label}</span>`).join("")}</div>
+      <div class="ticket-grid">${ticket.fields.map(([key, value]) => `<div><small>${key}</small><b>${value}</b></div>`).join("")}</div>
+      <div class="ticket-flow">${ticket.tags.map((tag) => `<span>${tag}</span>`).join("")}</div>`;
+    $("#overviewTitle").textContent = ui.overviewTitle;
+    $("#overviewLead").textContent = ui.overviewLead;
+    const lanes = scenario.lanes || ui.lanes || [];
+    $("#blueprintLanes").innerHTML = lanes.map((label) => `<div><span>${label}</span></div>`).join("");
+    $("#blueprintLanes").style.gridTemplateRows = `repeat(${lanes.length}, 1fr)`;
+    $("#blueprintSupport").innerHTML = `<span>跨域支撑</span>${ui.support.map((item) => {
+      const pair = Array.isArray(item) ? item : [item, "贯穿业务链"];
+      return `<div><b>${pair[0]}</b><small>${pair[1]}</small></div>`;
+    }).join("")}`;
+    const capabilityStrip = $("#aiCapabilityStrip");
+    if (capabilityStrip) {
+      const caps = ui.uiAgent && Array.isArray(ui.aiCapabilities) ? ui.aiCapabilities : [];
+      capabilityStrip.hidden = caps.length === 0;
+      capabilityStrip.innerHTML = caps.length ? `<span class="ai-cap-label">${ui.agentName || "AI助手"} · 模型能力</span>${caps.map(([title, desc]) => `<div><b>${title}</b><small>${desc}</small></div>`).join("")}` : "";
+    }
+    $("#overviewNote").textContent = ui.overviewNote;
+    $("#domainsTitle").textContent = ui.domainsTitle;
+    $("#domainsCopy").textContent = ui.domainsCopy;
+    $("#collabTitle").textContent = ui.collabTitle;
+    $("#collabCopy").textContent = ui.collabCopy;
+    $("#collabGrid").innerHTML = ui.collabs.map(([tone, no, kicker, title, flows, desc]) => {
+      const flowList = Array.isArray(flows) ? flows : String(flows).split("→");
+      return `
+      <article class="collab-card ${tone}"><div class="collab-head"><span>${no}</span><div><small>${kicker}</small><h3>${title}</h3></div></div>
+      <div class="mini-flow">${flowList.map((flow, index) => `${index ? `<i>${index === flowList.length - 1 && tone === "red" ? "↺" : "→"}</i>` : ""}<b>${flow}</b>`).join("")}</div><p>${desc}</p></article>`;
+    }).join("");
+    $("#scopeTitle").textContent = ui.scopeTitle;
+    $("#scopeP1").textContent = ui.scopeP1;
+    $("#scopeP2").textContent = ui.scopeP2;
+    $("#footerMark").textContent = ui.footerMark;
+    $("#footerText").textContent = ui.footerText;
+  }
+
+  function switchScenario(id) {
+    if (!SCENARIOS[id] || id === activeScenarioId) return;
+    activateScenarioData(id);
+    domainById = new Map(DOMAINS.map((domain) => [domain.id, domain]));
+    state.domainId = DOMAINS[0].id;
+    state.stepByDomain = {};
+    state.read = new Set();
+    state.aiDomains = new Set();
+    saveState();
+    applyScenarioUI();
+    renderOverview();
+    renderDomainTabs();
+    selectDomain(DOMAINS[0].id, { scroll: false, focusStep: 0 });
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function bindEvents() {
+    $("#startTour")?.addEventListener("click", () => selectDomain("customer", { scroll: true, focusStep: 0 }));
+    $("#enterDomains").addEventListener("click", () => selectDomain(state.domainId, { scroll: true }));
+    $("#domainPrev").addEventListener("click", () => {
+      const domain = domainById.get(state.domainId);
+      selectStep(currentStepIndex(domain) - 1, { markRead: true, animate: true });
+    });
+    $("#domainNext").addEventListener("click", () => {
+      const domain = domainById.get(state.domainId);
+      selectStep(currentStepIndex(domain) + 1, { markRead: true, animate: true });
+    });
+    $$(".scenario-tab").forEach((button) => {
+      button.addEventListener("click", () => switchScenario(button.dataset.scenario));
+    });
+    $("#copyShareLink")?.addEventListener("click", copyShareLink);
+    $("#downloadLocal")?.addEventListener("click", downloadSelf);
+    window.addEventListener("scroll", updateScrollState, { passive: true });
+    updateScrollState();
+  }
+
+  function updateScrollState() {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const ratio = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+    $("#readingProgress").style.transform = `scaleX(${ratio})`;
+    const sections = ["top", "overview", "domains", "collab", "scope"];
+    let active = "top";
+    sections.forEach((id) => {
+      const node = document.getElementById(id);
+      if (node && node.getBoundingClientRect().top <= 180) active = id;
+    });
+    $$(".topnav a").forEach((link) => link.classList.toggle("active", link.getAttribute("href") === `#${active}`));
+  }
+
+  async function copyShareLink() {
+    if (location.protocol === "file:") {
+      toast("请先打开公网分享链接，再复制给 Boss 直聘联系人");
+      return;
+    }
+    const url = location.href.split("#")[0];
+    try {
+      await navigator.clipboard.writeText(url);
+      toast("公网链接已复制");
+    } catch (_) {
+      const area = document.createElement("textarea");
+      area.value = url;
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      try {
+        document.execCommand("copy");
+        toast("公网链接已复制");
+      } catch (_) {
+        toast("浏览器未允许自动复制，请长按地址栏复制");
+      }
+      area.remove();
+    }
+  }
+
+  function downloadSelf() {
+    const clone = document.documentElement.cloneNode(true);
+    clone.querySelectorAll(".toast").forEach((node) => {
+      node.textContent = "";
+      node.classList.remove("show");
+    });
+    const blob = new Blob(["<!doctype html>\n", clone.outerHTML], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = window.XUANMENG_SCENARIOS ? "炫萌AI行业业务蓝图.html" : "电网AI辅助业务蓝图.html";
+    document.body.appendChild(anchor);
+    anchor.click();
+    anchor.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    toast("已生成可离线打开的 HTML 文件");
+  }
+
+  applyScenarioUI();
+  renderOverview();
+  renderDomainTabs();
+  bindEvents();
+  selectDomain(state.domainId, { scroll: false, focusStep: currentStepIndex(domainById.get(state.domainId)) });
+})();
+</script>
+</body>
+</html>
